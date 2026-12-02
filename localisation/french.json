@@ -1343,54 +1343,6 @@
         "name": "Forme Vacillante",
         "description": "Un combattant peut faire cette réaction quand un combattant ennemi a terminé une action de mouvement à 3\" de lui. Notez la distance entre ce combattant et le combattant ennemi qui a fait l'action de mouvement. Retirez ce combattant du champ de bataille et replacez-le sur une plate-forme ou le sol du champ de bataille, sans l'éloigner dudit combattant ennemi."
     },
-    "8e24e130": {
-        "name": "Gruau de Sang",
-        "description": "Retirez autant de dégâts à ce combattant que la valeur de cette aptitude."
-    },
-    "ac53eae6": {
-        "name": "Bonds",
-        "description": "Un combattant peut utiliser cette aptitude seulement s'il y a un combattant ennemi visible à 6\" de lui. Ce combattant fait une action de mouvement bonus et doit finir l'action en étant plus près du combattant ennemi visible le plus proche qu'au début de l'action."
-    },
-    "c45c8a49": {
-        "name": "Poing de Fer",
-        "description": "Choisissez un combattant ennemi visible à 1\" de ce combattant et jetez 2 dés. Pour chaque jet de 4-5, allouez 1 dégât au combattant choisi. Pour chaque jet de 6, allouez-lui autant de dégâts que la valeur de cette aptitude."
-    },
-    "4d1168cf": {
-        "name": "Guider le Skal",
-        "description": "Choisissez un combattant ami visible avec la marque runique de Bête à 4\" de ce combattant. Le combattant choisi fait une action d'attaque bonus."
-    },
-    "0562672c": {
-        "name": "La Loi du Plus Fort",
-        "description": "Un combattant peut utiliser cette aptitude seulement si un combattant ennemi a été mis hors de combat par une action d'attaque qu'il a faite à cette activation. Ce combattant effectue une action de mouvement bonus ou une action d'attaque bonus."
-    },
-    "27d60586": {
-        "name": "Le Sentier de la Gueule",
-        "description": "Ajoutez 3 à la caractéristique de Mouvement de ce combattant pour sa prochaine action de mouvement à cette activation."
-    },
-    "ee97ec8b": {
-        "name": "Charge Buffle",
-        "description": "Jusqu'à la fin de l'activation de ce combattant, la prochaine fois qu'il finit une action de mouvement à 1\" d'un combattant ennemi, choisissez un combattant ennemi visible à 1\" du combattant qui utilise cette aptitude. Allouez autant de dégâts que la valeur de cette aptitude au combattant choisi."
-    },
-    "f908717e": {
-        "name": "Brute de Premier Ordre",
-        "description": "Choisissez un combattant ami visible à 2\" de ce combattant. Allouez autant de dégâts au combattant choisi que la moitié de la valeur de cette aptitude (arrondie au supérieur). Puis le combattant choisi fait une action de mouvement bonus ou une action d'attaque bonus."
-    },
-    "62590600": {
-        "name": "Pièges de Trappeurs",
-        "description": "Jusqu'à la fin du round de bataille, chaque fois qu'un combattant ennemi finit une action de mouvement à 3\" de ce combattant, le combattant subit des dégâts d'impact."
-    },
-    "ef08e341": {
-        "name": "Haleine Ardente",
-        "description": "Allouez autant de dégâts que la valeur de cette aptitude à tous les combattants ennemis visibles à 3\" de ce combattant."
-    },
-    "0fbe4c5b": {
-        "name": "Explosion de Métal Brûlant",
-        "description": "Ajoutez 3 aux caractéristiques d'Attaques et de Force de la prochaine action d'attaque à projectiles de ce combattant à cette activation."
-    },
-    "5021d08c": {
-        "name": "P'tit En-cas",
-        "description": "Un combattant peut faire cette réaction après qu'il a été ciblé par une action d'attaque de mêlée mais avant de faire les jets de touche. Si aucun des jets de touche de l'action d'attaque ne donne de touche critique, allouez 3 dégâts au combattant attaquant, et retirez 3 dégâts alloués au combattant qui utilise cette aptitude."
-    },
     "8fdbd27a": {
         "name": "Devoir Éternel",
         "description": "Un combattant peut utiliser cette aptitude seulement si un combattant ennemi a été mis hors de combat par une de ses actions d'attaque à cette activation. Il fait une action de mouvement bonus ou une action d'attaque bonus."

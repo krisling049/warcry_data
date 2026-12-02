@@ -1,194 +1,7 @@
 [
     {
-        "_id": "eb92f059",
-        "name": "Gnoblar",
-        "warband": "Ogor Mawtribes",
-        "subfaction": "",
-        "grand_alliance": "destruction",
-        "movement": 4,
-        "toughness": 3,
-        "wounds": 6,
-        "weapons": [
-            {
-                "attacks": 3,
-                "dmg_crit": 3,
-                "dmg_hit": 1,
-                "max_range": 1,
-                "min_range": 0,
-                "runemark": "dagger",
-                "strength": 2
-            }
-        ],
-        "runemarks": [
-            "trapper"
-        ],
-        "points": 50
-    },
-    {
-        "_id": "1e24e8d2",
-        "name": "Frost Sabre",
-        "warband": "Ogor Mawtribes",
-        "subfaction": "",
-        "grand_alliance": "destruction",
-        "movement": 8,
-        "toughness": 4,
-        "wounds": 16,
-        "weapons": [
-            {
-                "attacks": 4,
-                "dmg_crit": 5,
-                "dmg_hit": 2,
-                "max_range": 1,
-                "min_range": 0,
-                "runemark": "fangs",
-                "strength": 4
-            }
-        ],
-        "runemarks": [
-            "beast"
-        ],
-        "points": 175
-    },
-    {
-        "_id": "cf6687da",
-        "name": "Leadbelcher",
-        "warband": "Ogor Mawtribes",
-        "subfaction": "",
-        "grand_alliance": "destruction",
-        "movement": 4,
-        "toughness": 4,
-        "wounds": 28,
-        "weapons": [
-            {
-                "attacks": 3,
-                "dmg_crit": 4,
-                "dmg_hit": 2,
-                "max_range": 1,
-                "min_range": 0,
-                "runemark": "unarmed",
-                "strength": 4
-            },
-            {
-                "attacks": 3,
-                "dmg_crit": 4,
-                "dmg_hit": 2,
-                "max_range": 10,
-                "min_range": 3,
-                "runemark": "ranged",
-                "strength": 4
-            }
-        ],
-        "runemarks": [
-            "brute",
-            "destroyer"
-        ],
-        "points": 185
-    },
-    {
-        "_id": "ca799170",
-        "name": "Ogor Glutton with Ironfist",
-        "warband": "Ogor Mawtribes",
-        "subfaction": "",
-        "grand_alliance": "destruction",
-        "movement": 4,
-        "toughness": 5,
-        "wounds": 28,
-        "weapons": [
-            {
-                "attacks": 3,
-                "dmg_crit": 6,
-                "dmg_hit": 3,
-                "max_range": 1,
-                "min_range": 0,
-                "runemark": "sword",
-                "strength": 5
-            }
-        ],
-        "runemarks": [
-            "brute",
-            "bulwark"
-        ],
-        "points": 190
-    },
-    {
-        "_id": "faa75125",
-        "name": "Gorger",
-        "warband": "Ogor Mawtribes",
-        "subfaction": "",
-        "grand_alliance": "destruction",
-        "movement": 5,
-        "toughness": 3,
-        "wounds": 30,
-        "weapons": [
-            {
-                "attacks": 4,
-                "dmg_crit": 6,
-                "dmg_hit": 3,
-                "max_range": 1,
-                "min_range": 0,
-                "runemark": "fangs",
-                "strength": 4
-            }
-        ],
-        "runemarks": [
-            "agile",
-            "brute"
-        ],
-        "points": 195
-    },
-    {
-        "_id": "ee523132",
-        "name": "Ogor Glutton with Clubs",
-        "warband": "Ogor Mawtribes",
-        "subfaction": "",
-        "grand_alliance": "destruction",
-        "movement": 4,
-        "toughness": 4,
-        "wounds": 28,
-        "weapons": [
-            {
-                "attacks": 4,
-                "dmg_crit": 6,
-                "dmg_hit": 3,
-                "max_range": 1,
-                "min_range": 0,
-                "runemark": "club",
-                "strength": 5
-            }
-        ],
-        "runemarks": [
-            "brute"
-        ],
-        "points": 200
-    },
-    {
-        "_id": "37834833",
-        "name": "Icefall Yhetee",
-        "warband": "Ogor Mawtribes",
-        "subfaction": "",
-        "grand_alliance": "destruction",
-        "movement": 8,
-        "toughness": 4,
-        "wounds": 25,
-        "weapons": [
-            {
-                "attacks": 4,
-                "dmg_crit": 5,
-                "dmg_hit": 2,
-                "max_range": 1,
-                "min_range": 0,
-                "runemark": "club",
-                "strength": 4
-            }
-        ],
-        "runemarks": [
-            "agile"
-        ],
-        "points": 205
-    },
-    {
-        "_id": "c4237531",
-        "name": "Maneater",
+        "_id": "169a7a7d",
+        "name": "Grell Firefist",
         "warband": "Ogor Mawtribes",
         "subfaction": "",
         "grand_alliance": "destruction",
@@ -196,65 +9,56 @@
         "toughness": 4,
         "wounds": 30,
         "weapons": [
-            {
-                "attacks": 4,
-                "dmg_crit": 6,
-                "dmg_hit": 3,
-                "max_range": 1,
-                "min_range": 0,
-                "runemark": "sword",
-                "strength": 5
-            },
             {
                 "attacks": 2,
                 "dmg_crit": 4,
                 "dmg_hit": 2,
-                "max_range": 8,
-                "min_range": 0,
-                "runemark": "ranged",
-                "strength": 4
-            }
-        ],
-        "runemarks": [
-            "brute"
-        ],
-        "points": 205
-    },
-    {
-        "_id": "47f37af3",
-        "name": "Thunderfist",
-        "warband": "Ogor Mawtribes",
-        "subfaction": "",
-        "grand_alliance": "destruction",
-        "movement": 4,
-        "toughness": 4,
-        "wounds": 32,
-        "weapons": [
-            {
-                "attacks": 4,
-                "dmg_crit": 4,
-                "dmg_hit": 2,
                 "max_range": 1,
                 "min_range": 0,
                 "runemark": "unarmed",
                 "strength": 4
             },
             {
-                "attacks": 3,
-                "dmg_crit": 4,
-                "dmg_hit": 2,
-                "max_range": 10,
-                "min_range": 3,
+                "attacks": 1,
+                "dmg_crit": 6,
+                "dmg_hit": 3,
+                "max_range": 8,
+                "min_range": 0,
                 "runemark": "ranged",
-                "strength": 4
+                "strength": 5
             }
         ],
         "runemarks": [
             "hero",
-            "brute",
-            "destroyer"
+            "scout"
         ],
-        "points": 215
+        "points": 200
+    },
+    {
+        "_id": "13c9ffda",
+        "name": "Tyrant",
+        "warband": "Ogor Mawtribes",
+        "subfaction": "",
+        "grand_alliance": "destruction",
+        "movement": 4,
+        "toughness": 6,
+        "wounds": 35,
+        "weapons": [
+            {
+                "attacks": 4,
+                "dmg_crit": 8,
+                "dmg_hit": 4,
+                "max_range": 1,
+                "min_range": 0,
+                "runemark": "sword",
+                "strength": 6
+            }
+        ],
+        "runemarks": [
+            "hero",
+            "brute"
+        ],
+        "points": 305
     },
     {
         "_id": "77988e63",
@@ -264,69 +68,58 @@
         "grand_alliance": "destruction",
         "movement": 4,
         "toughness": 4,
-        "wounds": 38,
+        "wounds": 30,
         "weapons": [
             {
-                "attacks": 3,
-                "dmg_crit": 6,
-                "dmg_hit": 3,
+                "attacks": 4,
+                "dmg_crit": 3,
+                "dmg_hit": 2,
                 "max_range": 1,
                 "min_range": 0,
-                "runemark": "axe",
+                "runemark": "sword",
                 "strength": 5
-            },
-            {
-                "attacks": 3,
-                "dmg_crit": 6,
-                "dmg_hit": 3,
-                "max_range": 7,
-                "min_range": 3,
-                "runemark": "blast",
-                "strength": 3
             }
         ],
         "runemarks": [
             "hero",
-            "brute",
-            "mystic"
+            "priest"
         ],
-        "points": 225
+        "points": 185
     },
     {
-        "_id": "f2cc1f80",
-        "name": "Firebelly",
+        "_id": "6be53983",
+        "name": "Bloodpelt Hunter",
         "warband": "Ogor Mawtribes",
         "subfaction": "",
         "grand_alliance": "destruction",
         "movement": 4,
         "toughness": 4,
-        "wounds": 38,
+        "wounds": 30,
         "weapons": [
             {
-                "attacks": 2,
-                "dmg_crit": 8,
-                "dmg_hit": 4,
-                "max_range": 2,
+                "attacks": 3,
+                "dmg_crit": 5,
+                "dmg_hit": 3,
+                "max_range": 1,
                 "min_range": 0,
-                "runemark": "hammer",
+                "runemark": "sword",
                 "strength": 5
             },
             {
                 "attacks": 3,
-                "dmg_crit": 6,
-                "dmg_hit": 3,
-                "max_range": 7,
-                "min_range": 3,
-                "runemark": "blast",
-                "strength": 3
+                "dmg_crit": 4,
+                "dmg_hit": 2,
+                "max_range": 12,
+                "min_range": 0,
+                "runemark": "ranged",
+                "strength": 4
             }
         ],
         "runemarks": [
             "hero",
-            "brute",
-            "frenzied"
+            "agile"
         ],
-        "points": 230
+        "points": 195
     },
     {
         "_id": "25ae1b9a",
@@ -335,65 +128,13 @@
         "subfaction": "",
         "grand_alliance": "destruction",
         "movement": 4,
-        "toughness": 5,
-        "wounds": 28,
+        "toughness": 6,
+        "wounds": 25,
         "weapons": [
             {
                 "attacks": 3,
-                "dmg_crit": 8,
+                "dmg_crit": 6,
                 "dmg_hit": 4,
-                "max_range": 2,
-                "min_range": 0,
-                "runemark": "club",
-                "strength": 6
-            }
-        ],
-        "runemarks": [
-            "brute"
-        ],
-        "points": 235
-    },
-    {
-        "_id": "51c6100b",
-        "name": "Crusher",
-        "warband": "Ogor Mawtribes",
-        "subfaction": "",
-        "grand_alliance": "destruction",
-        "movement": 4,
-        "toughness": 4,
-        "wounds": 32,
-        "weapons": [
-            {
-                "attacks": 4,
-                "dmg_crit": 8,
-                "dmg_hit": 4,
-                "max_range": 1,
-                "min_range": 0,
-                "runemark": "club",
-                "strength": 5
-            }
-        ],
-        "runemarks": [
-            "hero",
-            "brute",
-            "bulwark"
-        ],
-        "points": 265
-    },
-    {
-        "_id": "19d4f26e",
-        "name": "Gutlord",
-        "warband": "Ogor Mawtribes",
-        "subfaction": "",
-        "grand_alliance": "destruction",
-        "movement": 4,
-        "toughness": 5,
-        "wounds": 32,
-        "weapons": [
-            {
-                "attacks": 3,
-                "dmg_crit": 10,
-                "dmg_hit": 5,
                 "max_range": 2,
                 "min_range": 0,
                 "runemark": "sword",
@@ -401,206 +142,204 @@
             }
         ],
         "runemarks": [
-            "hero",
-            "brute"
+            "elite"
         ],
-        "points": 300
+        "points": 215
     },
     {
-        "_id": "79fc7799",
-        "name": "Icebrow Hunter",
+        "_id": "91feab4e",
+        "name": "Maulbeast Cavalry",
         "warband": "Ogor Mawtribes",
         "subfaction": "",
         "grand_alliance": "destruction",
-        "movement": 4,
-        "toughness": 4,
+        "movement": 8,
+        "toughness": 6,
         "wounds": 40,
         "weapons": [
             {
-                "attacks": 3,
-                "dmg_crit": 8,
-                "dmg_hit": 4,
-                "max_range": 2,
-                "min_range": 0,
-                "runemark": "club",
-                "strength": 5
-            },
-            {
-                "attacks": 2,
-                "dmg_crit": 4,
-                "dmg_hit": 2,
-                "max_range": 8,
-                "min_range": 0,
-                "runemark": "ranged",
-                "strength": 5
-            }
-        ],
-        "runemarks": [
-            "hero",
-            "brute",
-            "scout"
-        ],
-        "points": 280
-    },
-    {
-        "_id": "66278adf",
-        "name": "Mournfang Rider with Culling Club and Ironfist",
-        "warband": "Ogor Mawtribes",
-        "subfaction": "",
-        "grand_alliance": "destruction",
-        "movement": 8,
-        "toughness": 4,
-        "wounds": 35,
-        "weapons": [
-            {
                 "attacks": 4,
-                "dmg_crit": 6,
+                "dmg_crit": 4,
                 "dmg_hit": 3,
                 "max_range": 1,
                 "min_range": 0,
-                "runemark": "club",
-                "strength": 5
+                "runemark": "sword",
+                "strength": 6
             }
         ],
         "runemarks": [
-            "brute",
             "bulwark",
             "mount"
         ],
-        "points": 295
+        "points": 375
     },
     {
-        "_id": "6d14979f",
-        "name": "Mournfang Rider with Gargant Hacker",
-        "warband": "Ogor Mawtribes",
-        "subfaction": "",
-        "grand_alliance": "destruction",
-        "movement": 8,
-        "toughness": 4,
-        "wounds": 35,
-        "weapons": [
-            {
-                "attacks": 3,
-                "dmg_crit": 8,
-                "dmg_hit": 4,
-                "max_range": 2,
-                "min_range": 0,
-                "runemark": "axe",
-                "strength": 5
-            }
-        ],
-        "runemarks": [
-            "brute",
-            "mount"
-        ],
-        "points": 300
-    },
-    {
-        "_id": "13c9ffda",
-        "name": "Tyrant",
+        "_id": "4fde59db",
+        "name": "Glutton",
         "warband": "Ogor Mawtribes",
         "subfaction": "",
         "grand_alliance": "destruction",
         "movement": 4,
         "toughness": 5,
-        "wounds": 42,
+        "wounds": 25,
         "weapons": [
             {
                 "attacks": 4,
-                "dmg_crit": 8,
-                "dmg_hit": 4,
-                "max_range": 2,
+                "dmg_crit": 4,
+                "dmg_hit": 3,
+                "max_range": 1,
                 "min_range": 0,
-                "runemark": "spear",
-                "strength": 6
+                "runemark": "sword",
+                "strength": 5
+            }
+        ],
+        "runemarks": [
+            "warrior"
+        ],
+        "points": 190
+    },
+    {
+        "_id": "8f22c47b",
+        "name": "Hunter",
+        "warband": "Ogor Mawtribes",
+        "subfaction": "",
+        "grand_alliance": "destruction",
+        "movement": 4,
+        "toughness": 4,
+        "wounds": 25,
+        "weapons": [
+            {
+                "attacks": 3,
+                "dmg_crit": 3,
+                "dmg_hit": 2,
+                "max_range": 1,
+                "min_range": 0,
+                "runemark": "sword",
+                "strength": 5
             },
             {
                 "attacks": 2,
                 "dmg_crit": 4,
                 "dmg_hit": 2,
-                "max_range": 8,
+                "max_range": 12,
                 "min_range": 0,
                 "runemark": "ranged",
                 "strength": 4
             }
         ],
         "runemarks": [
-            "hero",
-            "brute",
-            "champion"
+            "trapper"
         ],
-        "points": 325
+        "points": 190
     },
     {
-        "_id": "ab015348",
-        "name": "Skalg",
+        "_id": "598291ac",
+        "name": "Sabrefang",
+        "warband": "Ogor Mawtribes",
+        "subfaction": "",
+        "grand_alliance": "destruction",
+        "movement": 10,
+        "toughness": 3,
+        "wounds": 15,
+        "weapons": [
+            {
+                "attacks": 4,
+                "dmg_crit": 4,
+                "dmg_hit": 2,
+                "max_range": 1,
+                "min_range": 0,
+                "runemark": "claws",
+                "strength": 4
+            }
+        ],
+        "runemarks": [
+            "beast"
+        ],
+        "points": 140
+    },
+    {
+        "_id": "f963b181",
+        "name": "Maulbeast Raider",
         "warband": "Ogor Mawtribes",
         "subfaction": "",
         "grand_alliance": "destruction",
         "movement": 8,
-        "toughness": 4,
+        "toughness": 5,
         "wounds": 40,
         "weapons": [
             {
                 "attacks": 3,
-                "dmg_crit": 8,
-                "dmg_hit": 4,
-                "max_range": 2,
+                "dmg_crit": 4,
+                "dmg_hit": 3,
+                "max_range": 1,
                 "min_range": 0,
-                "runemark": "club",
+                "runemark": "sword",
                 "strength": 5
             },
             {
                 "attacks": 2,
                 "dmg_crit": 4,
                 "dmg_hit": 2,
-                "max_range": 8,
+                "max_range": 12,
                 "min_range": 0,
                 "runemark": "ranged",
                 "strength": 4
             }
         ],
         "runemarks": [
-            "hero",
-            "brute",
+            "ferocious",
             "mount"
         ],
-        "points": 355
+        "points": 300
     },
     {
-        "_id": "6be53983",
-        "name": "Bloodpelt Hunter",
+        "_id": "3696fe73",
+        "name": "Cleaver",
         "warband": "Ogor Mawtribes",
         "subfaction": "",
         "grand_alliance": "destruction",
-        "movement": 5,
+        "movement": 4,
         "toughness": 4,
-        "wounds": 30,
+        "wounds": 25,
         "weapons": [
             {
-                "attacks": 3,
-                "dmg_crit": 5,
+                "attacks": 4,
+                "dmg_crit": 4,
                 "dmg_hit": 3,
-                "max_range": 2,
+                "max_range": 1,
                 "min_range": 0,
-                "runemark": "spear",
-                "strength": 5
-            },
-            {
-                "attacks": 2,
-                "dmg_crit": 5,
-                "dmg_hit": 3,
-                "max_range": 8,
-                "min_range": 3,
-                "runemark": "ranged",
-                "strength": 6
+                "runemark": "sword",
+                "strength": 4
             }
         ],
         "runemarks": [
-            "hero",
-            "ferocious"
+            "terrifying"
         ],
-        "points": 280
+        "points": 155
+    },
+    {
+        "_id": "ed181f58",
+        "name": "Gutseer",
+        "warband": "Ogor Mawtribes",
+        "subfaction": "",
+        "grand_alliance": "destruction",
+        "movement": 4,
+        "toughness": 4,
+        "wounds": 25,
+        "weapons": [
+            {
+                "attacks": 4,
+                "dmg_crit": 4,
+                "dmg_hit": 3,
+                "max_range": 1,
+                "min_range": 0,
+                "runemark": "sword",
+                "strength": 4
+            }
+        ],
+        "runemarks": [
+            "mystic"
+        ],
+        "points": 155
     },
     {
         "_id": "a5a705f7",
