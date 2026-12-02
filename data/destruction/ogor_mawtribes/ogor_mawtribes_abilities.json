@@ -50,145 +50,145 @@
         ]
     },
     {
-        "_id": "8e24e130",
-        "name": "Bloodgruel",
+        "_id": "33d05d56",
+        "name": "Ravenous Gorging",
         "warband": "Ogor Mawtribes",
-        "cost": "double",
-        "description": "Remove a number of damage points from this fighter up to the value of this ability.",
-        "runemarks": [
-            "mystic",
-            "hero"
-        ]
+        "cost": "battletrait",
+        "description": "After an enemy fighter has been taken down by a melee attack action made by a friendly fighter with this battle trait, remove D3 damage points allocated to that friendly fighter.",
+        "runemarks": []
     },
     {
-        "_id": "ac53eae6",
-        "name": "Bounding Leaps",
+        "_id": "b353efb0",
+        "name": "Almighty Shove",
         "warband": "Ogor Mawtribes",
-        "cost": "double",
-        "description": "A fighter can only use this ability if there is a visible enemy fighter within 6\" of them. This fighter makes a bonus move action and must finish closer to the closest visible enemy fighter than they were at the start of that move action.",
-        "runemarks": [
-            "agile"
-        ]
+        "cost": "reaction",
+        "description": "A fighter that does not have the Beast runemark can make this reaction after an enemy fighter ends their activation within 1\" of them. Pick a point within 3\" of that enemy fighter. That enemy fighter makes a bonus move action of 3\", as if they were jumping, and must finish that move action touching that point. When doing so, they can move away from enemy fighters within 1\" at the start of that move action. If that fighter finishes that move action within 1\" of another friendly fighter with the Ogor Mawtribes runemark, that other friendly fighter can make a bonus melee attack action that must target that enemy fighter.",
+        "runemarks": []
     },
     {
-        "_id": "c45c8a49",
-        "name": "Ironfist",
+        "_id": "b10b560d",
+        "name": "Extort Payment",
         "warband": "Ogor Mawtribes",
         "cost": "double",
-        "description": "Pick a visible enemy fighter within 1\" of this fighter and roll 2 dice. For each roll of 3-5, allocate 1 damage point to that fighter. For each roll of 6, allocate a number of damage points to that fighter equal to the value of this ability.",
+        "description": "Your opponent must pick 1 of the following:\n\n• Refuse Payment: For the rest of this fighter's activation, add 2 to the Attacks characteristic of missile attack actions made by this fighter with a weapon with a Ranged Weapon runemark.\n\n• Pay Up: Your opponent does not receive any wild dice at the start of the next initiative phase. You gain 1 additional wild dice at the start of the next initiative phase. If it is the final battle round, you gain a [double] with a value of 1 instead.",
         "runemarks": [
-            "bulwark"
-        ]
-    },
-    {
-        "_id": "4d1168cf",
-        "name": "Lead the Skal",
-        "warband": "Ogor Mawtribes",
-        "cost": "double",
-        "description": "Pick a visible friendly fighter with the Beast runemark within 4\" of this fighter. That friendly fighter makes a bonus attack action.",
-        "runemarks": [
-            "hero",
             "scout"
         ]
     },
     {
-        "_id": "0562672c",
-        "name": "Might Makes Right",
+        "_id": "2d4153c5",
+        "name": "Wall of Meat",
         "warband": "Ogor Mawtribes",
         "cost": "double",
-        "description": "A fighter can only use this ability if an enemy fighter has been taken down by an attack action made by them this activation. This fighter makes a bonus move action or a bonus attack action.",
+        "description": "For the rest of the battle round, this fighter counts as 2 additional fighters when determining which player controls an objective.",
         "runemarks": [
-            "hero"
+            "warrior"
         ]
     },
     {
-        "_id": "27d60586",
-        "name": "On the Mawpath",
+        "_id": "07a48757",
+        "name": "Down to the Ironguts",
         "warband": "Ogor Mawtribes",
         "cost": "double",
-        "description": "Add 3 to this fighter's Move characteristic for their next move action in this activation.",
+        "description": "Add 1 to the Strength and Damage characteristics of melee attack actions made by this fighter this activation.",
         "runemarks": [
-            "brute"
+            "elite"
         ]
     },
     {
-        "_id": "ee97ec8b",
-        "name": "Bullcharge",
-        "warband": "Ogor Mawtribes",
-        "cost": "triple",
-        "description": "Until the end of this fighter's activation, the next time this fighter finishes a move action within 1\" of an enemy fighter, pick a visible enemy fighter within 1\" of this fighter. Allocate a number of damage points to that fighter equal to the value of this ability.",
-        "runemarks": [
-            "brute"
-        ]
-    },
-    {
-        "_id": "f908717e",
-        "name": "Bully of the First Degree",
-        "warband": "Ogor Mawtribes",
-        "cost": "triple",
-        "description": "Pick a visible friendly fighter within 2\" of this fighter. Allocate a number of damage points to that friendly fighter equal to half the value of this ability (rounding up). Then, that friendly fighter makes a bonus move action or a bonus attack action.",
-        "runemarks": [
-            "hero",
-            "champion"
-        ]
-    },
-    {
-        "_id": "62590600",
-        "name": "Sneaky Traps",
+        "_id": "0425c24a",
+        "name": "Relentless Predator",
         "warband": "Ogor Mawtribes",
         "cost": "double",
-        "description": "Until the end of the battle round, each time an enemy fighter finishes a move action within 3\" of this fighter, that fighter suffers impact damage.",
-        "runemarks": [
-            "trapper"
-        ]
-    },
-    {
-        "_id": "ef08e341",
-        "name": "Fire Breath",
-        "warband": "Ogor Mawtribes",
-        "cost": "quad",
-        "description": "Allocate a number of damage points equal to the value of this ability to all visible enemy fighters within 3\" of this fighter.",
-        "runemarks": [
-            "hero",
-            "frenzied"
-        ]
-    },
-    {
-        "_id": "0fbe4c5b",
-        "name": "Thunderous Blast of Hot Metal",
-        "warband": "Ogor Mawtribes",
-        "cost": "quad",
-        "description": "Add 3 to the Attacks and Strength characteristics of the next missile attack action made by this fighter this activation.",
-        "runemarks": [
-            "destroyer"
-        ]
-    },
-    {
-        "_id": "5021d08c",
-        "name": "Quick Bite",
-        "warband": "Ogor Mawtribes",
-        "cost": "reaction",
-        "description": "A fighter can make this reaction after they are targeted by a melee attack action but before the hit rolls are made. If none of the hit rolls from that attack action result in a critical hit, allocate 3 damage points to the attacking fighter, and remove up to 3 damage points allocated to this fighter.",
-        "runemarks": [
-            "brute"
-        ]
-    },
-    {
-        "_id": "ee876af0",
-        "name": "Haul 'Em In",
-        "warband": "Ogor Mawtribes",
-        "cost": "triple",
-        "description": "This fighter makes a bonus attack action. After that attack action, the target of that attack action makes a bonus move action directly towards this fighter, as if they were jumping, a number of inches equal to the value of this ability. When doing so, they can move away from enemy fighters within 1\" at the start of that move action.",
+        "description": "This fighter can make move actions even if they are within 1\" of an enemy fighter.",
         "runemarks": [
             "ferocious"
         ]
     },
     {
-        "_id": "cc988df4",
-        "name": "Ogor Mawtribes",
+        "_id": "c25e80ef",
+        "name": "Arcane Appetite",
         "warband": "Ogor Mawtribes",
-        "cost": "battletrait",
-        "description": "Friendly fighters with this battle trait and the Brute or Agile runemarks can make the following action:Devour Corpse:Pick an enemy fighter that is taken down and roll a dice. Remove a number of damage points from this fighter equal to the roll. An enemy fighter cannot be picked as the target of this action more than once per battle.",
+        "cost": "double",
+        "description": "For the rest of the battle round, each time an enemy fighter within 6\" of this fighter uses an ability, roll a dice. On a roll of 3+, at the start of the next initiative phase, you gain 1 additional wild dice.",
+        "runemarks": [
+            "terrifying"
+        ]
+    },
+    {
+        "_id": "caa55baf",
+        "name": "Arcane Contortions",
+        "warband": "Ogor Mawtribes",
+        "cost": "double",
+        "description": "For the rest of the battle round, enemy fighters within 6\" of this fighter cannot use abilities or reactions.",
+        "runemarks": [
+            "mystic"
+        ]
+    },
+    {
+        "_id": "ee97ec8b",
+        "name": "Bull Charge",
+        "warband": "Ogor Mawtribes",
+        "cost": "triple",
+        "description": "Fighters with the Beast runemark cannot use this ability. This fighter can make a bonus move action of 3\". The next time this activation that this fighter finishes a move action within 1\" of an enemy fighter, you can pick a visible enemy fighter within 1\" of this fighter. If you do so, pick a point within 3\" of that enemy fighter. That enemy fighter makes a bonus move action of 3\", as if they were jumping, and must finish that move action further away from this fighter and touching that point. When doing so, they can move away from enemy fighters within 1\" at the start of that move action. If that fighter finishes that move action within 1\" of another friendly fighter with the Ogor Mawtribes runemark, that other friendly fighter can make a bonus melee attack action that must target that enemy fighter.",
         "runemarks": []
+    },
+    {
+        "_id": "e75f0786",
+        "name": "Trogg-guts",
+        "warband": "Ogor Mawtribes",
+        "cost": "triple",
+        "description": "For the rest of the battle round, each time a visible friendly fighter with the Ogor Mawtribes runemark is targeted by a melee attack action while they are within 6\" of this fighter, after the hit rolls have been made, you can pick a single hit from that attack action. A maximum of 1 damage point can be allocated to that fighter by that hit.",
+        "runemarks": [
+            "priest"
+        ]
+    },
+    {
+        "_id": "0de98a55",
+        "name": "Biggest Game Hunter",
+        "warband": "Ogor Mawtribes",
+        "cost": "triple",
+        "description": "This fighter makes a bonus attack action. After that attack action, the target of that attack action makes a bonus move action directly towards this fighter, as if they were jumping, of a number of inches equal to the value of this ability. When doing so, they can move away from enemy fighters within 1\" at the start of that move action.",
+        "runemarks": [
+            "agile"
+        ]
+    },
+    {
+        "_id": "559d5c5a",
+        "name": "Loyal Sabrefangs",
+        "warband": "Ogor Mawtribes",
+        "cost": "triple",
+        "description": "Pick a friendly fighter with the Ogor Mawtribes and Beast runemarks. For the rest of the battle round, that fighter can carry treasure and counts as 1 additional fighter when determining which player controls an objective.",
+        "runemarks": [
+            "trapper"
+        ]
+    },
+    {
+        "_id": "76a7aa21",
+        "name": "Pitiless Warlord",
+        "warband": "Ogor Mawtribes",
+        "cost": "triple",
+        "description": "For the rest of the battle round, add 1 to the Attacks characteristic of melee attack actions made by visible friendly fighters with the Ogor Mawtribes runemark while they are within 9\" of this fighter. If an enemy fighter is taken down by this fighter's melee attack actions this activation, add 2 to the Attacks characteristic of those attack actions instead.",
+        "runemarks": [
+            "brute"
+        ]
+    },
+    {
+        "_id": "da1d499f",
+        "name": "Eat 'Em Alive",
+        "warband": "Ogor Mawtribes",
+        "cost": "quad",
+        "description": "Allocate D6+X damage points to an enemy fighter within 1\" of this fighter, where X is the value of this ability. Then, remove a number of damage points from this fighter equal to the number of damage points allocated by this ability this activation. If that enemy fighter is taken down by this ability, double the number of damage points removed from this fighter.",
+        "runemarks": []
+    },
+    {
+        "_id": "401a908d",
+        "name": "Shock and Gore",
+        "warband": "Ogor Mawtribes",
+        "cost": "quad",
+        "description": "For the rest of the battle round, each time an enemy fighter finishes a move action within 1\" of another visible friendly fighter with the Ogor Mawtribes runemark that does not have the Beast runemark and that is within 6\" of this fighter, this fighter can make a bonus move action. If that other friendly fighter has not activated this battle round and this fighter has activated this battle round, you can choose for that other friendly fighter to no longer be able to activate this battle round and for this fighter to activate an additional time this battle round. This effect can occur more than once per battle round.",
+        "runemarks": [
+            "bulwark"
+        ]
     }
 ]
