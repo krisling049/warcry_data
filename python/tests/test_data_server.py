@@ -119,6 +119,16 @@ def test_put_reports_every_error(base_url: str, src: Path) -> None:
     assert fighters(src)[0] == fighter
 
 
+def test_put_sets_singleton(base_url: str, src: Path) -> None:
+    fighter = fighters(src)[0]
+    url = f"{base_url}/api/entity?warband={WARBAND}&type=fighters&id={fighter['_id']}"
+
+    assert request(url, 'PUT', {'singleton': 'yes'}).body['errors'] == ["$.singleton: 'yes' is not of type 'boolean'"]
+    assert request(url, 'PUT', {'singleton': True}).status == 200
+
+    assert fighters(src)[0] == {**fighter, 'singleton': True}
+
+
 def test_new_fighter_is_saved_on_put(base_url: str, src: Path) -> None:
     new = request(f'{base_url}/api/new?warband={WARBAND}&type=fighters', 'POST').body
     assert new['_id'] not in {f['_id'] for f in fighters(src)}
@@ -260,6 +270,17 @@ def test_faction_save_keeps_subfactions_in_use(base_url: str, src: Path) -> None
 
     assert reply.status == 400
     assert reply.body['errors'] == ["subfaction Kainan's Reapers is in use; rename or remove it in the JSON files"]
+    assert file.read_bytes() == before
+
+
+def test_faction_put_refuses_unknown_keys(base_url: str, src: Path) -> None:
+    file = Warband(src / TWISTWEALD).file(FACTIONS)
+    before = file.read_bytes()
+
+    reply = request(f'{base_url}/api/entity?warband={WARBAND}&type=factions', 'PUT', {'singleton': True})
+
+    assert reply.status == 400
+    assert reply.body['errors'] == ["$: Additional properties are not allowed ('singleton' was unexpected)"]
     assert file.read_bytes() == before
 
 

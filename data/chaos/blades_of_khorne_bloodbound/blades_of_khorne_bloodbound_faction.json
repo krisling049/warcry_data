@@ -3,31 +3,26 @@
     "warband": "Blades of Khorne: Bloodbound",
     "bladeborn": false,
     "heroes_all": false,
-    "singleton": false,
     "subfactions": [
         {
             "runemark": "Garrek's Reavers",
             "bladeborn": true,
-            "heroes_all": false,
-            "singleton": false
+            "heroes_all": false
         },
         {
             "runemark": "Magore's Fiends",
             "bladeborn": true,
-            "heroes_all": false,
-            "singleton": false
+            "heroes_all": false
         },
         {
             "runemark": "Gorechosen of Dromm",
             "bladeborn": true,
-            "heroes_all": false,
-            "singleton": false
+            "heroes_all": false
         },
         {
             "runemark": "Kamandora's Blades",
             "bladeborn": false,
-            "heroes_all": false,
-            "singleton": true
+            "heroes_all": false
         }
     ]
 }

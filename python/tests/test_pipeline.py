@@ -57,6 +57,21 @@ def test_every_schema_error_is_reported(data_dir: Path) -> None:
     assert fighters[0]['name'] in errors[0] and fighters[1]['name'] in errors[1]
 
 
+@pytest.mark.parametrize('value, message', [(None, "'singleton' is a required property"),
+                                            ('yes', "'yes' is not of type 'boolean'")])
+def test_fighter_needs_a_boolean_singleton(data_dir: Path, value: str | None, message: str) -> None:
+    fighters = read(fighters_file(data_dir))
+    if value is None:
+        del fighters[0]['singleton']
+    else:
+        fighters[0]['singleton'] = value
+    write(fighters_file(data_dir), fighters)
+
+    errors = validate_data(load_all_data(data_dir))
+
+    assert len(errors) == 1 and message in errors[0]
+
+
 def test_duplicate_id_is_rejected(data_dir: Path) -> None:
     fighters = read(fighters_file(data_dir))
     fighters[1]['_id'] = fighters[0]['_id']
@@ -111,6 +126,21 @@ def test_bad_faction_is_reported_not_crashed(data_dir: Path) -> None:
     errors = validate_data(load_all_data(data_dir))
 
     assert any(e.startswith('factions:') and 'warband' in e for e in errors)
+
+
+@pytest.mark.parametrize('extra, path', [({'singleton': True}, '$'),
+                                         ({'subfactions': [{'runemark': 'X', 'bladeborn': False, 'heroes_all': False,
+                                                            'singleton': True}]}, '$.subfactions[0]')])
+def test_faction_refuses_unknown_keys(data_dir: Path, extra: dict, path: str) -> None:
+    faction_file = data_dir / WARBAND / 'twistweald_faction.json'
+    faction = read(faction_file)
+    assert isinstance(faction, dict)
+    write(faction_file, {**faction, **extra})
+
+    errors = validate_data(load_all_data(data_dir))
+
+    assert len(errors) == 1
+    assert f"{path}: Additional properties are not allowed ('singleton' was unexpected)" in errors[0]
 
 
 def test_validation_makes_no_network_calls(monkeypatch: pytest.MonkeyPatch) -> None:
