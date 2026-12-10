@@ -75,6 +75,7 @@ jq -r '.[] | select(.cost == "reaction") | "\(.warband): \(.name)"' data/*/*/*_a
 
 ## Data Rules
 - Fighters and Abilities require a unique `_id` of 8 lowercase letters or digits (e.g. the start of a uuid4)
+- Fighters require `singleton`: `true` if a warband can include the fighter only once
 - Grand alliances must be one of: chaos, death, destruction, order
 - All weapon and ability references must be consistent across related files
 - Schema validation is enforced - the export fails if any validation error exists

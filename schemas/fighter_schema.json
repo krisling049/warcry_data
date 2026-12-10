@@ -6,6 +6,7 @@
 	"required": [
 		"_id",
 		"subfaction",
+		"singleton",
 		"grand_alliance",
 		"movement",
 		"name",
@@ -34,6 +35,10 @@
 			"examples": [
 				"Hedrakka's Madmob"
 			]
+		},
+		"singleton": {
+			"type": "boolean",
+			"description": "True if a warband can include this fighter only once"
 		},
 		"grand_alliance": {
 			"type": "string",
@@ -194,6 +199,7 @@
 		{
 			"_id": "c0fadcc5",
 			"subfaction": "",
+			"singleton": false,
 			"grand_alliance": "destruction",
 			"movement": 4,
 			"name": "Savage Orruk Arrowboy",

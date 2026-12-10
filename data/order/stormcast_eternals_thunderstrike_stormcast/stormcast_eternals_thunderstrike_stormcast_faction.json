@@ -3,25 +3,21 @@
     "warband": "Stormcast Eternals Thunderstrike Stormcast",
     "bladeborn": false,
     "heroes_all": false,
-    "singleton": false,
     "subfactions": [
         {
             "runemark": "Xandire's Truthseekers",
             "bladeborn": true,
-            "heroes_all": false,
-            "singleton": false
+            "heroes_all": false
         },
         {
             "runemark": "Domitan's Stormcoven",
             "bladeborn": true,
-            "heroes_all": false,
-            "singleton": false
+            "heroes_all": false
         },
         {
             "runemark": "Gladitorium",
             "bladeborn": false,
-            "heroes_all": true,
-            "singleton": false
+            "heroes_all": true
         }
     ]
 }

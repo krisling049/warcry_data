@@ -13,10 +13,9 @@ const SUBFACTION_COLUMNS = [
   {key: 'runemark', label: 'Runemark', kind: 'text', size: 32},
   {key: 'bladeborn', label: 'Bladeborn', kind: 'bool'},
   {key: 'heroes_all', label: 'Heroes all', kind: 'bool'},
-  {key: 'singleton', label: 'Singleton', kind: 'bool'},
 ];
 const STATS = ['movement', 'toughness', 'wounds', 'points'];
-const FLAGS = ['bladeborn', 'heroes_all', 'singleton'];
+const FLAGS = ['bladeborn', 'heroes_all'];
 const FILE_SUFFIXES = {fighters: '_fighters.json', abilities: '_abilities.json', factions: '_faction.json'};
 
 const $ = (id) => document.getElementById(id);
@@ -277,6 +276,7 @@ function fighterForm(fighter, warband) {
   b.info('Warband', fighter.warband);
   b.info('Grand alliance', fighter.grand_alliance);
   b.choice('Subfaction', 'subfaction', fighter.subfaction ?? '', ['', ...warband.subfactions]);
+  b.checkbox('Singleton', 'singleton', fighter.singleton);
   for (const stat of STATS) b.int(labelOf(stat), stat, fighter[stat]);
   b.text('Runemarks (comma separated)', 'runemarks', (fighter.runemarks ?? []).join(', '));
   const weapons = b.rows('Weapons', WEAPON_COLUMNS, fighter.weapons ?? [], {min_range: 0});
@@ -285,6 +285,7 @@ function fighterForm(fighter, warband) {
     read: () => ({
       name: b.inputs.name.value,
       subfaction: b.inputs.subfaction.value,
+      singleton: b.inputs.singleton.checked,
       ...Object.fromEntries(STATS.map((s) => [s, readInt(b.inputs[s], labelOf(s))])),
       weapons: weapons.read(),
       runemarks: readRunemarks(b.inputs.runemarks),

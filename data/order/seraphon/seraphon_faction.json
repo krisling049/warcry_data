@@ -3,19 +3,16 @@
     "warband": "Seraphon",
     "bladeborn": false,
     "heroes_all": false,
-    "singleton": false,
     "subfactions": [
         {
             "runemark": "The Starblood Stalkers",
             "bladeborn": true,
-            "heroes_all": false,
-            "singleton": false
+            "heroes_all": false
         },
         {
             "runemark": "Jaws of Itzl",
             "bladeborn": false,
-            "heroes_all": false,
-            "singleton": true
+            "heroes_all": false
         }
     ]
 }

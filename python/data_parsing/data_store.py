@@ -86,7 +86,7 @@ def ability_warbands(warband: Warband) -> list[str]:
 def template(warband: Warband, data_type: str, entity_id: str) -> dict:
     if data_type == FIGHTERS and warband.has_faction():
         faction = read_faction(warband)
-        return {'_id': entity_id, 'name': '', 'warband': faction['warband'], 'subfaction': '',
+        return {'_id': entity_id, 'name': '', 'warband': faction['warband'], 'subfaction': '', 'singleton': False,
                 'grand_alliance': faction['grand_alliance'], 'movement': 0, 'toughness': 0, 'wounds': 0,
                 'weapons': [], 'runemarks': [], 'points': 0}
     if data_type == ABILITIES and (warband.has_faction() or warband.file(ABILITIES).is_file()):
@@ -193,7 +193,6 @@ def create_warband(src: Path, grand_alliance: str, name: str) -> Warband:
         'bladeborn': False,
         'heroes_all': False,
         'subfactions': [],
-        'singleton': False,
     })
     write_json(warband.file(FIGHTERS), [])
     write_json(warband.file(ABILITIES), [])

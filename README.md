@@ -95,12 +95,14 @@ Each `{warband}_faction.json` file contains:
 - **warband**: The warband name
 - **bladeborn**: Whether the "Bladeborn" rules apply to this warband
 - **heroes_all**: Whether the "Heroes All" rule from Questor Soulsworn applies to this warband 
-- **singleton**: Whether each fighter type can only be included once in the warband
 - **subfactions**: Array of subfaction definitions with the same properties
 
-**Singleton vs Heroes All:**
-- `singleton: true` - Each fighter type can only appear once (e.g., Brand's Oathbound, Kamandora's Blades)
-- `heroes_all: true` - No limit on "hero" runemarked fighters from this warband (the limit still applies to allied heroes)
+The faction schema refuses any other key, at both levels.
+
+### Singleton vs Heroes All
+
+- `singleton: true` on a fighter - A warband can include that fighter only once (e.g. each fighter of Brand's Oathbound)
+- `heroes_all: true` on a faction - No limit on "hero" runemarked fighters from this warband (the limit still applies to allied heroes)
 - These are independent properties that serve different gameplay mechanics
 
 ## Contributing
