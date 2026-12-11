@@ -1,137 +1,35 @@
 [
     {
-        "_id": "d93fb6db",
-        "name": "Vulkite Berzerker with Fyresteel Weapon and Bladed Slingshield",
-        "warband": "Fyreslayers",
+        "_id": "e75014d2",
+        "name": "Gotrek Gurnisson",
+        "warband": "Khazalite Holds",
         "subfaction": "",
-        "singleton": false,
+        "singleton": true,
         "grand_alliance": "order",
         "movement": 3,
         "toughness": 5,
-        "wounds": 12,
+        "wounds": 30,
         "weapons": [
             {
-                "attacks": 2,
-                "dmg_crit": 4,
-                "dmg_hit": 1,
+                "attacks": 8,
+                "dmg_crit": 6,
+                "dmg_hit": 3,
                 "max_range": 1,
                 "min_range": 0,
                 "runemark": "axe",
-                "strength": 4
+                "strength": 6
             }
         ],
         "runemarks": [
-            "bulwark"
+            "ally",
+            "hero"
         ],
-        "points": 65
-    },
-    {
-        "_id": "966eced5",
-        "name": "Vulkite Berzerker with Pair of Fyresteel Handaxes",
-        "warband": "Fyreslayers",
-        "subfaction": "",
-        "singleton": false,
-        "grand_alliance": "order",
-        "movement": 3,
-        "toughness": 4,
-        "wounds": 12,
-        "weapons": [
-            {
-                "attacks": 4,
-                "dmg_crit": 3,
-                "dmg_hit": 1,
-                "max_range": 1,
-                "min_range": 0,
-                "runemark": "axe",
-                "strength": 4
-            }
-        ],
-        "runemarks": [],
-        "points": 70
-    },
-    {
-        "_id": "fb2ba54f",
-        "name": "Hearthguard Berzerker with Flamestrike Poleaxe",
-        "warband": "Fyreslayers",
-        "subfaction": "",
-        "singleton": false,
-        "grand_alliance": "order",
-        "movement": 3,
-        "toughness": 4,
-        "wounds": 12,
-        "weapons": [
-            {
-                "attacks": 3,
-                "dmg_crit": 5,
-                "dmg_hit": 2,
-                "max_range": 2,
-                "min_range": 0,
-                "runemark": "axe",
-                "strength": 4
-            }
-        ],
-        "runemarks": [
-            "warrior"
-        ],
-        "points": 95
-    },
-    {
-        "_id": "aa9b9ddb",
-        "name": "Hearthguard Berzerker with Berzerker Broadaxe",
-        "warband": "Fyreslayers",
-        "subfaction": "",
-        "singleton": false,
-        "grand_alliance": "order",
-        "movement": 3,
-        "toughness": 4,
-        "wounds": 12,
-        "weapons": [
-            {
-                "attacks": 3,
-                "dmg_crit": 4,
-                "dmg_hit": 2,
-                "max_range": 2,
-                "min_range": 0,
-                "runemark": "axe",
-                "strength": 5
-            }
-        ],
-        "runemarks": [
-            "warrior"
-        ],
-        "points": 100
-    },
-    {
-        "_id": "d56f9da0",
-        "name": "Auric Flamekeeper",
-        "warband": "Fyreslayers",
-        "subfaction": "",
-        "singleton": false,
-        "grand_alliance": "order",
-        "movement": 3,
-        "toughness": 4,
-        "wounds": 20,
-        "weapons": [
-            {
-                "attacks": 3,
-                "dmg_crit": 4,
-                "dmg_hit": 1,
-                "max_range": 1,
-                "min_range": 0,
-                "runemark": "axe",
-                "strength": 4
-            }
-        ],
-        "runemarks": [
-            "hero",
-            "terrifying"
-        ],
-        "points": 105
+        "points": 210
     },
     {
         "_id": "bff8e66d",
         "name": "Auric Runesmiter",
-        "warband": "Fyreslayers",
+        "warband": "Khazalite Holds",
         "subfaction": "",
         "singleton": false,
         "grand_alliance": "order",
@@ -141,8 +39,8 @@
         "weapons": [
             {
                 "attacks": 3,
-                "dmg_crit": 4,
-                "dmg_hit": 1,
+                "dmg_crit": 3,
+                "dmg_hit": 2,
                 "max_range": 1,
                 "min_range": 0,
                 "runemark": "axe",
@@ -150,76 +48,107 @@
             }
         ],
         "runemarks": [
+            "grimmdron",
             "hero",
-            "mystic"
+            "priest"
         ],
-        "points": 110
+        "points": 125
     },
     {
-        "_id": "7237f2f1",
-        "name": "Vulkite Berzerker Karl",
-        "warband": "Fyreslayers",
+        "_id": "0c079210",
+        "name": "Ormyr",
+        "warband": "Khazalite Holds",
         "subfaction": "",
-        "singleton": false,
+        "singleton": true,
         "grand_alliance": "order",
         "movement": 3,
-        "toughness": 4,
-        "wounds": 16,
+        "toughness": 5,
+        "wounds": 20,
         "weapons": [
             {
                 "attacks": 4,
                 "dmg_crit": 4,
                 "dmg_hit": 2,
-                "max_range": 1,
+                "max_range": 3,
                 "min_range": 0,
-                "runemark": "axe",
+                "runemark": "reach",
                 "strength": 4
             }
         ],
         "runemarks": [
-            "hero"
+            "grimmdron",
+            "hero",
+            "trapper"
         ],
-        "points": 110
+        "points": 360
     },
     {
-        "_id": "a599a3f6",
-        "name": "Auric Hearthguard",
-        "warband": "Fyreslayers",
+        "_id": "d56f9da0",
+        "name": "Auric Flamekeeper",
+        "warband": "Khazalite Holds",
         "subfaction": "",
         "singleton": false,
         "grand_alliance": "order",
         "movement": 3,
         "toughness": 4,
-        "wounds": 12,
+        "wounds": 20,
         "weapons": [
             {
                 "attacks": 3,
-                "dmg_crit": 2,
-                "dmg_hit": 1,
+                "dmg_crit": 3,
+                "dmg_hit": 2,
                 "max_range": 1,
                 "min_range": 0,
-                "runemark": "axe",
-                "strength": 3
-            },
-            {
-                "attacks": 2,
-                "dmg_crit": 4,
-                "dmg_hit": 2,
-                "max_range": 15,
-                "min_range": 3,
-                "runemark": "blast",
+                "runemark": "mace",
                 "strength": 4
             }
         ],
         "runemarks": [
-            "frenzied"
+            "grimmdron",
+            "hero",
+            "icon-bearer"
         ],
         "points": 115
     },
     {
-        "_id": "2bf4bd02",
-        "name": "Auric Runemaster",
-        "warband": "Fyreslayers",
+        "_id": "65c0bf8f",
+        "name": "Ashtongue",
+        "warband": "Khazalite Holds",
+        "subfaction": "",
+        "singleton": true,
+        "grand_alliance": "order",
+        "movement": 5,
+        "toughness": 4,
+        "wounds": 25,
+        "weapons": [
+            {
+                "attacks": 5,
+                "dmg_crit": 4,
+                "dmg_hit": 2,
+                "max_range": 1,
+                "min_range": 0,
+                "runemark": "claws",
+                "strength": 5
+            },
+            {
+                "attacks": 2,
+                "dmg_crit": 5,
+                "dmg_hit": 3,
+                "max_range": 8,
+                "min_range": 0,
+                "runemark": "ranged",
+                "strength": 6
+            }
+        ],
+        "runemarks": [
+            "beast"
+        ],
+        "points": 0
+    },
+    {
+        "_id": "4e68aa26",
+        "name": "Grimhold Exile",
+        "warband": "Khazalite Holds",
         "subfaction": "",
         "singleton": false,
         "grand_alliance": "order",
@@ -228,85 +157,60 @@
         "wounds": 22,
         "weapons": [
             {
-                "attacks": 3,
-                "dmg_crit": 4,
-                "dmg_hit": 1,
-                "max_range": 2,
+                "attacks": 6,
+                "dmg_crit": 3,
+                "dmg_hit": 2,
+                "max_range": 1,
                 "min_range": 0,
-                "runemark": "club",
+                "runemark": "mace",
                 "strength": 4
             }
         ],
         "runemarks": [
+            "grimmdron",
             "hero",
-            "priest"
+            "frenzied"
         ],
-        "points": 120
+        "points": 170
     },
     {
-        "_id": "6ad97821",
-        "name": "Battlesmith",
-        "warband": "Fyreslayers",
+        "_id": "bb60584f",
+        "name": "Hjulda Drakkblud",
+        "warband": "Khazalite Holds",
         "subfaction": "",
-        "singleton": false,
+        "singleton": true,
         "grand_alliance": "order",
         "movement": 3,
-        "toughness": 4,
-        "wounds": 20,
+        "toughness": 5,
+        "wounds": 25,
         "weapons": [
             {
-                "attacks": 3,
-                "dmg_crit": 4,
+                "attacks": 4,
+                "dmg_crit": 5,
                 "dmg_hit": 2,
                 "max_range": 1,
                 "min_range": 0,
                 "runemark": "axe",
-                "strength": 4
+                "strength": 5
             }
         ],
         "runemarks": [
+            "kromdron",
             "hero",
-            "icon-bearer"
+            "champion"
         ],
-        "points": 120
+        "points": 160
     },
     {
-        "_id": "556ec979",
-        "name": "Auric Runeson with Wyrmslayer Javelin",
-        "warband": "Fyreslayers",
+        "_id": "327e5dd5",
+        "name": "Thrynn",
+        "warband": "Khazalite Holds",
         "subfaction": "",
         "singleton": false,
         "grand_alliance": "order",
         "movement": 3,
-        "toughness": 4,
-        "wounds": 20,
-        "weapons": [
-            {
-                "attacks": 2,
-                "dmg_crit": 4,
-                "dmg_hit": 2,
-                "max_range": 8,
-                "min_range": 0,
-                "runemark": "spear",
-                "strength": 4
-            }
-        ],
-        "runemarks": [
-            "hero",
-            "brute"
-        ],
-        "points": 130
-    },
-    {
-        "_id": "18cf031a",
-        "name": "Auric Runeson with Ancestral War-Axe",
-        "warband": "Fyreslayers",
-        "subfaction": "",
-        "singleton": false,
-        "grand_alliance": "order",
-        "movement": 3,
-        "toughness": 4,
-        "wounds": 20,
+        "toughness": 5,
+        "wounds": 22,
         "weapons": [
             {
                 "attacks": 4,
@@ -314,20 +218,86 @@
                 "dmg_hit": 2,
                 "max_range": 1,
                 "min_range": 0,
-                "runemark": "axe",
+                "runemark": "mace",
                 "strength": 4
             }
         ],
         "runemarks": [
+            "kromdron",
+            "hero",
+            "destroyer"
+        ],
+        "points": 155
+    },
+    {
+        "_id": "0c480fe0",
+        "name": "Auric Runefather",
+        "warband": "Khazalite Holds",
+        "subfaction": "",
+        "singleton": false,
+        "grand_alliance": "order",
+        "movement": 3,
+        "toughness": 4,
+        "wounds": 22,
+        "weapons": [
+            {
+                "attacks": 4,
+                "dmg_crit": 5,
+                "dmg_hit": 2,
+                "max_range": 2,
+                "min_range": 0,
+                "runemark": "axe",
+                "strength": 5
+            }
+        ],
+        "runemarks": [
+            "grimmdron",
             "hero",
             "brute"
         ],
-        "points": 130
+        "points": 165
     },
     {
-        "_id": "cd1ea539",
-        "name": "Doomseeker",
-        "warband": "Fyreslayers",
+        "_id": "a8590c8c",
+        "name": "Runewright",
+        "warband": "Khazalite Holds",
+        "subfaction": "",
+        "singleton": false,
+        "grand_alliance": "order",
+        "movement": 3,
+        "toughness": 4,
+        "wounds": 20,
+        "weapons": [
+            {
+                "attacks": 3,
+                "dmg_crit": 3,
+                "dmg_hit": 2,
+                "max_range": 1,
+                "min_range": 0,
+                "runemark": "mace",
+                "strength": 4
+            },
+            {
+                "attacks": 2,
+                "dmg_crit": 6,
+                "dmg_hit": 3,
+                "max_range": 7,
+                "min_range": 0,
+                "runemark": "blast",
+                "strength": 3
+            }
+        ],
+        "runemarks": [
+            "kromdron",
+            "hero",
+            "mystic"
+        ],
+        "points": 125
+    },
+    {
+        "_id": "e74b1f27",
+        "name": "Auric Runeson",
+        "warband": "Khazalite Holds",
         "subfaction": "",
         "singleton": false,
         "grand_alliance": "order",
@@ -337,61 +307,8 @@
         "weapons": [
             {
                 "attacks": 5,
-                "dmg_crit": 4,
+                "dmg_crit": 3,
                 "dmg_hit": 2,
-                "max_range": 1,
-                "min_range": 0,
-                "runemark": "axe",
-                "strength": 4
-            }
-        ],
-        "runemarks": [
-            "hero"
-        ],
-        "points": 135
-    },
-    {
-        "_id": "8b2cb606",
-        "name": "Grimwrath Berzerker",
-        "warband": "Fyreslayers",
-        "subfaction": "",
-        "singleton": false,
-        "grand_alliance": "order",
-        "movement": 3,
-        "toughness": 4,
-        "wounds": 22,
-        "weapons": [
-            {
-                "attacks": 3,
-                "dmg_crit": 5,
-                "dmg_hit": 2,
-                "max_range": 1,
-                "min_range": 0,
-                "runemark": "axe",
-                "strength": 5
-            }
-        ],
-        "runemarks": [
-            "hero",
-            "berserker"
-        ],
-        "points": 135
-    },
-    {
-        "_id": "2fd7648b",
-        "name": "Auric Hearthguard Karl",
-        "warband": "Fyreslayers",
-        "subfaction": "",
-        "singleton": false,
-        "grand_alliance": "order",
-        "movement": 3,
-        "toughness": 4,
-        "wounds": 16,
-        "weapons": [
-            {
-                "attacks": 3,
-                "dmg_crit": 2,
-                "dmg_hit": 1,
                 "max_range": 1,
                 "min_range": 0,
                 "runemark": "axe",
@@ -401,103 +318,293 @@
                 "attacks": 2,
                 "dmg_crit": 4,
                 "dmg_hit": 2,
-                "max_range": 15,
-                "min_range": 3,
-                "runemark": "blast",
+                "max_range": 8,
+                "min_range": 0,
+                "runemark": "ranged",
                 "strength": 4
             }
         ],
         "runemarks": [
+            "grimmdron",
             "hero",
-            "frenzied"
+            "elite"
         ],
-        "points": 140
+        "points": 150
     },
     {
-        "_id": "d0edb920",
-        "name": "Hearthguard Berzerker Karl with Berzerker Broadaxe",
-        "warband": "Fyreslayers",
+        "_id": "03bbd0e8",
+        "name": "Clanshield",
+        "warband": "Khazalite Holds",
         "subfaction": "",
         "singleton": false,
         "grand_alliance": "order",
         "movement": 3,
         "toughness": 4,
-        "wounds": 16,
+        "wounds": 12,
         "weapons": [
             {
-                "attacks": 4,
+                "attacks": 3,
+                "dmg_crit": 3,
+                "dmg_hit": 1,
+                "max_range": 1,
+                "min_range": 0,
+                "runemark": "axe",
+                "strength": 3
+            }
+        ],
+        "runemarks": [
+            "kromdron",
+            "warrior"
+        ],
+        "points": 75
+    },
+    {
+        "_id": "344e0cbb",
+        "name": "Clangunner with Thrundok Rifle",
+        "warband": "Khazalite Holds",
+        "subfaction": "",
+        "singleton": false,
+        "grand_alliance": "order",
+        "movement": 3,
+        "toughness": 4,
+        "wounds": 12,
+        "weapons": [
+            {
+                "attacks": 2,
+                "dmg_crit": 2,
+                "dmg_hit": 1,
+                "max_range": 1,
+                "min_range": 0,
+                "runemark": "unarmed",
+                "strength": 3
+            },
+            {
+                "attacks": 2,
+                "dmg_crit": 4,
+                "dmg_hit": 2,
+                "max_range": 15,
+                "min_range": 6,
+                "runemark": "ranged",
+                "strength": 4
+            }
+        ],
+        "runemarks": [
+            "kromdron",
+            "trapper"
+        ],
+        "points": 120
+    },
+    {
+        "_id": "a599a3f6",
+        "name": "Auric Hearthguard",
+        "warband": "Khazalite Holds",
+        "subfaction": "",
+        "singleton": false,
+        "grand_alliance": "order",
+        "movement": 3,
+        "toughness": 4,
+        "wounds": 12,
+        "weapons": [
+            {
+                "attacks": 2,
+                "dmg_crit": 3,
+                "dmg_hit": 1,
+                "max_range": 2,
+                "min_range": 0,
+                "runemark": "spear",
+                "strength": 4
+            },
+            {
+                "attacks": 6,
+                "dmg_crit": 2,
+                "dmg_hit": 2,
+                "max_range": 6,
+                "min_range": 0,
+                "runemark": "blast",
+                "strength": 1
+            }
+        ],
+        "runemarks": [
+            "grimmdron",
+            "bulwark"
+        ],
+        "points": 110
+    },
+    {
+        "_id": "6f75f355",
+        "name": "Clangunner with Thrundrin Shotcannon",
+        "warband": "Khazalite Holds",
+        "subfaction": "",
+        "singleton": false,
+        "grand_alliance": "order",
+        "movement": 3,
+        "toughness": 4,
+        "wounds": 12,
+        "weapons": [
+            {
+                "attacks": 2,
+                "dmg_crit": 2,
+                "dmg_hit": 1,
+                "max_range": 1,
+                "min_range": 0,
+                "runemark": "unarmed",
+                "strength": 3
+            },
+            {
+                "attacks": 2,
+                "dmg_crit": 3,
+                "dmg_hit": 2,
+                "max_range": 6,
+                "min_range": 0,
+                "runemark": "ranged",
+                "strength": 4
+            }
+        ],
+        "runemarks": [
+            "kromdron",
+            "scout"
+        ],
+        "points": 95
+    },
+    {
+        "_id": "d0a977d1",
+        "name": "Hearthguard Berzerker",
+        "warband": "Khazalite Holds",
+        "subfaction": "",
+        "singleton": false,
+        "grand_alliance": "order",
+        "movement": 3,
+        "toughness": 4,
+        "wounds": 12,
+        "weapons": [
+            {
+                "attacks": 3,
                 "dmg_crit": 4,
                 "dmg_hit": 2,
                 "max_range": 2,
                 "min_range": 0,
                 "runemark": "axe",
-                "strength": 5
+                "strength": 4
             }
         ],
         "runemarks": [
-            "hero",
-            "warrior"
+            "grimmdron",
+            "berserker"
         ],
-        "points": 140
+        "points": 90
     },
     {
-        "_id": "7e554b40",
-        "name": "Hearthguard Berzerker Karl with Flamestrike Poleaxe",
-        "warband": "Fyreslayers",
+        "_id": "b85c899d",
+        "name": "Valayan Guardian with Runic Halberd",
+        "warband": "Khazalite Holds",
         "subfaction": "",
         "singleton": false,
         "grand_alliance": "order",
         "movement": 3,
         "toughness": 4,
-        "wounds": 16,
+        "wounds": 15,
         "weapons": [
             {
-                "attacks": 4,
-                "dmg_crit": 5,
-                "dmg_hit": 2,
+                "attacks": 3,
+                "dmg_crit": 4,
+                "dmg_hit": 3,
                 "max_range": 2,
+                "min_range": 0,
+                "runemark": "axe",
+                "strength": 5
+            }
+        ],
+        "runemarks": [
+            "kromdron",
+            "berserker"
+        ],
+        "points": 135
+    },
+    {
+        "_id": "1562db85",
+        "name": "Valayan Guardian with Rune Axe and Shield",
+        "warband": "Khazalite Holds",
+        "subfaction": "",
+        "singleton": false,
+        "grand_alliance": "order",
+        "movement": 3,
+        "toughness": 5,
+        "wounds": 15,
+        "weapons": [
+            {
+                "attacks": 3,
+                "dmg_crit": 4,
+                "dmg_hit": 2,
+                "max_range": 1,
                 "min_range": 0,
                 "runemark": "axe",
                 "strength": 4
             }
         ],
         "runemarks": [
-            "hero",
-            "warrior"
+            "kromdron",
+            "bulwark"
         ],
-        "points": 140
+        "points": 110
     },
     {
-        "_id": "0c480fe0",
-        "name": "Auric Runefather",
-        "warband": "Fyreslayers",
+        "_id": "a1b22ea1",
+        "name": "Gholem of Gazul",
+        "warband": "Khazalite Holds",
         "subfaction": "",
         "singleton": false,
         "grand_alliance": "order",
-        "movement": 3,
-        "toughness": 4,
-        "wounds": 22,
+        "movement": 5,
+        "toughness": 6,
+        "wounds": 30,
         "weapons": [
             {
                 "attacks": 3,
-                "dmg_crit": 5,
-                "dmg_hit": 2,
+                "dmg_crit": 6,
+                "dmg_hit": 3,
                 "max_range": 2,
+                "min_range": 0,
+                "runemark": "mace",
+                "strength": 6
+            }
+        ],
+        "runemarks": [
+            "sentience",
+            "terrifying"
+        ],
+        "points": 255
+    },
+    {
+        "_id": "52112169",
+        "name": "Gholem of Valaya",
+        "warband": "Khazalite Holds",
+        "subfaction": "",
+        "singleton": false,
+        "grand_alliance": "order",
+        "movement": 5,
+        "toughness": 7,
+        "wounds": 30,
+        "weapons": [
+            {
+                "attacks": 4,
+                "dmg_crit": 4,
+                "dmg_hit": 2,
+                "max_range": 1,
                 "min_range": 0,
                 "runemark": "axe",
                 "strength": 5
             }
         ],
         "runemarks": [
-            "hero",
-            "brute"
+            "sentience",
+            "bulwark"
         ],
-        "points": 145
+        "points": 220
     },
     {
         "_id": "ede35d2e",
         "name": "Mad Maegrim",
-        "warband": "Fyreslayers",
+        "warband": "Khazalite Holds",
         "subfaction": "The Chosen Axes",
         "singleton": false,
         "grand_alliance": "order",
@@ -521,7 +628,7 @@
     {
         "_id": "e6bf44e3",
         "name": "Tefk Flamebearer",
-        "warband": "Fyreslayers",
+        "warband": "Khazalite Holds",
         "subfaction": "The Chosen Axes",
         "singleton": false,
         "grand_alliance": "order",
@@ -545,7 +652,7 @@
     {
         "_id": "ebfa6092",
         "name": "Vol Orrukbane",
-        "warband": "Fyreslayers",
+        "warband": "Khazalite Holds",
         "subfaction": "The Chosen Axes",
         "singleton": false,
         "grand_alliance": "order",
@@ -569,7 +676,7 @@
     {
         "_id": "705d40ef",
         "name": "Fjul-Grimnir",
-        "warband": "Fyreslayers",
+        "warband": "Khazalite Holds",
         "subfaction": "The Chosen Axes",
         "singleton": false,
         "grand_alliance": "order",
@@ -592,32 +699,5 @@
             "brute"
         ],
         "points": 195
-    },
-    {
-        "_id": "4e68aa26",
-        "name": "Grimhold Exile",
-        "warband": "Fyreslayers",
-        "subfaction": "",
-        "singleton": false,
-        "grand_alliance": "order",
-        "movement": 3,
-        "toughness": 5,
-        "wounds": 20,
-        "weapons": [
-            {
-                "attacks": 5,
-                "dmg_crit": 4,
-                "dmg_hit": 2,
-                "max_range": 1,
-                "min_range": 0,
-                "runemark": "hammer",
-                "strength": 4
-            }
-        ],
-        "runemarks": [
-            "hero",
-            "destroyer"
-        ],
-        "points": 165
     }
 ]

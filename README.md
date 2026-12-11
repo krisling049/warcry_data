@@ -26,6 +26,9 @@ This repository contains comprehensive JSON data covering all fighters and abili
 - ✅ **Programmatic Access**: Python tools for data manipulation
 - ✅ **Live Updates**: Published via GitHub Pages
 
+### Deviations from the Source Material
+The data follows the published rules, except in the places that [DEVIATIONS.md](DEVIATIONS.md) lists.
+
 ## Data Access
 
 ### Programmatic Access
@@ -111,6 +114,7 @@ The faction schema refuses any other key, at both levels.
 2. **Generated Files**: CI builds the published files from `data/` and deploys them to GitHub Pages on every merge to `main`. They are not committed.
 3. **IDs**: Each new fighter or ability needs a unique `_id` of 8 lowercase letters or digits, e.g. `python -c "import uuid; print(uuid.uuid4().hex[:8])"`
 4. **Validation**: Every PR runs the tests and a full validation and export
+5. **Deviations**: If the data must differ from the published rules, record the difference and the reason in [DEVIATIONS.md](DEVIATIONS.md)
 
 ```bash
 # Validate your changes
