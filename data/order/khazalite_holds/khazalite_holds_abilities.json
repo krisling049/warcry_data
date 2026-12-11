@@ -1,0 +1,242 @@
+[
+    {
+        "_id": "6fb0f80a",
+        "name": "There are Grudges to be Settled!",
+        "warband": "Khazalite Holds",
+        "cost": "battletrait",
+        "description": "Each time a friendly fighter with the Khazalite Holds runemark is taken down, pick another friendly fighter with the Khazalite Holds runemark. That fighter gains a grudge mark. Add 1 to the value of abilities used by fighters for each grudge mark they have.\n\nWhen a friendly fighter with the Hero runemark uses an ability, if they have 2 or more grudge marks, you can replace any Grimmdron or Kromdron runemarks in the effect of that ability with the Khazalite Holds runemark.",
+        "runemarks": []
+    },
+    {
+        "_id": "75faf65d",
+        "name": "Remember the Fallen",
+        "warband": "Khazalite Holds",
+        "cost": "reaction",
+        "description": "A fighter can make this reaction after they are targeted by an attack action and after the hit rolls are made. If they are taken down by that attack action and it is not the final battle round, you gain 1 additional wild dice at the start of the next initiative phase. If they are taken down by that attack action and it is the final battle round, you immediately gain a [double] with a value of 4.",
+        "runemarks": []
+    },
+    {
+        "_id": "202488ac",
+        "name": "Reclaim the Karaks",
+        "warband": "Khazalite Holds",
+        "cost": "double",
+        "description": "For the rest of the battle round, this fighter counts as 1 additional fighter when determining which player controls an objective.",
+        "runemarks": []
+    },
+    {
+        "_id": "4b462ac3",
+        "name": "Book of Fallen Holds",
+        "warband": "Khazalite Holds",
+        "cost": "double",
+        "description": "For the rest of the battle round, each time a friendly fighter with the Kromdron runemark makes a move action while they are within 6\" of this fighter, you can add 3 to that fighter's Move characteristic, but they must finish that move action within 2\" of an enemy fighter.",
+        "runemarks": [
+            "kromdron",
+            "champion"
+        ]
+    },
+    {
+        "_id": "e1046277",
+        "name": "Tough as Stone",
+        "warband": "Khazalite Holds",
+        "cost": "double",
+        "description": "For the rest of the battle round, subtract 1 from the damage points allocated by each critical hit (to a minimum of 1) from attack actions that target this fighter. In addition, if the value of this ability is 4+, subtract 1 from the damage points allocated by each hit (to a minimum of 1) from attack actions that target this fighter.",
+        "runemarks": [
+            "kromdron",
+            "warrior"
+        ]
+    },
+    {
+        "_id": "627b9fe5",
+        "name": "Thrundok Hail",
+        "warband": "Khazalite Holds",
+        "cost": "double",
+        "description": "Pick an enemy fighter that had any damage points allocated to it by missile attack actions made by this fighter this battle round. For the rest of the battle round, subtract 1 from that fighter's Move characteristic (to a minimum of 1). If the value of this ability is 4+, subtract 2 from that fighter's Move characteristic instead.",
+        "runemarks": [
+            "kromdron",
+            "trapper"
+        ]
+    },
+    {
+        "_id": "791c0e77",
+        "name": "Blasted and Dazed",
+        "warband": "Khazalite Holds",
+        "cost": "double",
+        "description": "Pick an enemy fighter that had any damage points allocated to it by missile attack actions made by this fighter this battle round. That fighter makes a bonus move action of D3\" directly away from this fighter, as if they were jumping. When doing so, they can move away from enemy fighters within 1\" at the start of that move action and must move as far as possible. If the value of this ability is 4+, the distance of that bonus move action is 3\" instead.",
+        "runemarks": [
+            "kromdron",
+            "scout"
+        ]
+    },
+    {
+        "_id": "793243c3",
+        "name": "Warriors of the Hearth",
+        "warband": "Khazalite Holds",
+        "cost": "double",
+        "description": "Pick an enemy fighter within 2\" of this fighter. Allocate D3 damage points to that fighter. Add 3 to the roll if the value of this ability is 4+ or if this fighter made a move action this battle round.",
+        "runemarks": [
+            "kromdron",
+            "berserker"
+        ]
+    },
+    {
+        "_id": "c9b0fd90",
+        "name": "Protection of Valaya",
+        "warband": "Khazalite Holds",
+        "cost": "double",
+        "description": "For the rest of the battle round, each time a damage point is allocated to a friendly fighter with the Kromdron runemark while they are within 6\" of this fighter, make a hearth defender roll of D6. On a 6+, ignore that damage point. In addition, if the value of this ability is 4+, add 1 to hearth defender rolls made for friendly fighters while they are within 6\" of this fighter for the rest of the battle round.",
+        "runemarks": [
+            "kromdron",
+            "bulwark"
+        ]
+    },
+    {
+        "_id": "23f7ad41",
+        "name": "Armour-crushing Swings",
+        "warband": "Khazalite Holds",
+        "cost": "double",
+        "description": "Pick each enemy fighter within 1\" of this fighter. For each enemy fighter picked, your opponent must pick 1 of these effects:\n\n• Sidestep: Subtract 1 from hit rolls for attack actions made by that enemy fighter for the rest of the battle round.\n\n• Meet the Blow Head On: Add 1 to the Attacks characteristic of melee attack actions made by this fighter that target that enemy fighter.",
+        "runemarks": [
+            "sentience",
+            "terrifying"
+        ]
+    },
+    {
+        "_id": "fd720688",
+        "name": "Shield Strike",
+        "warband": "Khazalite Holds",
+        "cost": "double",
+        "description": "Pick an enemy fighter within 1\" of this fighter that has not activated this battle round. That fighter cannot be activated until each other fighter in the same warband has been activated this battle round. In addition, if the value of this ability is 4+, that fighter cannot make disengage actions for the rest of the battle round.",
+        "runemarks": [
+            "sentience",
+            "bulwark"
+        ]
+    },
+    {
+        "_id": "850220d7",
+        "name": "Molten Rockbolts",
+        "warband": "Khazalite Holds",
+        "cost": "double",
+        "description": "Pick an enemy fighter that had any damage points allocated to it by missile attack actions made by this fighter this battle round. Subtract 1 from the Strength characteristic of attack actions made by that fighter for the rest of the battle round. If the value of this ability is 4+, subtract 2 from the Strength characteristic instead.",
+        "runemarks": [
+            "grimmdron",
+            "bulwark"
+        ]
+    },
+    {
+        "_id": "50992603",
+        "name": "Volcanic Wrath",
+        "warband": "Khazalite Holds",
+        "cost": "double",
+        "description": "For the rest of the battle round, if this fighter is taken down, before removing them from play, pick a visible enemy fighter within 2\" of this fighter and roll a number of dice equal to the value of this ability. For each 4+, allocate 3 damage points to that enemy fighter.",
+        "runemarks": [
+            "grimmdron",
+            "berserker"
+        ]
+    },
+    {
+        "_id": "509f705b",
+        "name": "Rhythmic Hammering",
+        "warband": "Khazalite Holds",
+        "cost": "triple",
+        "description": "First, pick 1 of these effects:\n\n• Rune of Courage: Pick a visible friendly fighter with the Kromdron runemark within 3\" of this fighter. Add 1 to the Strength characteristic of melee attack actions made by that fighter for the rest of the battle round. This effect is cumulative.\n\n• Rune of the Furnace: Allocate 1 damage point to each visible enemy fighter within 3\" of this fighter.\n\n• Rune of Dismay: Pick a visible enemy fighter within 3\" of this fighter that has not been picked to be the target of this effect this battle round. Subtract 1 from the Attacks characteristic of attack actions made by that fighter for the rest of the battle round.\n\nSecond, you can make a rhythmic hammering roll of D6 and add the value of this ability to the roll.\n\nOn a roll of 6+, carry out the first and second steps again. Each time you do so, for the rest of the battle round, add 3\" to the range of the effects above, add 3\" to the Range characteristic of this fighter's Blast weapon and subtract 1 from rhythmic hammering rolls made for this fighter. These modifiers are cumulative.",
+        "runemarks": [
+            "kromdron",
+            "mystic"
+        ]
+    },
+    {
+        "_id": "5e6fb0a6",
+        "name": "Drothwrangler",
+        "warband": "Khazalite Holds",
+        "cost": "triple",
+        "description": "Pick a friendly fighter with the Beast runemark. That fighter can make a bonus move action and must finish that move action nearer to this fighter. Then, that fighter can make a bonus attack action that must target the nearest enemy fighter to this fighter. If that bonus attack action is a missile attack action, it can target the nearest enemy fighter to this fighter even if that enemy fighter is within 1\" of this fighter.",
+        "runemarks": [
+            "grimmdron",
+            "trapper"
+        ]
+    },
+    {
+        "_id": "e2afc749",
+        "name": "Relentless Wrath",
+        "warband": "Khazalite Holds",
+        "cost": "triple",
+        "description": "This fighter makes a bonus move action. Then, they can make a bonus attack action. Then, if the value of this ability is 6+, they can make another bonus move action or bonus attack action.",
+        "runemarks": [
+            "grimmdron",
+            "frenzied"
+        ]
+    },
+    {
+        "_id": "5e224446",
+        "name": "Grimnir's Resolve",
+        "warband": "Khazalite Holds",
+        "cost": "triple",
+        "description": "For the rest of the battle round, the first time a friendly fighter with the Grimmdron runemark that is within 6\" of this fighter is taken down by a melee attack action, before removing that fighter from play, that fighter can make a melee attack action that must target the attacking fighter.",
+        "runemarks": [
+            "grimmdron",
+            "icon-bearer"
+        ]
+    },
+    {
+        "_id": "86b38740",
+        "name": "Magmic Passage",
+        "warband": "Khazalite Holds",
+        "cost": "triple",
+        "description": "For the rest of the battle round, add 1 to the Move characteristic of friendly fighters with the Grimmdron runemark. If the value of this ability is 4+, add 2 to their Move characteristic instead.",
+        "runemarks": [
+            "grimmdron",
+            "priest"
+        ]
+    },
+    {
+        "_id": "21dfd73d",
+        "name": "Dauntless Assault",
+        "warband": "Khazalite Holds",
+        "cost": "triple",
+        "description": "Pick a visible friendly fighter with the Grimmdron runemark that has not activated this battle round and is within 6\" of this fighter. That fighter can make up to 2 bonus move actions or attack actions in any combination. If the value of this ability is 4+, you can pick a fighter that has activated this battle round.",
+        "runemarks": [
+            "grimmdron",
+            "hero",
+            "elite"
+        ]
+    },
+    {
+        "_id": "2850a2ec",
+        "name": "Commanding Presence",
+        "warband": "Khazalite Holds",
+        "cost": "triple",
+        "description": "For the rest of the battle round, while this fighter is within 2\" of any enemy fighters, add 1 to the Attacks characteristic of attack actions made by visible friendly fighters with the Grimmdron runemark while they are within 6\" of this fighter. If the visible friendly fighter also has the Hero and Elite runemarks, add 3 to the Attacks characteristic of attack actions made by that fighter instead.",
+        "runemarks": [
+            "grimmdron",
+            "hero",
+            "brute"
+        ]
+    },
+    {
+        "_id": "561c2a71",
+        "name": "Honour the Ancestors!",
+        "warband": "Khazalite Holds",
+        "cost": "quad",
+        "description": "Pick another friendly fighter that has been taken down. This fighter can use 1 ability that the other friendly fighter could use, even if this fighter does not have the required runemarks.",
+        "runemarks": []
+    },
+    {
+        "_id": "11bbbe1a",
+        "name": "Fight Shoulder to Shoulder",
+        "warband": "Khazalite Holds",
+        "cost": "quad",
+        "description": "Pick a visible friendly fighter with the Kromdron runemark that has not activated this battle round and is within 6\" of this fighter. That fighter can make up to 2 bonus move actions or attack actions in any combination. If the value of this ability is 4+, you can pick a fighter that has activated this battle round.",
+        "runemarks": [
+            "kromdron",
+            "destroyer"
+        ]
+    },
+    {
+        "_id": "3382fbfd",
+        "name": "The Chosen Kin",
+        "warband": "The Chosen Axes",
+        "cost": "double",
+        "description": "A fighter can use this ability only if they are within 6\" of a visible friendly Fjul-Grimnir. Until the end of this fighter's activation, add 2 to the Attacks characteristic of attack actions made by this fighter that have the Axe runemark.",
+        "runemarks": []
+    }
+]
