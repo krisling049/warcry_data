@@ -69,6 +69,8 @@ where the data does not follow the published rules, with the reason.
 - **Source:** the Autumn 2026 rules update adds the Questor Soulsworn runemark to this fighter's profile, so the fighter
   has two faction runemarks.
 - **Deviation:** the fighter's `warband` does not show that it is also a Questor Soulsworn fighter.
-- **Reason:** the `warband` field holds only one faction.
+- **Reason:** the `warband` field holds only one faction. Questor Soulsworn is in the regular `runemarks` field because
+  support for a second faction runemark in `warband` is a larger change, and we do not know Games Workshop's intention
+  for this runemark yet.
 - **Effect:** the Knight-Questor gets the abilities of both factions for which it has the runemarks. A tool that lists
   the fighters of a faction by `warband` does not show it in Questor Soulsworn.
