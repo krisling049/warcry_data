@@ -11,8 +11,7 @@ where the data does not follow the published rules, with the reason.
 - **Source:** the December 2026 Khazalite Holds warband rules say: "Fighters with the Chosen Axes runemark gain the
   Khazalite Holds runemark." They do not say that these fighters lose the Fyreslayers runemark.
 - **Deviation:** the Chosen Axes fighters do not have the Fyreslayers runemark.
-- **Reason:** a fighter in the data has only one faction runemark: the value of its `warband` field. The data gives
-  the Chosen Axes the faction runemark that the Khazalite Holds rules give them.
+- **Reason:** the data gives the Chosen Axes only the faction runemark that the Khazalite Holds rules give them.
 - **Effect:** the published files show the 4 fighters in Khazalite Holds only, and they get the Khazalite Holds
   abilities.
 
@@ -62,13 +61,14 @@ where the data does not follow the published rules, with the reason.
 - **Reason:** both profiles are valid, and each fighter in the data needs a points value.
 - **Effect:** the name does not identify one fighter. Use the `_id`.
 
-## The Knight-Questor does not have the Questor Soulsworn runemark
+## The Knight-Questor is listed in one faction only
 
 - **Data:** the Knight-Questor (`_id` `b1186552`) in
   `data/order/stormcast_eternals_thunderstrike_stormcast/stormcast_eternals_thunderstrike_stormcast_fighters.json` has
-  the `warband` Stormcast Eternals Thunderstrike Stormcast only.
-- **Source:** the Autumn 2026 rules update adds the Questor Soulsworn runemark to this fighter's profile.
-- **Deviation:** the fighter does not have the Questor Soulsworn runemark.
-- **Reason:** a fighter in the data has only one faction runemark: the value of its `warband` field.
-- **Effect:** the published files show the Knight-Questor in Thunderstrike Stormcast only, and it does not get the
-  Questor Soulsworn abilities.
+  the `warband` Stormcast Eternals Thunderstrike Stormcast. Stormcast Eternals Questor Soulsworn is in its `runemarks`.
+- **Source:** the Autumn 2026 rules update adds the Questor Soulsworn runemark to this fighter's profile, so the fighter
+  has two faction runemarks.
+- **Deviation:** the fighter's `warband` does not show that it is also a Questor Soulsworn fighter.
+- **Reason:** the `warband` field holds only one faction.
+- **Effect:** the Knight-Questor gets the abilities of both factions for which it has the runemarks. A tool that lists
+  the fighters of a faction by `warband` does not show it in Questor Soulsworn.

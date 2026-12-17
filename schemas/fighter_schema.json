@@ -77,7 +77,7 @@
 		"runemarks": {
 			"type": "array",
 			"default": [],
-			"description": "Runemark names, lowercase. Do not include faction runemarks",
+			"description": "Runemark names, lowercase. Do not include the faction runemark in 'warband'. If the fighter has another faction runemark, include the full 'warband' name of that faction",
 			"items": {
 				"type": "string",
 				"examples": [

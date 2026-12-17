@@ -19,12 +19,12 @@ def assign_subfactions(fighters: list[Fighter], factions: list[dict]) -> None:
 
 
 def assign_abilities(fighters: list[Fighter], abilities: list[Ability]) -> None:
-    """Give each fighter every ability of its warband, subfaction or universal whose runemarks it has."""
+    """Give each fighter every ability whose runemarks it has, if the ability is universal or belongs to the
+    fighter's warband, its subfaction or another faction in its runemarks."""
     fighters_by_group: dict[str, list[Fighter]] = defaultdict(list)
     for fighter in fighters:
-        fighters_by_group[fighter.warband].append(fighter)
-        if fighter.subfaction:
-            fighters_by_group[fighter.subfaction].append(fighter)
+        for group in {fighter.warband, fighter.subfaction, *fighter.runemarks}:
+            fighters_by_group[group].append(fighter)
 
     assignments = 0
     for ability in abilities:
