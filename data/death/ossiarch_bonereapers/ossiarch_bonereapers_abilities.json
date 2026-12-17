@@ -146,5 +146,63 @@
         "cost": "battletrait",
         "description": "If a friendly fighter with this battle trait uses an ability that requires the Ossirach Bonereapers runemark and has a range, add 1\" to the range of the ability.",
         "runemarks": []
+    },
+    {
+        "_id": "f702cea7",
+        "name": "Clinical Efficiency",
+        "warband": "Ossiarch Bonereapers",
+        "cost": "triple",
+        "description": "Each visible friendly fighter with the Ossiarch Bonereapers runemark and either the Bulwark or Scout runemark that is within 6\" of this fighter can make a bonus attack action that must target an enemy fighter within 1\" of this fighter. Any such bonus missile attack actions can be made against that enemy fighter even though they are within 1\" of another fighter from the attacking fighter's warband.",
+        "runemarks": [
+            "brute"
+        ]
+    },
+    {
+        "_id": "dda2f0b7",
+        "name": "No Escaping the Tithe",
+        "warband": "Ossiarch Bonereapers",
+        "cost": "triple",
+        "description": "Remove this fighter from the battlefield, then set them up again on a platform or the battlefield floor, either more than 6\" from all enemy fighters or within 1\" of an enemy fighter with the Hero runemark that is more than 3\" from all other fighters in their warband.",
+        "runemarks": [
+            "agile"
+        ]
+    },
+    {
+        "_id": "79c0698f",
+        "name": "Balefire Arrows",
+        "warband": "Ossiarch Bonereapers",
+        "cost": "triple",
+        "description": "Pick an enemy fighter that had any damage points allocated to them by missile attack actions made by this fighter this battle round. Give that enemy fighter a balefire brazier token for the rest of the battle round. While they have that token, that fighter counts as 0 fighters when determining which player controls an objective and they cannot have any damage points removed from them. If an ability would remove any damage points from that fighter, that ability has no effect; remove that fighter's balefire brazier token instead.",
+        "runemarks": [
+            "scout"
+        ]
+    },
+    {
+        "_id": "7aae5a29",
+        "name": "Truebone Hunters",
+        "warband": "Thanatek's Tithe",
+        "cost": "passive",
+        "description": "Add 1 to the Attacks characteristic of melee attack actions made by friendly fighters with the Thanatek's Tithe and Agile runemarks that target truebone tithe enemy fighters, and add 1 to the damage points allocated by each critical hit from those melee attack actions.\n\nFor each truebone tithe enemy fighter that is taken down while they are within 6\" of any friendly fighters with the Thanatek's Tithe and Sentience runemarks, gain 2 additional wild dice at the start of each subsequent initiative phase this battle.",
+        "runemarks": []
+    },
+    {
+        "_id": "a599f923",
+        "name": "Endless Duty",
+        "warband": "Thanatek's Tithe",
+        "cost": "double",
+        "description": "This fighter makes a bonus move action of 3\". This fighter can make a bonus move action of 6\" instead if they finish that move action within 1\" of a truebone tithe enemy fighter.",
+        "runemarks": [
+            "agile"
+        ]
+    },
+    {
+        "_id": "c0e3f0b4",
+        "name": "Sense Truebone",
+        "warband": "Thanatek's Tithe",
+        "cost": "triple",
+        "description": "Pick a visible enemy fighter within 12\" of this fighter. That fighter is a truebone tithe enemy fighter for the rest of the battle.",
+        "runemarks": [
+            "elite"
+        ]
     }
 ]

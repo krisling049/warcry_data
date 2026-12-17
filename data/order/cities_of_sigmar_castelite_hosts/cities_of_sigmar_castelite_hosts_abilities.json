@@ -159,5 +159,90 @@
         "cost": "battletrait",
         "description": "At the end of each battle round, pick a friendly fighter with this battle trait that is on the battlefield. You can remove up to D3 damage points allocated to that fighter. Remove 1 additional damage point if that fighter is within 3\" of an objective, carrying treasure and/or within 1\" of an obstacle.",
         "runemarks": []
+    },
+    {
+        "_id": "766d1535",
+        "name": "Fluid Combat Style",
+        "warband": "Cities of Sigmar: Castelite Hosts",
+        "cost": "double",
+        "description": "For the rest of the battle round, each time a friendly fighter with the Cities of Sigmar: Castelite Hosts runemark makes a melee attack action within 9\" of this fighter, before the hit rolls are made, pick 1 of the following:\n\n• Give that fighter a friendly Thexa token. If another fighter has that token, they no longer have it. While a friendly fighter has a friendly Thexa token, add 2 to the damage points allocated by each critical hit from melee attack actions made by them.\n\n• After that attack action, that fighter can make a bonus move action of 3\".",
+        "runemarks": [
+            "hero",
+            "trapper"
+        ]
+    },
+    {
+        "_id": "46123ddc",
+        "name": "Ruinsweepers",
+        "warband": "Cities of Sigmar: Castelite Hosts",
+        "cost": "double",
+        "description": "Until the end of this fighter's activation, this fighter can fly when making move actions.",
+        "runemarks": [
+            "scout"
+        ]
+    },
+    {
+        "_id": "3383c667",
+        "name": "Break Them Upon the Walls",
+        "warband": "Cities of Sigmar: Castelite Hosts",
+        "cost": "double",
+        "description": "For the rest of the battle round, add 1 to the Toughness characteristic of friendly fighters with the Cities of Sigmar: Castelite Hosts runemark while they are within 9\" of this fighter.",
+        "runemarks": [
+            "champion"
+        ]
+    },
+    {
+        "_id": "19f59c47",
+        "name": "Grenades Out!",
+        "warband": "Cities of Sigmar: Castelite Hosts",
+        "cost": "double",
+        "description": "Pick a point on the battlefield floor within 6\" of this fighter and roll 2 dice for each fighter (friendly and enemy) within 3\" of that point. For each roll of 3-4, allocate 1 damage point to that fighter. For each roll of 5+, allocate 3 damage points to that fighter.",
+        "runemarks": [
+            "scout",
+            "terrifying"
+        ]
+    },
+    {
+        "_id": "da3338be",
+        "name": "Consecrate the Land",
+        "warband": "Cities of Sigmar: Castelite Hosts",
+        "cost": "triple",
+        "description": "For the rest of the battle round, each time a friendly fighter with the Cities of Sigmar: Castelite Hosts runemark is targeted by a melee attack action while they are within 3\" of this fighter, critical hits from that attack action count as hits instead.",
+        "runemarks": [
+            "hero",
+            "brute"
+        ]
+    },
+    {
+        "_id": "f791acea",
+        "name": "Deathly Candlelight",
+        "warband": "Cities of Sigmar: Castelite Hosts",
+        "cost": "triple",
+        "description": "Pick a visible enemy fighter within 12\" of this fighter. That fighter cannot use abilities or reactions for the rest of the battle round.",
+        "runemarks": [
+            "hero",
+            "terrifying"
+        ]
+    },
+    {
+        "_id": "21a30f73",
+        "name": "The Flames of Aqshy",
+        "warband": "Cities of Sigmar: Castelite Hosts",
+        "cost": "triple",
+        "description": "Add the value of this ability to the damage points allocated to enemy fighters by each hit and critical hit from the next missile attack action made by this fighter in this activation.",
+        "runemarks": [
+            "hero",
+            "frenzied"
+        ]
+    },
+    {
+        "_id": "90f79b79",
+        "name": "Cinders and Ashes",
+        "warband": "Cities of Sigmar: Castelite Hosts",
+        "cost": "triple",
+        "description": "This fighter cannot use this ability if they made any missile attack actions this activation. After using this ability, this fighter cannot make missile attack actions for the rest of the battle round. Pick an objective or terrain feature within 6\" of this fighter. At the end of the battle round, allocate D6 damage points to each fighter (friendly and enemy) within 3\" of that objective or terrain feature.",
+        "runemarks": [
+            "berserker"
+        ]
     }
 ]

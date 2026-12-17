@@ -712,5 +712,232 @@
             "hero"
         ],
         "points": 205
+    },
+    {
+        "_id": "66e5f053",
+        "name": "Liege-Mortek",
+        "warband": "Ossiarch Bonereapers",
+        "subfaction": "",
+        "singleton": false,
+        "grand_alliance": "death",
+        "movement": 3,
+        "toughness": 6,
+        "wounds": 20,
+        "weapons": [
+            {
+                "attacks": 4,
+                "dmg_crit": 4,
+                "dmg_hit": 2,
+                "max_range": 1,
+                "min_range": 0,
+                "runemark": "sword",
+                "strength": 4
+            }
+        ],
+        "runemarks": [
+            "hero",
+            "brute"
+        ],
+        "points": 155
+    },
+    {
+        "_id": "f385e780",
+        "name": "Mortis Reaper",
+        "warband": "Ossiarch Bonereapers",
+        "subfaction": "",
+        "singleton": false,
+        "grand_alliance": "death",
+        "movement": 5,
+        "toughness": 4,
+        "wounds": 15,
+        "weapons": [
+            {
+                "attacks": 4,
+                "dmg_crit": 4,
+                "dmg_hit": 2,
+                "max_range": 1,
+                "min_range": 0,
+                "runemark": "sword",
+                "strength": 4
+            }
+        ],
+        "runemarks": [
+            "agile"
+        ],
+        "points": 125
+    },
+    {
+        "_id": "a655d75e",
+        "name": "Mortek Triax",
+        "warband": "Ossiarch Bonereapers",
+        "subfaction": "",
+        "singleton": false,
+        "grand_alliance": "death",
+        "movement": 3,
+        "toughness": 4,
+        "wounds": 10,
+        "weapons": [
+            {
+                "attacks": 2,
+                "dmg_crit": 3,
+                "dmg_hit": 1,
+                "max_range": 1,
+                "min_range": 0,
+                "runemark": "unarmed",
+                "strength": 3
+            },
+            {
+                "attacks": 2,
+                "dmg_crit": 4,
+                "dmg_hit": 2,
+                "max_range": 15,
+                "min_range": 3,
+                "runemark": "ranged",
+                "strength": 3
+            }
+        ],
+        "runemarks": [
+            "scout"
+        ],
+        "points": 100
+    },
+    {
+        "_id": "4cc7fc60",
+        "name": "Thanatek",
+        "warband": "Ossiarch Bonereapers",
+        "subfaction": "Thanatek's Tithe",
+        "singleton": true,
+        "grand_alliance": "death",
+        "movement": 3,
+        "toughness": 4,
+        "wounds": 20,
+        "weapons": [
+            {
+                "attacks": 4,
+                "dmg_crit": 3,
+                "dmg_hit": 1,
+                "max_range": 1,
+                "min_range": 0,
+                "runemark": "club",
+                "strength": 3
+            },
+            {
+                "attacks": 2,
+                "dmg_crit": 6,
+                "dmg_hit": 3,
+                "max_range": 7,
+                "min_range": 3,
+                "runemark": "blast",
+                "strength": 3
+            }
+        ],
+        "runemarks": [
+            "elite"
+        ],
+        "points": 150
+    },
+    {
+        "_id": "96729594",
+        "name": "Tukhar",
+        "warband": "Ossiarch Bonereapers",
+        "subfaction": "Thanatek's Tithe",
+        "singleton": true,
+        "grand_alliance": "death",
+        "movement": 5,
+        "toughness": 4,
+        "wounds": 15,
+        "weapons": [
+            {
+                "attacks": 4,
+                "dmg_crit": 4,
+                "dmg_hit": 2,
+                "max_range": 1,
+                "min_range": 0,
+                "runemark": "sword",
+                "strength": 4
+            }
+        ],
+        "runemarks": [
+            "agile"
+        ],
+        "points": 130
+    },
+    {
+        "_id": "64629c9b",
+        "name": "Sekhmor",
+        "warband": "Ossiarch Bonereapers",
+        "subfaction": "Thanatek's Tithe",
+        "singleton": true,
+        "grand_alliance": "death",
+        "movement": 5,
+        "toughness": 4,
+        "wounds": 15,
+        "weapons": [
+            {
+                "attacks": 4,
+                "dmg_crit": 4,
+                "dmg_hit": 2,
+                "max_range": 1,
+                "min_range": 0,
+                "runemark": "sword",
+                "strength": 4
+            }
+        ],
+        "runemarks": [
+            "agile"
+        ],
+        "points": 130
+    },
+    {
+        "_id": "c82d3913",
+        "name": "Xar-Tamok",
+        "warband": "Ossiarch Bonereapers",
+        "subfaction": "Thanatek's Tithe",
+        "singleton": true,
+        "grand_alliance": "death",
+        "movement": 3,
+        "toughness": 4,
+        "wounds": 12,
+        "weapons": [
+            {
+                "attacks": 3,
+                "dmg_crit": 4,
+                "dmg_hit": 1,
+                "max_range": 2,
+                "min_range": 0,
+                "runemark": "spear",
+                "strength": 4
+            }
+        ],
+        "runemarks": [
+            "sentience"
+        ],
+        "points": 115
+    },
+    {
+        "_id": "9d57333e",
+        "name": "Medeb-Ahk",
+        "warband": "Ossiarch Bonereapers",
+        "subfaction": "Thanatek's Tithe",
+        "singleton": true,
+        "grand_alliance": "death",
+        "movement": 3,
+        "toughness": 4,
+        "wounds": 12,
+        "weapons": [
+            {
+                "attacks": 3,
+                "dmg_crit": 4,
+                "dmg_hit": 1,
+                "max_range": 2,
+                "min_range": 0,
+                "runemark": "spear",
+                "strength": 4
+            }
+        ],
+        "runemarks": [
+            "sentience"
+        ],
+        "points": 115
     }
 ]

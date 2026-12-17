@@ -810,5 +810,264 @@
         ],
         "runemarks": [],
         "points": 85
+    },
+    {
+        "_id": "8c7d6aca",
+        "name": "Jorvan Kreel, Heir of the Kraken",
+        "warband": "Cities of Sigmar: Castelite Hosts",
+        "subfaction": "",
+        "singleton": true,
+        "grand_alliance": "order",
+        "movement": 5,
+        "toughness": 4,
+        "wounds": 22,
+        "weapons": [
+            {
+                "attacks": 6,
+                "dmg_crit": 3,
+                "dmg_hit": 2,
+                "max_range": 1,
+                "min_range": 0,
+                "runemark": "sword",
+                "strength": 3
+            }
+        ],
+        "runemarks": [
+            "hero",
+            "trapper"
+        ],
+        "points": 170
+    },
+    {
+        "_id": "cfdb1d9b",
+        "name": "Mallus Forgepriest",
+        "warband": "Cities of Sigmar: Castelite Hosts",
+        "subfaction": "",
+        "singleton": false,
+        "grand_alliance": "order",
+        "movement": 4,
+        "toughness": 4,
+        "wounds": 20,
+        "weapons": [
+            {
+                "attacks": 3,
+                "dmg_crit": 3,
+                "dmg_hit": 2,
+                "max_range": 1,
+                "min_range": 0,
+                "runemark": "mace",
+                "strength": 4
+            }
+        ],
+        "runemarks": [
+            "hero",
+            "brute"
+        ],
+        "points": 125
+    },
+    {
+        "_id": "21803a63",
+        "name": "Amethyst Knellmage",
+        "warband": "Cities of Sigmar: Castelite Hosts",
+        "subfaction": "",
+        "singleton": false,
+        "grand_alliance": "order",
+        "movement": 4,
+        "toughness": 3,
+        "wounds": 18,
+        "weapons": [
+            {
+                "attacks": 3,
+                "dmg_crit": 3,
+                "dmg_hit": 1,
+                "max_range": 2,
+                "min_range": 0,
+                "runemark": "scythe",
+                "strength": 3
+            },
+            {
+                "attacks": 2,
+                "dmg_crit": 7,
+                "dmg_hit": 3,
+                "max_range": 7,
+                "min_range": 3,
+                "runemark": "blast",
+                "strength": 3
+            }
+        ],
+        "runemarks": [
+            "hero",
+            "terrifying"
+        ],
+        "points": 115
+    },
+    {
+        "_id": "1d470a76",
+        "name": "Aqshian Pyrocaster",
+        "warband": "Cities of Sigmar: Castelite Hosts",
+        "subfaction": "",
+        "singleton": false,
+        "grand_alliance": "order",
+        "movement": 4,
+        "toughness": 3,
+        "wounds": 18,
+        "weapons": [
+            {
+                "attacks": 4,
+                "dmg_crit": 3,
+                "dmg_hit": 1,
+                "max_range": 1,
+                "min_range": 0,
+                "runemark": "unarmed",
+                "strength": 3
+            },
+            {
+                "attacks": 2,
+                "dmg_crit": 7,
+                "dmg_hit": 3,
+                "max_range": 7,
+                "min_range": 3,
+                "runemark": "blast",
+                "strength": 3
+            }
+        ],
+        "runemarks": [
+            "hero",
+            "frenzied"
+        ],
+        "points": 150
+    },
+    {
+        "_id": "61177757",
+        "name": "Freeguild Gallant",
+        "warband": "Cities of Sigmar: Castelite Hosts",
+        "subfaction": "",
+        "singleton": false,
+        "grand_alliance": "order",
+        "movement": 4,
+        "toughness": 4,
+        "wounds": 12,
+        "weapons": [
+            {
+                "attacks": 3,
+                "dmg_crit": 4,
+                "dmg_hit": 2,
+                "max_range": 1,
+                "min_range": 0,
+                "runemark": "sword",
+                "strength": 3
+            }
+        ],
+        "runemarks": [
+            "champion"
+        ],
+        "points": 85
+    },
+    {
+        "_id": "037f52d7",
+        "name": "Freeguild Grenadier",
+        "warband": "Cities of Sigmar: Castelite Hosts",
+        "subfaction": "",
+        "singleton": false,
+        "grand_alliance": "order",
+        "movement": 4,
+        "toughness": 3,
+        "wounds": 10,
+        "weapons": [
+            {
+                "attacks": 3,
+                "dmg_crit": 4,
+                "dmg_hit": 3,
+                "max_range": 2,
+                "min_range": 0,
+                "runemark": "axe",
+                "strength": 4
+            },
+            {
+                "attacks": 2,
+                "dmg_crit": 4,
+                "dmg_hit": 2,
+                "max_range": 8,
+                "min_range": 0,
+                "runemark": "ranged",
+                "strength": 4
+            }
+        ],
+        "runemarks": [
+            "scout"
+        ],
+        "points": 100
+    },
+    {
+        "_id": "65660ef6",
+        "name": "Freeguild Grenadier Sapper",
+        "warband": "Cities of Sigmar: Castelite Hosts",
+        "subfaction": "",
+        "singleton": false,
+        "grand_alliance": "order",
+        "movement": 4,
+        "toughness": 3,
+        "wounds": 10,
+        "weapons": [
+            {
+                "attacks": 3,
+                "dmg_crit": 4,
+                "dmg_hit": 3,
+                "max_range": 2,
+                "min_range": 0,
+                "runemark": "axe",
+                "strength": 4
+            },
+            {
+                "attacks": 2,
+                "dmg_crit": 4,
+                "dmg_hit": 2,
+                "max_range": 8,
+                "min_range": 0,
+                "runemark": "ranged",
+                "strength": 4
+            }
+        ],
+        "runemarks": [
+            "scout",
+            "terrifying"
+        ],
+        "points": 115
+    },
+    {
+        "_id": "023beba3",
+        "name": "Cindergout",
+        "warband": "Cities of Sigmar: Castelite Hosts",
+        "subfaction": "",
+        "singleton": false,
+        "grand_alliance": "order",
+        "movement": 4,
+        "toughness": 3,
+        "wounds": 10,
+        "weapons": [
+            {
+                "attacks": 2,
+                "dmg_crit": 3,
+                "dmg_hit": 1,
+                "max_range": 1,
+                "min_range": 0,
+                "runemark": "unarmed",
+                "strength": 3
+            },
+            {
+                "attacks": 6,
+                "dmg_crit": 2,
+                "dmg_hit": 2,
+                "max_range": 6,
+                "min_range": 0,
+                "runemark": "blast",
+                "strength": 1
+            }
+        ],
+        "runemarks": [
+            "scout",
+            "berserker"
+        ],
+        "points": 100
     }
 ]

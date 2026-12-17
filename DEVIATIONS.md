@@ -29,3 +29,46 @@ where the data does not follow the published rules, with the reason.
   Chosen Axes fighters are in Khazalite Holds (see the entry above), and the ability stays with them.
 - **Effect:** Mad Maegrim, Tefk Flamebearer, Vol Orrukbane and Fjul-Grimnir get The Chosen Kin. No other fighter
   gets it.
+
+## The Maggotkin of Nurgle use the old profiles and abilities
+
+- **Data:** `data/chaos/maggotkin_of_nurgle/` has the fighters and abilities of the former factions Maggotkin of
+  Nurgle: Daemons and Maggotkin of Nurgle: Rotbringers. Their `warband` is now Maggotkin of Nurgle.
+- **Source:** the Autumn 2026 rules update combines the two factions into one faction, Maggotkin of Nurgle. It also
+  replaces the fighter profiles and abilities on pages 100-103 of the Warcry Compendium with those in the Maggotkin of
+  Nurgle Compendium Update.
+- **Deviation:** the data has the one combined faction, but keeps the replaced profiles and abilities. Each fighter that
+  is in the Autumn 2026 points list has the points from that list. Plagueridden, Plaguebringer, the 5 old Putrid
+  Blightking profiles and Harbinger of Decay with Doom Bell are not in the list, so they keep their old points. The
+  fighters that are only in the list (Cankerborn, Pestigor, Pox-Wretch, Putrid Blightking, Rotsword and Sloven Knight)
+  are not in the data.
+- **Reason:** the Maggotkin of Nurgle Compendium Update is not available yet.
+- **Effect:**
+  - A fighter can have new points with an old profile. The new profile with the same name can be different.
+  - Each fighter gets the abilities of both former factions for which it has the runemarks. For example, a Plaguebearer
+    gets Spurting Mucus, and a Lord of Plagues gets Menacing Overseer.
+  - Impossible to Wound, Venomous Sting and Grandfather's Blessing were in both factions with the same text. The data
+    has each of them once. Grandfather's Blessing needs only the Hero runemark, as it did for the Rotbringers.
+  - The faction has two battle traits, Infection Vectors and Disease-ridden. No source says which one applies.
+
+## There are two Vanari Lord Regents
+
+- **Data:** `data/order/lumineth_realm-lords/lumineth_realm-lords_fighters.json` has two fighters with the name Vanari
+  Lord Regent: one with the Mount runemark (`_id` `6f24b3ed`, 235 points) and one on foot (`_id` `1e4b02f9`, 220 points).
+- **Source:** the Autumn 2026 rules update adds the profile on foot and does not remove the mounted profile. The Autumn
+  2026 points list has only one Vanari Lord Regent, with 220 points, and does not say which profile it is for.
+- **Deviation:** the data gives the 220 points to the profile on foot. The mounted profile keeps its old 235 points,
+  which are not in the points list.
+- **Reason:** both profiles are valid, and each fighter in the data needs a points value.
+- **Effect:** the name does not identify one fighter. Use the `_id`.
+
+## The Knight-Questor does not have the Questor Soulsworn runemark
+
+- **Data:** the Knight-Questor (`_id` `b1186552`) in
+  `data/order/stormcast_eternals_thunderstrike_stormcast/stormcast_eternals_thunderstrike_stormcast_fighters.json` has
+  the `warband` Stormcast Eternals Thunderstrike Stormcast only.
+- **Source:** the Autumn 2026 rules update adds the Questor Soulsworn runemark to this fighter's profile.
+- **Deviation:** the fighter does not have the Questor Soulsworn runemark.
+- **Reason:** a fighter in the data has only one faction runemark: the value of its `warband` field.
+- **Effect:** the published files show the Knight-Questor in Thunderstrike Stormcast only, and it does not get the
+  Questor Soulsworn abilities.

@@ -104,7 +104,7 @@
         "name": "Drag and Maul",
         "warband": "universal",
         "cost": "triple",
-        "description": "Pick a visible enemy fighter within 6\" of this monster. Remove that fighter from the battlefield and set them up within 1\" of this monster. Then, roll a number of dice equal to the value of this ability. For each 4+, allocate 3 damage points to that fighter.",
+        "description": "Pick a visible enemy fighter within 3\" of this monster. That fighter makes a bonus move action of 3\" directly towards this monster, as if they were jumping. When doing so, they can move away from enemy fighters within 1\" at the start of that move action. If that fighter finishes that move action within 1\" of this monster, roll a dice. On a 3+, allocate 3 damage points to that fighter.",
         "runemarks": [
             "monster"
         ]

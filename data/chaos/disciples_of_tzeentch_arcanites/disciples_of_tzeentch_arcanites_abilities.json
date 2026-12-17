@@ -143,5 +143,16 @@
         "cost": "quad",
         "description": "This fighter makes a bonus attack action. In addition, if that bonus attack action has the Blast runemark, add half the value of this ablilty (rounding up) to the Attacks and Strength characteristics of that bonus attack action.",
         "runemarks": []
+    },
+    {
+        "_id": "217fe23e",
+        "name": "Long in the Planning",
+        "warband": "Disciples of Tzeentch: Arcanites",
+        "cost": "triple",
+        "description": "For the rest of the battle round, friendly fighters with the Disciples of Tzeentch: Arcanites runemark are illusory while they are within 6\" of this fighter.\n\nEach time an enemy fighter finishes a move action within 1\" of a friendly illusory fighter, you can pick another friendly fighter within 6\" of that friendly illusory fighter. For each of those friendly fighters, pick a point on a platform or the battlefield floor that is within 1\" of them and within 1\" of all enemy fighters that they are within 1\" of.\n\nRemove those friendly fighters from the battlefield and set them up with their base touching the point picked for the other fighter. If a fighter cannot be set up on a platform or the battlefield floor, this ability has no effect.",
+        "runemarks": [
+            "hero",
+            "bulwark"
+        ]
     }
 ]

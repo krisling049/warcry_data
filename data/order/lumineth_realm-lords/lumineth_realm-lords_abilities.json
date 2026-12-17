@@ -150,5 +150,60 @@
         "runemarks": [
             "hero"
         ]
+    },
+    {
+        "_id": "0992d6ea",
+        "name": "Shining Example",
+        "warband": "Lumineth Realm-lords",
+        "cost": "triple",
+        "description": "For the rest of the battle round, melee attack actions made by visible friendly fighters with the Lumineth Realm-lords and Warrior runemarks and that do not have the Mount runemark score critical hits on a 4+ while they are within 6\" of this fighter.",
+        "runemarks": [
+            "hero",
+            "icon-bearer"
+        ]
+    },
+    {
+        "_id": "6d86d345",
+        "name": "Aided by Tzul",
+        "warband": "Thyrielle's Zephyrites",
+        "cost": "passive",
+        "description": "In the first initiative phase, after the initiative roll, set up a friendly Tzul token within 6\" of any friendly fighters with the Thyrielle's Zephyrites runemark. In each subsequent initiative phase, after the initiative roll, you can pick a point on a platform or the battlefield floor within 6\" of a friendly Tzul token and more than 1\" from all fighters (friendly and enemy). Remove that token from the battlefield and then set it up with its base touching the point you picked.\n\nA Tzul token must be mounted on a 25mm base. Its position should be noted if an enemy fighter would finish a move action on top of it, and it is ignored for purposes of visibility.",
+        "runemarks": []
+    },
+    {
+        "_id": "efc5a770",
+        "name": "Hurricane Aid",
+        "warband": "Thyrielle's Zephyrites",
+        "cost": "double",
+        "description": "Add 1 to the Attacks characteristic of the next missile attack action made by this fighter this activation. If the target of that attack action is within 6\" of a friendly Tzul token, add 2 to the Attacks characteristic of that missile attack action instead.\n\nThat missile attack action can be made against an enemy fighter even if they are within 1\" of another fighter from the attacking fighter's warband.",
+        "runemarks": [
+            "ferocious"
+        ]
+    },
+    {
+        "_id": "5726c4f7",
+        "name": "Zephyr Leap",
+        "warband": "Thyrielle's Zephyrites",
+        "cost": "double",
+        "description": "Until the end of this fighter's activation, this fighter can fly when making move actions. If they start a move action within 3\" of a friendly Tzul token, add 1 to their Move characteristic for that move action.",
+        "runemarks": []
+    },
+    {
+        "_id": "ce85cc23",
+        "name": "One with the Wind",
+        "warband": "Thyrielle's Zephyrites",
+        "cost": "double",
+        "description": "Remove a friendly Tzul token from the battlefield and set it up again on a platform or the battlefield floor more than 1\" from all fighters (friendly and enemy).",
+        "runemarks": [
+            "icon-bearer"
+        ]
+    },
+    {
+        "_id": "08080228",
+        "name": "Cyclonic Pull",
+        "warband": "Thyrielle's Zephyrites",
+        "cost": "triple",
+        "description": "Pick an enemy fighter within 6\" of a friendly Tzul token and roll a number of dice equal to the value of this ability. That enemy fighter makes a bonus move action directly towards this fighter, as if they were jumping, of a number of inches equal to the total number of 3+ rolled for this ability. When doing so, they can move away from enemy fighters within 1\" at the start of that move action.",
+        "runemarks": []
     }
 ]
