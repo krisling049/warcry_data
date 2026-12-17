@@ -69,7 +69,7 @@
             }
         ],
         "runemarks": [],
-        "points": 75
+        "points": 70
     },
     {
         "_id": "68ef8142",
@@ -93,7 +93,7 @@
             }
         ],
         "runemarks": [],
-        "points": 80
+        "points": 75
     },
     {
         "_id": "546a5335",
@@ -234,7 +234,7 @@
             "fly",
             "agile"
         ],
-        "points": 145
+        "points": 135
     },
     {
         "_id": "f3d4d037",
@@ -261,7 +261,7 @@
             "fly",
             "agile"
         ],
-        "points": 150
+        "points": 140
     },
     {
         "_id": "48b81a14",
@@ -412,7 +412,7 @@
             "hero",
             "trapper"
         ],
-        "points": 195
+        "points": 175
     },
     {
         "_id": "4e311d0a",
@@ -440,7 +440,7 @@
             "hero",
             "agile"
         ],
-        "points": 210
+        "points": 200
     },
     {
         "_id": "ee8cbcfe",
@@ -540,7 +540,7 @@
             "hero",
             "elite"
         ],
-        "points": 245
+        "points": 225
     },
     {
         "_id": "06594d76",
@@ -567,7 +567,7 @@
             "hero",
             "elite"
         ],
-        "points": 255
+        "points": 230
     },
     {
         "_id": "be4abc6c",
@@ -594,7 +594,7 @@
             "hero",
             "mystic"
         ],
-        "points": 275
+        "points": 255
     },
     {
         "_id": "e9358ecb",
@@ -1069,5 +1069,40 @@
         ],
         "runemarks": [],
         "points": 130
+    },
+    {
+        "_id": "ee5fec93",
+        "name": "Blood Hag",
+        "warband": "Daughters of Khaine",
+        "subfaction": "",
+        "singleton": false,
+        "grand_alliance": "order",
+        "movement": 5,
+        "toughness": 4,
+        "wounds": 12,
+        "weapons": [
+            {
+                "attacks": 3,
+                "dmg_crit": 4,
+                "dmg_hit": 2,
+                "max_range": 2,
+                "min_range": 0,
+                "runemark": "spear",
+                "strength": 4
+            },
+            {
+                "attacks": 2,
+                "dmg_crit": 2,
+                "dmg_hit": 2,
+                "max_range": 8,
+                "min_range": 0,
+                "runemark": "ranged",
+                "strength": 2
+            }
+        ],
+        "runemarks": [
+            "brute"
+        ],
+        "points": 100
     }
 ]

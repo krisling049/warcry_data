@@ -1,9 +1,14 @@
 {
     "grand_alliance": "chaos",
-    "warband": "Maggotkin of Nurgle: Rotbringers",
+    "warband": "Maggotkin of Nurgle",
     "bladeborn": false,
     "heroes_all": false,
     "subfactions": [
+        {
+            "runemark": "Grandfather's Gardeners",
+            "bladeborn": false,
+            "heroes_all": false
+        },
         {
             "runemark": "The Wurmspat",
             "bladeborn": true,

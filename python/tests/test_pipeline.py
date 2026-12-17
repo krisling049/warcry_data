@@ -212,6 +212,24 @@ def test_index_links_exactly_the_published_files(tmp_path: Path) -> None:
         written - {'index.html', 'stale.json'})
 
 
+def test_additional_faction_runemark_gives_abilities(data_dir: Path) -> None:
+    fighters = read(fighters_file(data_dir))[:2]
+    fighters[0]['runemarks'] = ['hero', 'Blacktalons']
+    fighters[1]['runemarks'] = ['hero']
+    write(fighters_file(data_dir), fighters)
+    blacktalons = data_dir / 'order' / 'blacktalons'
+    shutil.copytree(PROJECT_DATA / 'order' / 'blacktalons', blacktalons)
+    abilities = read(blacktalons / 'blacktalons_abilities.json')[:2]
+    abilities[0]['runemarks'] = ['hero']
+    abilities[1]['runemarks'] = ['priest']
+    write(blacktalons / 'blacktalons_abilities.json', abilities)
+
+    gained = {f.name: [a.name for a in f.abilities if a.warband == 'Blacktalons']
+              for f in WarbandDataPipeline(src=data_dir).fighters if f.warband == 'Twistweald'}
+
+    assert gained == {fighters[0]['name']: [abilities[0]['name']], fighters[1]['name']: []}
+
+
 def test_tts_ability_references_resolve(tmp_path: Path) -> None:
     WarbandDataPipeline().export_all(tmp_path)
     ability_ids = {a['_id'] for a in read(tmp_path / 'abilities_battletraits.json')}

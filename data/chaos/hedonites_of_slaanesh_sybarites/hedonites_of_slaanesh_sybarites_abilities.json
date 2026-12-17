@@ -122,5 +122,16 @@
         "cost": "quad",
         "description": "This fighter makes a bonus attack action. In addition, if either this fighter or the target of the attack has any damage points allocated to them, add 1 to the Attacks characteristic of that bonus attack action. If both this fighter and the target fighter have any damage points allocated to them, add 3 to the Attacks characteristic of that bonus attack action instead.",
         "runemarks": []
+    },
+    {
+        "_id": "a360a387",
+        "name": "Slaughterous Celebrants",
+        "warband": "Hedonites of Slaanesh: Sybarites",
+        "cost": "double",
+        "description": "For the rest of the battle round, the first time each visible friendly fighter with the Hedonites of Slaanesh: Sybarites runemark that is within 9\" of this fighter makes a melee attack action, if that fighter started their activation within 1\" of an enemy fighter, add 2 to the Attacks characteristic of that attack action. If that fighter has the Berserker and/or Warrior runemarks, also add 1 to the Strength characteristic of that attack action.",
+        "runemarks": [
+            "hero",
+            "agile"
+        ]
     }
 ]
