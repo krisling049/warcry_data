@@ -15,6 +15,17 @@ where the data does not follow the published rules, with the reason.
 - **Effect:** the published files show the 4 fighters in Khazalite Holds only, and they get the Khazalite Holds
   abilities.
 
+## The Chosen Axes have the Grimmdron runemark
+
+- **Data:** Mad Maegrim, Tefk Flamebearer, Vol Orrukbane and Fjul-Grimnir have `grimmdron` in their `runemarks` in
+  `data/order/khazalite_holds/khazalite_holds_fighters.json`.
+- **Source:** the December 2026 Khazalite Holds warband rules give the Chosen Axes fighters the Khazalite Holds
+  runemark. They do not say whether these fighters also have the Grimmdron runemark.
+- **Deviation:** no source gives the Grimmdron runemark to the Chosen Axes fighters.
+- **Reason:** this is a community request. Games Workshop left it unclear whether these fighters have the runemark.
+- **Effect:** abilities that affect friendly fighters with the Grimmdron runemark, such as Magmic Passage, affect these
+  4 fighters. Fjul-Grimnir, who also has the Hero and Brute runemarks, gets Commanding Presence.
+
 ## The Chosen Kin is in Khazalite Holds
 
 - **Data:** the ability The Chosen Kin (`_id` `3382fbfd`) is in
