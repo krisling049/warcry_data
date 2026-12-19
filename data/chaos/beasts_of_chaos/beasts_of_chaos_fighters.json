@@ -2,10 +2,7 @@
     {
         "_id": "1655db3c",
         "name": "Gor with Pair of Gor Blades",
-        "warband": "Beasts of Chaos",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 5,
         "toughness": 3,
         "wounds": 10,
@@ -20,16 +17,15 @@
                 "strength": 3
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Beasts of Chaos"
+        ],
         "points": 60
     },
     {
         "_id": "d669a472",
         "name": "Ungor with Ungor Blade and Half-shield",
-        "warband": "Beasts of Chaos",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 5,
         "toughness": 4,
         "wounds": 8,
@@ -44,16 +40,15 @@
                 "strength": 3
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Beasts of Chaos"
+        ],
         "points": 60
     },
     {
         "_id": "c116073a",
         "name": "Ungor with Gnarled Shortspear and Half-shield",
-        "warband": "Beasts of Chaos",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 5,
         "toughness": 4,
         "wounds": 8,
@@ -68,16 +63,15 @@
                 "strength": 3
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Beasts of Chaos"
+        ],
         "points": 60
     },
     {
         "_id": "b8f9a8a2",
         "name": "Gor with Gor Blade and Beastshield",
-        "warband": "Beasts of Chaos",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 5,
         "toughness": 4,
         "wounds": 10,
@@ -92,16 +86,15 @@
                 "strength": 3
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Beasts of Chaos"
+        ],
         "points": 65
     },
     {
         "_id": "8c7144ee",
         "name": "Ungor Raider",
-        "warband": "Beasts of Chaos",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 5,
         "toughness": 3,
         "wounds": 8,
@@ -126,6 +119,7 @@
             }
         ],
         "runemarks": [
+            "Beasts of Chaos",
             "scout"
         ],
         "points": 90
@@ -133,10 +127,7 @@
     {
         "_id": "2e8a3461",
         "name": "Ungor Halfhorn",
-        "warband": "Beasts of Chaos",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 5,
         "toughness": 4,
         "wounds": 12,
@@ -152,6 +143,7 @@
             }
         ],
         "runemarks": [
+            "Beasts of Chaos",
             "hero"
         ],
         "points": 95
@@ -159,10 +151,7 @@
     {
         "_id": "92cac2c6",
         "name": "Bestigor",
-        "warband": "Beasts of Chaos",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 5,
         "toughness": 4,
         "wounds": 12,
@@ -178,6 +167,7 @@
             }
         ],
         "runemarks": [
+            "Beasts of Chaos",
             "warrior"
         ],
         "points": 100
@@ -185,10 +175,7 @@
     {
         "_id": "bb4c44db",
         "name": "Centigor",
-        "warband": "Beasts of Chaos",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 10,
         "toughness": 4,
         "wounds": 18,
@@ -204,6 +191,7 @@
             }
         ],
         "runemarks": [
+            "Beasts of Chaos",
             "mount"
         ],
         "points": 120
@@ -211,10 +199,7 @@
     {
         "_id": "febce640",
         "name": "Ungor Raider Halfhorn",
-        "warband": "Beasts of Chaos",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 5,
         "toughness": 3,
         "wounds": 12,
@@ -239,6 +224,7 @@
             }
         ],
         "runemarks": [
+            "Beasts of Chaos",
             "hero",
             "scout"
         ],
@@ -247,10 +233,7 @@
     {
         "_id": "61f081de",
         "name": "Foe-render",
-        "warband": "Beasts of Chaos",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 5,
         "toughness": 4,
         "wounds": 15,
@@ -266,6 +249,7 @@
             }
         ],
         "runemarks": [
+            "Beasts of Chaos",
             "hero"
         ],
         "points": 140
@@ -273,10 +257,7 @@
     {
         "_id": "63978f39",
         "name": "Great Bray-Shaman",
-        "warband": "Beasts of Chaos",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 5,
         "toughness": 4,
         "wounds": 20,
@@ -301,6 +282,7 @@
             }
         ],
         "runemarks": [
+            "Beasts of Chaos",
             "hero",
             "mystic"
         ],
@@ -309,10 +291,7 @@
     {
         "_id": "018a026d",
         "name": "Gouge-horn",
-        "warband": "Beasts of Chaos",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 5,
         "toughness": 4,
         "wounds": 16,
@@ -328,6 +307,7 @@
             }
         ],
         "runemarks": [
+            "Beasts of Chaos",
             "hero",
             "warrior"
         ],
@@ -336,10 +316,7 @@
     {
         "_id": "f59c732e",
         "name": "Bullgor with Axe and Bullshield",
-        "warband": "Beasts of Chaos",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 5,
         "toughness": 5,
         "wounds": 30,
@@ -355,6 +332,7 @@
             }
         ],
         "runemarks": [
+            "Beasts of Chaos",
             "brute"
         ],
         "points": 175
@@ -362,10 +340,7 @@
     {
         "_id": "9562ae71",
         "name": "Beastlord",
-        "warband": "Beasts of Chaos",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 5,
         "toughness": 4,
         "wounds": 22,
@@ -381,6 +356,7 @@
             }
         ],
         "runemarks": [
+            "Beasts of Chaos",
             "hero",
             "champion"
         ],
@@ -389,10 +365,7 @@
     {
         "_id": "9f759b99",
         "name": "Bullgor with Paired Bullgor Axes",
-        "warband": "Beasts of Chaos",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 5,
         "toughness": 4,
         "wounds": 30,
@@ -408,6 +381,7 @@
             }
         ],
         "runemarks": [
+            "Beasts of Chaos",
             "brute"
         ],
         "points": 185
@@ -415,10 +389,7 @@
     {
         "_id": "557a1d35",
         "name": "Gorehoof",
-        "warband": "Beasts of Chaos",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 10,
         "toughness": 4,
         "wounds": 22,
@@ -434,6 +405,7 @@
             }
         ],
         "runemarks": [
+            "Beasts of Chaos",
             "hero",
             "mount"
         ],
@@ -442,10 +414,7 @@
     {
         "_id": "17e0e811",
         "name": "Bullgor with Bullgor Great Axe",
-        "warband": "Beasts of Chaos",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 5,
         "toughness": 4,
         "wounds": 30,
@@ -461,6 +430,7 @@
             }
         ],
         "runemarks": [
+            "Beasts of Chaos",
             "brute"
         ],
         "points": 195
@@ -468,10 +438,7 @@
     {
         "_id": "95403f6b",
         "name": "Dragon Ogor with Draconic Crusher",
-        "warband": "Beasts of Chaos",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 6,
         "toughness": 4,
         "wounds": 30,
@@ -487,6 +454,7 @@
             }
         ],
         "runemarks": [
+            "Beasts of Chaos",
             "destroyer"
         ],
         "points": 200
@@ -494,10 +462,7 @@
     {
         "_id": "5bf4ceb8",
         "name": "Dragon Ogor with Draconic War-glaive",
-        "warband": "Beasts of Chaos",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 6,
         "toughness": 4,
         "wounds": 30,
@@ -513,6 +478,7 @@
             }
         ],
         "runemarks": [
+            "Beasts of Chaos",
             "destroyer"
         ],
         "points": 205
@@ -520,10 +486,7 @@
     {
         "_id": "c02e9e9b",
         "name": "Dragon Ogor with Paired Ancient Weapons",
-        "warband": "Beasts of Chaos",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 6,
         "toughness": 4,
         "wounds": 30,
@@ -539,6 +502,7 @@
             }
         ],
         "runemarks": [
+            "Beasts of Chaos",
             "destroyer"
         ],
         "points": 210
@@ -546,10 +510,7 @@
     {
         "_id": "6ecdea98",
         "name": "Bloodkine with Bullgor Axe and Bullshield",
-        "warband": "Beasts of Chaos",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 5,
         "toughness": 5,
         "wounds": 35,
@@ -565,6 +526,7 @@
             }
         ],
         "runemarks": [
+            "Beasts of Chaos",
             "hero",
             "brute"
         ],
@@ -573,10 +535,7 @@
     {
         "_id": "c5b9b447",
         "name": "Bloodkine with Bullgor Great Axe",
-        "warband": "Beasts of Chaos",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 5,
         "toughness": 4,
         "wounds": 35,
@@ -592,6 +551,7 @@
             }
         ],
         "runemarks": [
+            "Beasts of Chaos",
             "hero",
             "brute"
         ],
@@ -600,10 +560,7 @@
     {
         "_id": "913e6113",
         "name": "Bloodkine with Paired Bullgor Axes",
-        "warband": "Beasts of Chaos",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 5,
         "toughness": 4,
         "wounds": 35,
@@ -619,6 +576,7 @@
             }
         ],
         "runemarks": [
+            "Beasts of Chaos",
             "hero",
             "brute"
         ],
@@ -627,10 +585,7 @@
     {
         "_id": "109c933d",
         "name": "Cockatrice",
-        "warband": "Beasts of Chaos",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 10,
         "toughness": 4,
         "wounds": 30,
@@ -646,6 +601,7 @@
             }
         ],
         "runemarks": [
+            "Beasts of Chaos",
             "fly",
             "beast",
             "berserker"
@@ -655,10 +611,7 @@
     {
         "_id": "f8397db2",
         "name": "Dragon Ogor Shaggoth",
-        "warband": "Beasts of Chaos",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 6,
         "toughness": 4,
         "wounds": 35,
@@ -674,6 +627,7 @@
             }
         ],
         "runemarks": [
+            "Beasts of Chaos",
             "hero",
             "destroyer"
         ],
@@ -682,10 +636,7 @@
     {
         "_id": "c610c60b",
         "name": "Doombull",
-        "warband": "Beasts of Chaos",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 5,
         "toughness": 4,
         "wounds": 38,
@@ -701,6 +652,7 @@
             }
         ],
         "runemarks": [
+            "Beasts of Chaos",
             "hero",
             "brute"
         ],
@@ -709,10 +661,7 @@
     {
         "_id": "526c3638",
         "name": "Korsh 'the Sneak'",
-        "warband": "Beasts of Chaos",
-        "subfaction": "Grashrak's Despoilers",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 5,
         "toughness": 3,
         "wounds": 10,
@@ -727,16 +676,16 @@
                 "strength": 3
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Beasts of Chaos",
+            "Grashrak's Despoilers"
+        ],
         "points": 65
     },
     {
         "_id": "ee7ac29e",
         "name": "Murghoth Half-Horn",
-        "warband": "Beasts of Chaos",
-        "subfaction": "Grashrak's Despoilers",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 5,
         "toughness": 3,
         "wounds": 10,
@@ -751,16 +700,16 @@
                 "strength": 3
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Beasts of Chaos",
+            "Grashrak's Despoilers"
+        ],
         "points": 65
     },
     {
         "_id": "c037429d",
         "name": "Gnarl",
-        "warband": "Beasts of Chaos",
-        "subfaction": "Grashrak's Despoilers",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 5,
         "toughness": 3,
         "wounds": 10,
@@ -785,6 +734,8 @@
             }
         ],
         "runemarks": [
+            "Beasts of Chaos",
+            "Grashrak's Despoilers",
             "scout"
         ],
         "points": 85
@@ -792,10 +743,7 @@
     {
         "_id": "d44b75b4",
         "name": "Ushkor",
-        "warband": "Beasts of Chaos",
-        "subfaction": "Grashrak's Despoilers",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 5,
         "toughness": 3,
         "wounds": 10,
@@ -820,6 +768,8 @@
             }
         ],
         "runemarks": [
+            "Beasts of Chaos",
+            "Grashrak's Despoilers",
             "scout"
         ],
         "points": 85
@@ -827,10 +777,7 @@
     {
         "_id": "6d70c1b4",
         "name": "Draknar",
-        "warband": "Beasts of Chaos",
-        "subfaction": "Grashrak's Despoilers",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 5,
         "toughness": 4,
         "wounds": 18,
@@ -846,6 +793,8 @@
             }
         ],
         "runemarks": [
+            "Beasts of Chaos",
+            "Grashrak's Despoilers",
             "warrior"
         ],
         "points": 125
@@ -853,10 +802,7 @@
     {
         "_id": "c810fb18",
         "name": "Grashrak Fellhoof",
-        "warband": "Beasts of Chaos",
-        "subfaction": "Grashrak's Despoilers",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 5,
         "toughness": 4,
         "wounds": 25,
@@ -881,6 +827,8 @@
             }
         ],
         "runemarks": [
+            "Beasts of Chaos",
+            "Grashrak's Despoilers",
             "hero",
             "mystic"
         ],

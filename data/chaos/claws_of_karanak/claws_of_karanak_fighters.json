@@ -2,10 +2,7 @@
     {
         "_id": "4a8e796c",
         "name": "Blood Whelp with Barb-Spear",
-        "warband": "Claws of Karanak",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 5,
         "toughness": 3,
         "wounds": 12,
@@ -21,6 +18,7 @@
             }
         ],
         "runemarks": [
+            "Claws of Karanak",
             "agile"
         ],
         "points": 75
@@ -28,10 +26,7 @@
     {
         "_id": "31b6f571",
         "name": "Blood Whelp with Claw-Flail",
-        "warband": "Claws of Karanak",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 5,
         "toughness": 3,
         "wounds": 12,
@@ -47,6 +42,7 @@
             }
         ],
         "runemarks": [
+            "Claws of Karanak",
             "agile"
         ],
         "points": 75
@@ -54,10 +50,7 @@
     {
         "_id": "5c857cbf",
         "name": "Brutaliser with Shredder Blade and Meat Hook",
-        "warband": "Claws of Karanak",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 5,
         "toughness": 3,
         "wounds": 15,
@@ -73,6 +66,7 @@
             }
         ],
         "runemarks": [
+            "Claws of Karanak",
             "terrifying"
         ],
         "points": 105
@@ -80,10 +74,7 @@
     {
         "_id": "4e7ef80d",
         "name": "Brutaliser with Shredder Blades",
-        "warband": "Claws of Karanak",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 5,
         "toughness": 3,
         "wounds": 15,
@@ -98,16 +89,15 @@
                 "strength": 4
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Claws of Karanak"
+        ],
         "points": 110
     },
     {
         "_id": "b2e7309e",
         "name": "Hound of Wrath",
-        "warband": "Claws of Karanak",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 7,
         "toughness": 4,
         "wounds": 18,
@@ -123,6 +113,7 @@
             }
         ],
         "runemarks": [
+            "Claws of Karanak",
             "agile",
             "beast"
         ],
@@ -131,10 +122,7 @@
     {
         "_id": "8fb0c3ff",
         "name": "Packlord",
-        "warband": "Claws of Karanak",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 5,
         "toughness": 4,
         "wounds": 20,
@@ -150,6 +138,7 @@
             }
         ],
         "runemarks": [
+            "Claws of Karanak",
             "hero"
         ],
         "points": 185

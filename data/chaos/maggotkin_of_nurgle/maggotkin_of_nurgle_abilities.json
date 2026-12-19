@@ -2,20 +2,20 @@
     {
         "_id": "d1c3e90e",
         "name": "Acidic Slime Trail",
-        "warband": "Maggotkin of Nurgle",
         "cost": "double",
         "description": "Pick a visible enemy fighter within 1\" of this fighter. This fighter makes a bonus disengage action. Then, allocate a number of damage points to that fighter equal to the value of this ability.",
         "runemarks": [
+            "Maggotkin of Nurgle",
             "ferocious"
         ]
     },
     {
         "_id": "7b88e541",
         "name": "Jolly Gutpipes",
-        "warband": "Maggotkin of Nurgle",
         "cost": "double",
         "description": "Until the end of the battle round, add 1 to the Move characteristic of friendly fighters while they make a move action that starts within 7\" of this fighter.",
         "runemarks": [
+            "Maggotkin of Nurgle",
             "hero",
             "agile"
         ]
@@ -23,48 +23,49 @@
     {
         "_id": "36191fb0",
         "name": "Disgustingly Resilient",
-        "warband": "Maggotkin of Nurgle",
         "cost": "double",
         "description": "Roll a number of dice equal to the value of this ability. For each roll of 3+, remove up to 1 damage point allocated to this fighter.",
-        "runemarks": []
+        "runemarks": [
+            "Maggotkin of Nurgle"
+        ]
     },
     {
         "_id": "e4fcbd83",
         "name": "Venomous Sting",
-        "warband": "Maggotkin of Nurgle",
         "cost": "double",
         "description": "Pick a visible enemy fighter within 1\" of this fighter and roll a dice. On a roll of 2+, until the end of this battle round, that fighter cannot make move actions or disengage actions.",
         "runemarks": [
+            "Maggotkin of Nurgle",
             "destroyer"
         ]
     },
     {
         "_id": "4ba7bd21",
         "name": "Cloud of Flies",
-        "warband": "Maggotkin of Nurgle",
         "cost": "triple",
         "description": "Until the end of the battle round, subtract 1 from the Attacks characteristic (to a minimum of 1) of attack actions that target this fighter.",
         "runemarks": [
+            "Maggotkin of Nurgle",
             "warrior"
         ]
     },
     {
         "_id": "eb4c8d1f",
         "name": "Menacing Overseer",
-        "warband": "Maggotkin of Nurgle",
         "cost": "quad",
         "description": "Until the end of the battle round, add 1 to the Attacks characteristic of melee attack actions made by visible friendly fighters while they are within 9\" of this fighter.",
         "runemarks": [
+            "Maggotkin of Nurgle",
             "hero"
         ]
     },
     {
         "_id": "bc938e66",
         "name": "Disgusting Sneeze",
-        "warband": "Maggotkin of Nurgle",
         "cost": "triple",
         "description": "Pick a visible enemy fighter within 7\" of this fighter and roll a number of dice equal to the value of this ability. For each roll of 2+, allocate 1 damage point to that fighter.",
         "runemarks": [
+            "Maggotkin of Nurgle",
             "hero",
             "champion"
         ]
@@ -72,64 +73,67 @@
     {
         "_id": "26f3ceec",
         "name": "Endless Swarm",
-        "warband": "Maggotkin of Nurgle",
         "cost": "quad",
         "description": "Remove a number of damage points allocated to this fighter up to double the value of this ability.",
         "runemarks": [
+            "Maggotkin of Nurgle",
             "minion"
         ]
     },
     {
         "_id": "7c142afa",
         "name": "Impossible to Wound",
-        "warband": "Maggotkin of Nurgle",
         "cost": "reaction",
         "description": "A fighter can make this reaction when they are targeted by a melee attack action but before the hit rolls are made. Subtract 1 from the damage points allocated to this fighter by each hit from that attack action (to a minimum of 1).",
-        "runemarks": []
+        "runemarks": [
+            "Maggotkin of Nurgle"
+        ]
     },
     {
         "_id": "a2de23f6",
         "name": "Infection Vectors",
-        "warband": "Maggotkin of Nurgle",
         "cost": "battletrait",
         "description": "At the start of each battle round, roll a dice for each enemy fighter within 1\" of one or more friendly fighters. On a roll of 5+, allocate 1 damage point to that fighter. Enemy fighters with this battle trait or the 'Disease-ridden' battle trait cannot be affected.",
-        "runemarks": []
+        "runemarks": [
+            "Maggotkin of Nurgle"
+        ]
     },
     {
         "_id": "b1cb3ec1",
         "name": "Growing Infections",
-        "warband": "Grandfather's Gardeners",
         "cost": "double",
         "description": "Give this fighter a cycle counter and roll a dice. If the roll is equal to or less than the value of this ability, you gain the ability dice you spent to use this ability, at the same value. For the rest of the battle round, add 1 to the critical damage value of this fighter's melee weapon for each cycle counter they have. Cycle counters are not discarded at the end of the battle round.",
-        "runemarks": []
+        "runemarks": [
+            "Grandfather's Gardeners"
+        ]
     },
     {
         "_id": "1f8ac0c8",
         "name": "Sucking Proboscis",
-        "warband": "Grandfather's Gardeners",
         "cost": "double",
         "description": "Pick a visible enemy fighter within 1\" of this fighter to be the target and roll a dice. Allocate a number of damage points to the target equal to the roll. If you allocate 5 or more damage points to the target using this ability, this fighter is taken down.",
         "runemarks": [
+            "Grandfather's Gardeners",
             "beast"
         ]
     },
     {
         "_id": "ee0bc964",
         "name": "The Grand Cycle of Decay",
-        "warband": "Grandfather's Gardeners",
         "cost": "triple",
         "description": "Each friendly fighter's cycle counters must be given to another friendly fighter on the battlefield with the Grandfather's Gardener's runemark. Each fighter may only be given cycle counters once each time this ability is used.",
         "runemarks": [
+            "Grandfather's Gardeners",
             "hero"
         ]
     },
     {
         "_id": "e5b4ec78",
         "name": "Stream of Corruption",
-        "warband": "Maggotkin of Nurgle",
         "cost": "triple",
         "description": "Pick a visible enemy fighter within 7\" of this fighter and roll 3 dice. For each roll of 5+, allocate 1 damage point to that fighter and, until the end of the battle round, subtract 1 from that fighter's Toughness characteristic (to a minimum of 1).",
         "runemarks": [
+            "Maggotkin of Nurgle",
             "hero",
             "mystic"
         ]
@@ -137,10 +141,10 @@
     {
         "_id": "07e66087",
         "name": "Thrice-ripened Death's Head",
-        "warband": "Maggotkin of Nurgle",
         "cost": "double",
         "description": "Pick a visible enemy fighter within 7\" of this fighter and roll 2 dice. For each roll of 4-5, allocate 1 damage point to that fighter. For each roll of 6, allocate a number of damage points to that fighter equal to the value of this ability.",
         "runemarks": [
+            "Maggotkin of Nurgle",
             "bulwark",
             "hero"
         ]
@@ -148,48 +152,49 @@
     {
         "_id": "dc696c9b",
         "name": "Toll of the Sonorous Tocsin",
-        "warband": "Maggotkin of Nurgle",
         "cost": "double",
         "description": "Until the end of the battle round, add 1 to the Move characteristic of friendly fighters while they make a move action that starts within 7\" of this fighter.",
         "runemarks": [
+            "Maggotkin of Nurgle",
             "champion"
         ]
     },
     {
         "_id": "cad56a1d",
         "name": "Spurting Mucus",
-        "warband": "Maggotkin of Nurgle",
         "cost": "double",
         "description": "Until the end of the battle round, each time this fighter is allocated a damage point by a melee attack action made by an enemy fighter, roll a dice. On a 3+ allocate 1 damage point to that enemy fighter.",
-        "runemarks": []
+        "runemarks": [
+            "Maggotkin of Nurgle"
+        ]
     },
     {
         "_id": "77852703",
         "name": "Blighted Icon",
-        "warband": "Maggotkin of Nurgle",
         "cost": "triple",
         "description": "Until the end of the battle round, add 1 to the Toughness characteristic of visible friendly fighters while they are within 7\" of this fighter.",
         "runemarks": [
+            "Maggotkin of Nurgle",
             "icon-bearer"
         ]
     },
     {
         "_id": "4ae93ad6",
         "name": "Grandfather's Blessing",
-        "warband": "Maggotkin of Nurgle",
         "cost": "triple",
         "description": "Until the end of the battle round, add 1 to the Strength characteristic of melee attack actions made by visible friendly fighters while they are within 7\" of this fighter.",
         "runemarks": [
+            "Maggotkin of Nurgle",
             "hero"
         ]
     },
     {
         "_id": "43344368",
         "name": "Rotsword Stab",
-        "warband": "Maggotkin of Nurgle",
         "cost": "triple",
         "description": "This fighter can make a bonus melee attack action. If that bonus attack action scores any critical hits, roll a dice. On a roll of 4+, until the end of the battle, subtract 1 from the Move characteristic (to a minimum of 1) of the target fighter.",
         "runemarks": [
+            "Maggotkin of Nurgle",
             "hero",
             "terrifying"
         ]
@@ -197,36 +202,38 @@
     {
         "_id": "87f770a5",
         "name": "Unnatural Regeneration",
-        "warband": "Maggotkin of Nurgle",
         "cost": "triple",
         "description": "A fighter can only use this ability if there are no enemy fighters within 1\" of this fighter. Remove a number of damage points allocated to this fighter up to double the value of this ability.",
-        "runemarks": []
+        "runemarks": [
+            "Maggotkin of Nurgle"
+        ]
     },
     {
         "_id": "54617d11",
         "name": "Toll of the Doom Bell",
-        "warband": "Maggotkin of Nurgle",
         "cost": "quad",
         "description": "Until the end of the battle round, enemy fighters cannot use reactions or abilities while they are within 7\" of this fighter.",
         "runemarks": [
+            "Maggotkin of Nurgle",
             "priest"
         ]
     },
     {
         "_id": "7321b833",
         "name": "Disease-ridden",
-        "warband": "Maggotkin of Nurgle",
         "cost": "battletrait",
         "description": "At the start of each battle round, you can pick one enemy fighter within 1\" of one or more friendly fighters and roll a dice. On a 5+, that fighter cannot use abilities or reactions this battle round. Enemy fighters with this battle trait or the 'Infection Vectors' battle trait cannot be affected.",
-        "runemarks": []
+        "runemarks": [
+            "Maggotkin of Nurgle"
+        ]
     },
     {
         "_id": "99104002",
         "name": "Draw Upon the Retchling's Power",
-        "warband": "The Wurmspat",
         "cost": "double",
         "description": "A fighter can only use this ability once per battle.  This fighter makes a bonus attack action that has the Blast runemark.",
         "runemarks": [
+            "The Wurmspat",
             "hero"
         ]
     }

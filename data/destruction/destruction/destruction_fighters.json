@@ -2,10 +2,7 @@
     {
         "_id": "b7da3ff4",
         "name": "Fellwater Troggoth",
-        "warband": "destruction",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 4,
         "toughness": 4,
         "wounds": 28,
@@ -21,6 +18,7 @@
             }
         ],
         "runemarks": [
+            "destruction",
             "thrall",
             "trapper",
             "bulwark"
@@ -30,10 +28,7 @@
     {
         "_id": "a47621f5",
         "name": "Rockgut Troggoth",
-        "warband": "destruction",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 4,
         "toughness": 5,
         "wounds": 28,
@@ -49,6 +44,7 @@
             }
         ],
         "runemarks": [
+            "destruction",
             "thrall",
             "bulwark"
         ],
@@ -57,10 +53,7 @@
     {
         "_id": "b616e449",
         "name": "Dankhold Troggoth",
-        "warband": "destruction",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 5,
         "toughness": 4,
         "wounds": 45,
@@ -76,6 +69,7 @@
             }
         ],
         "runemarks": [
+            "destruction",
             "monster",
             "ferocious"
         ],
@@ -84,10 +78,7 @@
     {
         "_id": "2c7b4722",
         "name": "Aleguzzler Gargant",
-        "warband": "destruction",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 6,
         "toughness": 4,
         "wounds": 45,
@@ -103,6 +94,7 @@
             }
         ],
         "runemarks": [
+            "destruction",
             "monster",
             "brute"
         ],
@@ -111,10 +103,7 @@
     {
         "_id": "483abb24",
         "name": "Skitterstrand Arachnarok",
-        "warband": "destruction",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 8,
         "toughness": 4,
         "wounds": 55,
@@ -130,6 +119,7 @@
             }
         ],
         "runemarks": [
+            "destruction",
             "monster",
             "destroyer"
         ],

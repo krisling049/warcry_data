@@ -2,10 +2,7 @@
     {
         "_id": "51f1b259",
         "name": "Cabalist",
-        "warband": "Corvus Cabal",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 5,
         "toughness": 3,
         "wounds": 8,
@@ -20,16 +17,15 @@
                 "strength": 3
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Corvus Cabal"
+        ],
         "points": 65
     },
     {
         "_id": "f9108003",
         "name": "Cabalist with Familiar",
-        "warband": "Corvus Cabal",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 5,
         "toughness": 3,
         "wounds": 8,
@@ -45,6 +41,7 @@
             }
         ],
         "runemarks": [
+            "Corvus Cabal",
             "scout"
         ],
         "points": 70
@@ -52,10 +49,7 @@
     {
         "_id": "31adb845",
         "name": "Cabalist with Spear",
-        "warband": "Corvus Cabal",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 5,
         "toughness": 3,
         "wounds": 8,
@@ -70,16 +64,15 @@
                 "strength": 3
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Corvus Cabal"
+        ],
         "points": 80
     },
     {
         "_id": "897013b5",
         "name": "Spire Stalker",
-        "warband": "Corvus Cabal",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 5,
         "toughness": 4,
         "wounds": 15,
@@ -95,6 +88,7 @@
             }
         ],
         "runemarks": [
+            "Corvus Cabal",
             "champion"
         ],
         "points": 130
@@ -102,10 +96,7 @@
     {
         "_id": "1c34e766",
         "name": "Shadow Piercer",
-        "warband": "Corvus Cabal",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 5,
         "toughness": 4,
         "wounds": 20,
@@ -121,6 +112,7 @@
             }
         ],
         "runemarks": [
+            "Corvus Cabal",
             "hero",
             "scout"
         ],
@@ -129,10 +121,7 @@
     {
         "_id": "bdf29dcf",
         "name": "Shrike Talon",
-        "warband": "Corvus Cabal",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 8,
         "toughness": 4,
         "wounds": 20,
@@ -148,6 +137,7 @@
             }
         ],
         "runemarks": [
+            "Corvus Cabal",
             "agile"
         ],
         "points": 170

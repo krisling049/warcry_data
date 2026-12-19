@@ -6,8 +6,8 @@ where the data does not follow the published rules, with the reason.
 ## The Chosen Axes are not Fyreslayers
 
 - **Data:** Mad Maegrim, Tefk Flamebearer, Vol Orrukbane and Fjul-Grimnir are in
-  `data/order/khazalite_holds/khazalite_holds_fighters.json`. Their `warband` is Khazalite Holds and their
-  `subfaction` is The Chosen Axes.
+  `data/order/khazalite_holds/khazalite_holds_fighters.json`. Their `runemarks` have the faction runemark Khazalite
+  Holds and the subfaction runemark The Chosen Axes.
 - **Source:** the December 2026 Khazalite Holds warband rules say: "Fighters with the Chosen Axes runemark gain the
   Khazalite Holds runemark." They do not say that these fighters lose the Fyreslayers runemark.
 - **Deviation:** the Chosen Axes fighters do not have the Fyreslayers runemark.
@@ -29,8 +29,8 @@ where the data does not follow the published rules, with the reason.
 ## The Chosen Kin is in Khazalite Holds
 
 - **Data:** the ability The Chosen Kin (`_id` `3382fbfd`) is in
-  `data/order/khazalite_holds/khazalite_holds_abilities.json`. Its `warband` is The Chosen Axes, a subfaction of
-  Khazalite Holds.
+  `data/order/khazalite_holds/khazalite_holds_abilities.json`. Its `runemarks` have The Chosen Axes, a subfaction
+  runemark of Khazalite Holds.
 - **Source:** the December 2026 Khazalite Holds warband rules replace the fighter profiles and abilities on pages
   34-36 of the Warcry Compendium. The Chosen Kin is not on those pages, and the Khazalite Holds rules do not print
   it.
@@ -43,7 +43,7 @@ where the data does not follow the published rules, with the reason.
 ## The Maggotkin of Nurgle use the old profiles and abilities
 
 - **Data:** `data/chaos/maggotkin_of_nurgle/` has the fighters and abilities of the former factions Maggotkin of
-  Nurgle: Daemons and Maggotkin of Nurgle: Rotbringers. Their `warband` is now Maggotkin of Nurgle.
+  Nurgle: Daemons and Maggotkin of Nurgle: Rotbringers. Their faction runemark is now Maggotkin of Nurgle.
 - **Source:** the Autumn 2026 rules update combines the two factions into one faction, Maggotkin of Nurgle. It also
   replaces the fighter profiles and abilities on pages 100-103 of the Warcry Compendium with those in the Maggotkin of
   Nurgle Compendium Update.
@@ -72,16 +72,16 @@ where the data does not follow the published rules, with the reason.
 - **Reason:** both profiles are valid, and each fighter in the data needs a points value.
 - **Effect:** the name does not identify one fighter. Use the `_id`.
 
-## The Knight-Questor is listed in one faction only
+## The published Knight-Questor is listed in one faction only
 
 - **Data:** the Knight-Questor (`_id` `b1186552`) in
   `data/order/stormcast_eternals_thunderstrike_stormcast/stormcast_eternals_thunderstrike_stormcast_fighters.json` has
-  the `warband` Stormcast Eternals Thunderstrike Stormcast. Stormcast Eternals Questor Soulsworn is in its `runemarks`.
+  two faction runemarks: Stormcast Eternals Thunderstrike Stormcast and Stormcast Eternals Questor Soulsworn. In the
+  published files, its `warband` is Stormcast Eternals Thunderstrike Stormcast (from `PUBLISHED_WARBAND` in
+  `python/data_parsing/published.py`), and Stormcast Eternals Questor Soulsworn is in its `runemarks`.
 - **Source:** the Autumn 2026 rules update adds the Questor Soulsworn runemark to this fighter's profile, so the fighter
   has two faction runemarks.
-- **Deviation:** the fighter's `warband` does not show that it is also a Questor Soulsworn fighter.
-- **Reason:** the `warband` field holds only one faction. Questor Soulsworn is in the regular `runemarks` field because
-  support for a second faction runemark in `warband` is a larger change, and we do not know Games Workshop's intention
-  for this runemark yet.
+- **Deviation:** the published `warband` does not show that the fighter is also a Questor Soulsworn fighter.
+- **Reason:** the published `warband` field holds only one faction, and the published format does not change.
 - **Effect:** the Knight-Questor gets the abilities of both factions for which it has the runemarks. A tool that lists
-  the fighters of a faction by `warband` does not show it in Questor Soulsworn.
+  the fighters of a faction by the published `warband` does not show it in Questor Soulsworn.

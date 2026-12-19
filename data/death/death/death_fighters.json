@@ -2,10 +2,7 @@
     {
         "_id": "58c57168",
         "name": "Dire Wolf",
-        "warband": "death",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "death",
         "movement": 8,
         "toughness": 3,
         "wounds": 10,
@@ -21,6 +18,7 @@
             }
         ],
         "runemarks": [
+            "death",
             "thrall",
             "scout"
         ],
@@ -29,10 +27,7 @@
     {
         "_id": "61bbb21b",
         "name": "Fell Bat",
-        "warband": "death",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "death",
         "movement": 10,
         "toughness": 3,
         "wounds": 12,
@@ -48,6 +43,7 @@
             }
         ],
         "runemarks": [
+            "death",
             "fly",
             "thrall",
             "frenzied"
@@ -57,10 +53,7 @@
     {
         "_id": "cc01fb56",
         "name": "Terrorgheist",
-        "warband": "death",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "death",
         "movement": 12,
         "toughness": 4,
         "wounds": 50,
@@ -76,6 +69,7 @@
             }
         ],
         "runemarks": [
+            "death",
             "fly",
             "monster",
             "terrifying"
@@ -85,10 +79,7 @@
     {
         "_id": "033e033b",
         "name": "Zombie Dragon",
-        "warband": "death",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "death",
         "movement": 12,
         "toughness": 4,
         "wounds": 50,
@@ -104,6 +95,7 @@
             }
         ],
         "runemarks": [
+            "death",
             "fly",
             "monster",
             "brute"

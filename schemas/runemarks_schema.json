@@ -1,0 +1,100 @@
+{
+	"$schema": "https://json-schema.org/draft/2019-09/schema",
+	"$id": "https://raw.githubusercontent.com/krisling049/warcry_data/main/schemas/runemarks_schema.json",
+	"type": "object",
+	"title": "Runemark list",
+	"description": "Every runemark that a fighter or ability can have. A runemark is a faction runemark when it is in 'factions'. data/runemarks.json and the published v2/runemarks.json use this schema.",
+	"required": [
+		"factions",
+		"other"
+	],
+	"additionalProperties": false,
+	"properties": {
+		"factions": {
+			"type": "array",
+			"description": "The faction runemarks of the core rules. A Grand Alliance runemark is also a faction runemark.",
+			"items": {
+				"type": "object",
+				"required": [
+					"name",
+					"grand_alliance",
+					"bladeborn",
+					"heroes_all",
+					"subfactions"
+				],
+				"additionalProperties": false,
+				"properties": {
+					"name": {
+						"type": "string",
+						"minLength": 1,
+						"description": "The name of the faction runemark",
+						"examples": [
+							"Blades of Khorne: Bloodbound",
+							"chaos"
+						]
+					},
+					"grand_alliance": {
+						"type": "string",
+						"description": "The Grand Alliance of the faction, lowercase",
+						"enum": [
+							"chaos",
+							"death",
+							"destruction",
+							"order"
+						]
+					},
+					"bladeborn": {
+						"type": "boolean",
+						"description": "True if the faction runemark is a Bladeborn runemark"
+					},
+					"heroes_all": {
+						"type": "boolean",
+						"description": "True if the faction has a rule like the Questor Soulsworn 'Heroes All' rule"
+					},
+					"subfactions": {
+						"type": "array",
+						"description": "The runemarks of the sub-groups of the faction, such as City, Bladeborn and Underworlds warband runemarks",
+						"items": {
+							"type": "object",
+							"required": [
+								"name",
+								"bladeborn",
+								"heroes_all"
+							],
+							"additionalProperties": false,
+							"properties": {
+								"name": {
+									"type": "string",
+									"minLength": 1,
+									"description": "The name of the subfaction runemark",
+									"examples": [
+										"Kamandora's Blades"
+									]
+								},
+								"bladeborn": {
+									"type": "boolean",
+									"description": "True if the subfaction runemark is a Bladeborn runemark"
+								},
+								"heroes_all": {
+									"type": "boolean",
+									"description": "True if the subfaction has a rule like the Questor Soulsworn 'Heroes All' rule"
+								}
+							}
+						}
+					}
+				}
+			}
+		},
+		"other": {
+			"type": "array",
+			"description": "Every runemark that is not a faction or subfaction runemark, lowercase",
+			"items": {
+				"type": "string",
+				"minLength": 1,
+				"examples": [
+					"hero"
+				]
+			}
+		}
+	}
+}

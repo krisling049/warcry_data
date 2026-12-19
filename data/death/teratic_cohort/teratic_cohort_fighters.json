@@ -2,10 +2,7 @@
     {
         "_id": "0kvxvl2d",
         "name": "Kavalos Centari",
-        "warband": "Teratic Cohort",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "death",
         "movement": 7,
         "toughness": 4,
         "wounds": 20,
@@ -21,6 +18,7 @@
             }
         ],
         "runemarks": [
+            "Teratic Cohort",
             "hero",
             "elite",
             "mount"
@@ -30,10 +28,7 @@
     {
         "_id": "yofte4ap",
         "name": "Mortek Cykloptian with Dread Glaive",
-        "warband": "Teratic Cohort",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "death",
         "movement": 4,
         "toughness": 4,
         "wounds": 18,
@@ -49,6 +44,7 @@
             }
         ],
         "runemarks": [
+            "Teratic Cohort",
             "elite"
         ],
         "points": 125
@@ -56,10 +52,7 @@
     {
         "_id": "6ebtzcs3",
         "name": "Mortek Cykloptian with Nadirite Bident",
-        "warband": "Teratic Cohort",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "death",
         "movement": 4,
         "toughness": 4,
         "wounds": 18,
@@ -75,6 +68,7 @@
             }
         ],
         "runemarks": [
+            "Teratic Cohort",
             "elite"
         ],
         "points": 125
@@ -82,10 +76,7 @@
     {
         "_id": "mg5be1qt",
         "name": "Teratic Prowler",
-        "warband": "Teratic Cohort",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "death",
         "movement": 4,
         "toughness": 4,
         "wounds": 10,
@@ -101,6 +92,7 @@
             }
         ],
         "runemarks": [
+            "Teratic Cohort",
             "beast"
         ],
         "points": 70
@@ -108,10 +100,7 @@
     {
         "_id": "nqyjc38a",
         "name": "Aviarch Harpy",
-        "warband": "Teratic Cohort",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "death",
         "movement": 5,
         "toughness": 4,
         "wounds": 10,
@@ -127,6 +116,7 @@
             }
         ],
         "runemarks": [
+            "Teratic Cohort",
             "beast",
             "fly"
         ],

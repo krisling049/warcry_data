@@ -2,10 +2,7 @@
     {
         "_id": "18631d5e",
         "name": "Shatterer",
-        "warband": "Horns of Hashut",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 3,
         "wounds": 10,
@@ -20,16 +17,15 @@
                 "strength": 3
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Horns of Hashut"
+        ],
         "points": 60
     },
     {
         "_id": "c723653b",
         "name": "Demolisher with Crushing Weapon and Shield",
-        "warband": "Horns of Hashut",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 5,
         "wounds": 12,
@@ -45,6 +41,7 @@
             }
         ],
         "runemarks": [
+            "Horns of Hashut",
             "warrior"
         ],
         "points": 105
@@ -52,10 +49,7 @@
     {
         "_id": "270f5b6c",
         "name": "Demolisher with Crushing Weapons",
-        "warband": "Horns of Hashut",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 4,
         "wounds": 12,
@@ -71,6 +65,7 @@
             }
         ],
         "runemarks": [
+            "Horns of Hashut",
             "warrior"
         ],
         "points": 105
@@ -78,10 +73,7 @@
     {
         "_id": "43f8944f",
         "name": "Demolisher with Flamehurler",
-        "warband": "Horns of Hashut",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 4,
         "wounds": 12,
@@ -106,6 +98,7 @@
             }
         ],
         "runemarks": [
+            "Horns of Hashut",
             "frenzied",
             "warrior"
         ],
@@ -114,10 +107,7 @@
     {
         "_id": "3334417c",
         "name": "Ruinator",
-        "warband": "Horns of Hashut",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 4,
         "wounds": 15,
@@ -133,6 +123,7 @@
             }
         ],
         "runemarks": [
+            "Horns of Hashut",
             "brute",
             "warrior"
         ],
@@ -141,10 +132,7 @@
     {
         "_id": "a8ec49c8",
         "name": "Ruinator Alpha with Heavy Flail",
-        "warband": "Horns of Hashut",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 4,
         "wounds": 20,
@@ -160,6 +148,7 @@
             }
         ],
         "runemarks": [
+            "Horns of Hashut",
             "brute",
             "hero",
             "warrior"
@@ -169,10 +158,7 @@
     {
         "_id": "6e00cdd3",
         "name": "Ruinator Alpha with War Bident",
-        "warband": "Horns of Hashut",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 4,
         "wounds": 20,
@@ -188,6 +174,7 @@
             }
         ],
         "runemarks": [
+            "Horns of Hashut",
             "brute",
             "hero",
             "warrior"

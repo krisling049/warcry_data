@@ -2,10 +2,7 @@
     {
         "_id": "435555ec",
         "name": "Namarti Thrall",
-        "warband": "Idoneth Deepkin",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 5,
         "toughness": 3,
         "wounds": 8,
@@ -21,6 +18,7 @@
             }
         ],
         "runemarks": [
+            "Idoneth Deepkin",
             "minion"
         ],
         "points": 70
@@ -28,10 +26,7 @@
     {
         "_id": "c150c15b",
         "name": "Namarti Reaver",
-        "warband": "Idoneth Deepkin",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 6,
         "toughness": 3,
         "wounds": 8,
@@ -56,6 +51,7 @@
             }
         ],
         "runemarks": [
+            "Idoneth Deepkin",
             "agile"
         ],
         "points": 80
@@ -63,10 +59,7 @@
     {
         "_id": "221c9420",
         "name": "Isharann Tidecaster",
-        "warband": "Idoneth Deepkin",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 5,
         "toughness": 3,
         "wounds": 18,
@@ -91,6 +84,7 @@
             }
         ],
         "runemarks": [
+            "Idoneth Deepkin",
             "hero",
             "mystic"
         ],
@@ -99,10 +93,7 @@
     {
         "_id": "38ec346f",
         "name": "Isharann Soulscryer",
-        "warband": "Idoneth Deepkin",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 5,
         "toughness": 3,
         "wounds": 18,
@@ -118,6 +109,7 @@
             }
         ],
         "runemarks": [
+            "Idoneth Deepkin",
             "hero",
             "priest"
         ],
@@ -126,10 +118,7 @@
     {
         "_id": "56e6c850",
         "name": "Akhelian Thrallmaster",
-        "warband": "Idoneth Deepkin",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 5,
         "toughness": 3,
         "wounds": 18,
@@ -145,6 +134,7 @@
             }
         ],
         "runemarks": [
+            "Idoneth Deepkin",
             "hero",
             "sentience"
         ],
@@ -153,10 +143,7 @@
     {
         "_id": "6b637ace",
         "name": "Akhelian Ishlaen Guard",
-        "warband": "Idoneth Deepkin",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 10,
         "toughness": 4,
         "wounds": 20,
@@ -172,6 +159,7 @@
             }
         ],
         "runemarks": [
+            "Idoneth Deepkin",
             "fly",
             "bulwark"
         ],
@@ -180,10 +168,7 @@
     {
         "_id": "2e85defe",
         "name": "Isharann Soulrender",
-        "warband": "Idoneth Deepkin",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 5,
         "toughness": 3,
         "wounds": 22,
@@ -208,6 +193,7 @@
             }
         ],
         "runemarks": [
+            "Idoneth Deepkin",
             "hero",
             "frenzied"
         ],
@@ -216,10 +202,7 @@
     {
         "_id": "250f1616",
         "name": "Akhelian Morrsarr Guard",
-        "warband": "Idoneth Deepkin",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 10,
         "toughness": 4,
         "wounds": 20,
@@ -235,6 +218,7 @@
             }
         ],
         "runemarks": [
+            "Idoneth Deepkin",
             "fly",
             "berserker"
         ],
@@ -243,10 +227,7 @@
     {
         "_id": "d7502c69",
         "name": "Akhelian Ishlaen Guard Lochian Prince",
-        "warband": "Idoneth Deepkin",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 10,
         "toughness": 4,
         "wounds": 25,
@@ -262,6 +243,7 @@
             }
         ],
         "runemarks": [
+            "Idoneth Deepkin",
             "fly",
             "hero",
             "bulwark"
@@ -271,10 +253,7 @@
     {
         "_id": "0aa6b8cb",
         "name": "Akhelian Morrsarr Guard Lochian Prince",
-        "warband": "Idoneth Deepkin",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 10,
         "toughness": 4,
         "wounds": 25,
@@ -290,6 +269,7 @@
             }
         ],
         "runemarks": [
+            "Idoneth Deepkin",
             "berserker",
             "fly",
             "hero"
@@ -299,10 +279,7 @@
     {
         "_id": "7787d280",
         "name": "Akhelian King with Greatsword",
-        "warband": "Idoneth Deepkin",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 10,
         "toughness": 4,
         "wounds": 35,
@@ -318,6 +295,7 @@
             }
         ],
         "runemarks": [
+            "Idoneth Deepkin",
             "fly",
             "hero",
             "champion"
@@ -327,10 +305,7 @@
     {
         "_id": "7bcf3997",
         "name": "Akhelian King with Bladed Polearm",
-        "warband": "Idoneth Deepkin",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 10,
         "toughness": 4,
         "wounds": 35,
@@ -346,6 +321,7 @@
             }
         ],
         "runemarks": [
+            "Idoneth Deepkin",
             "fly",
             "hero",
             "champion"
@@ -355,10 +331,7 @@
     {
         "_id": "318fd43b",
         "name": "Spinefin",
-        "warband": "Idoneth Deepkin",
-        "subfaction": "Elathain's Soulraid",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 12,
         "toughness": 2,
         "wounds": 6,
@@ -374,6 +347,8 @@
             }
         ],
         "runemarks": [
+            "Idoneth Deepkin",
+            "Elathain's Soulraid",
             "beast",
             "fly"
         ],
@@ -382,10 +357,7 @@
     {
         "_id": "892eca79",
         "name": "Tammael",
-        "warband": "Idoneth Deepkin",
-        "subfaction": "Elathain's Soulraid",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 5,
         "toughness": 3,
         "wounds": 10,
@@ -401,6 +373,8 @@
             }
         ],
         "runemarks": [
+            "Idoneth Deepkin",
+            "Elathain's Soulraid",
             "trapper"
         ],
         "points": 90
@@ -408,10 +382,7 @@
     {
         "_id": "dd0a461e",
         "name": "Fuirann",
-        "warband": "Idoneth Deepkin",
-        "subfaction": "Elathain's Soulraid",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 5,
         "toughness": 4,
         "wounds": 16,
@@ -426,16 +397,16 @@
                 "strength": 3
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Idoneth Deepkin",
+            "Elathain's Soulraid"
+        ],
         "points": 120
     },
     {
         "_id": "45fa3090",
         "name": "Duinclaw",
-        "warband": "Idoneth Deepkin",
-        "subfaction": "Elathain's Soulraid",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 4,
         "toughness": 6,
         "wounds": 12,
@@ -451,6 +422,8 @@
             }
         ],
         "runemarks": [
+            "Idoneth Deepkin",
+            "Elathain's Soulraid",
             "beast"
         ],
         "points": 110
@@ -458,10 +431,7 @@
     {
         "_id": "52e96d63",
         "name": "Elathain Ill-fated",
-        "warband": "Idoneth Deepkin",
-        "subfaction": "Elathain's Soulraid",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 5,
         "toughness": 3,
         "wounds": 24,
@@ -486,6 +456,8 @@
             }
         ],
         "runemarks": [
+            "Idoneth Deepkin",
+            "Elathain's Soulraid",
             "hero"
         ],
         "points": 165
@@ -493,10 +465,7 @@
     {
         "_id": "05bc352b",
         "name": "Cyreni of the Abyss",
-        "warband": "Idoneth Deepkin",
-        "subfaction": "Cyreni's Razors",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 5,
         "toughness": 3,
         "wounds": 20,
@@ -521,6 +490,8 @@
             }
         ],
         "runemarks": [
+            "Idoneth Deepkin",
+            "Cyreni's Razors",
             "hero"
         ],
         "points": 165
@@ -528,10 +499,7 @@
     {
         "_id": "3099608e",
         "name": "Alathyrr",
-        "warband": "Idoneth Deepkin",
-        "subfaction": "Cyreni's Razors",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 5,
         "toughness": 4,
         "wounds": 10,
@@ -556,6 +524,8 @@
             }
         ],
         "runemarks": [
+            "Idoneth Deepkin",
+            "Cyreni's Razors",
             "minion"
         ],
         "points": 95
@@ -563,10 +533,7 @@
     {
         "_id": "17c711cf",
         "name": "Renglaith",
-        "warband": "Idoneth Deepkin",
-        "subfaction": "Cyreni's Razors",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 5,
         "toughness": 4,
         "wounds": 10,
@@ -591,6 +558,8 @@
             }
         ],
         "runemarks": [
+            "Idoneth Deepkin",
+            "Cyreni's Razors",
             "minion"
         ],
         "points": 95
@@ -598,10 +567,7 @@
     {
         "_id": "48027599",
         "name": "Cephanyr",
-        "warband": "Idoneth Deepkin",
-        "subfaction": "Cyreni's Razors",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 5,
         "toughness": 4,
         "wounds": 18,
@@ -617,6 +583,8 @@
             }
         ],
         "runemarks": [
+            "Idoneth Deepkin",
+            "Cyreni's Razors",
             "beast"
         ],
         "points": 100
@@ -624,10 +592,7 @@
     {
         "_id": "d3xtb8hb",
         "name": "Ikon of the Sea",
-        "warband": "Idoneth Deepkin",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 6,
         "toughness": 3,
         "wounds": 20,
@@ -643,6 +608,7 @@
             }
         ],
         "runemarks": [
+            "Idoneth Deepkin",
             "hero",
             "fly",
             "brute"
@@ -652,10 +618,7 @@
     {
         "_id": "972o3kry",
         "name": "Ikon of the Storm",
-        "warband": "Idoneth Deepkin",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 6,
         "toughness": 3,
         "wounds": 20,
@@ -671,6 +634,7 @@
             }
         ],
         "runemarks": [
+            "Idoneth Deepkin",
             "hero",
             "fly",
             "terrifying"

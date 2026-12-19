@@ -2,10 +2,7 @@
     {
         "_id": "1d309fb7",
         "name": "Mortek Guard with Soulcleaver Greatblade",
-        "warband": "Ossiarch Bonereapers",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "death",
         "movement": 3,
         "toughness": 4,
         "wounds": 10,
@@ -20,16 +17,15 @@
                 "strength": 4
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Ossiarch Bonereapers"
+        ],
         "points": 60
     },
     {
         "_id": "275aca2c",
         "name": "Mortek Guard with Nadirite Blade",
-        "warband": "Ossiarch Bonereapers",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "death",
         "movement": 3,
         "toughness": 5,
         "wounds": 10,
@@ -45,6 +41,7 @@
             }
         ],
         "runemarks": [
+            "Ossiarch Bonereapers",
             "bulwark"
         ],
         "points": 60
@@ -52,10 +49,7 @@
     {
         "_id": "45e89e81",
         "name": "Mortek Guard with Nadirite Spear",
-        "warband": "Ossiarch Bonereapers",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "death",
         "movement": 3,
         "toughness": 5,
         "wounds": 10,
@@ -71,6 +65,7 @@
             }
         ],
         "runemarks": [
+            "Ossiarch Bonereapers",
             "bulwark"
         ],
         "points": 60
@@ -78,10 +73,7 @@
     {
         "_id": "9a2cbd91",
         "name": "Mortek Hekatos",
-        "warband": "Ossiarch Bonereapers",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "death",
         "movement": 3,
         "toughness": 5,
         "wounds": 15,
@@ -97,6 +89,7 @@
             }
         ],
         "runemarks": [
+            "Ossiarch Bonereapers",
             "hero",
             "bulwark"
         ],
@@ -105,10 +98,7 @@
     {
         "_id": "d28bc38b",
         "name": "Kavalos Deathrider with Nadirite Blade",
-        "warband": "Ossiarch Bonereapers",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "death",
         "movement": 8,
         "toughness": 5,
         "wounds": 20,
@@ -124,6 +114,7 @@
             }
         ],
         "runemarks": [
+            "Ossiarch Bonereapers",
             "warrior",
             "mount"
         ],
@@ -132,10 +123,7 @@
     {
         "_id": "695d1bb4",
         "name": "Kavalos Deathrider with Nadirite Spear",
-        "warband": "Ossiarch Bonereapers",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "death",
         "movement": 8,
         "toughness": 5,
         "wounds": 20,
@@ -151,6 +139,7 @@
             }
         ],
         "runemarks": [
+            "Ossiarch Bonereapers",
             "warrior",
             "mount"
         ],
@@ -159,10 +148,7 @@
     {
         "_id": "3700c1a1",
         "name": "Mortisan Boneshaper",
-        "warband": "Ossiarch Bonereapers",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "death",
         "movement": 4,
         "toughness": 4,
         "wounds": 20,
@@ -187,6 +173,7 @@
             }
         ],
         "runemarks": [
+            "Ossiarch Bonereapers",
             "hero",
             "trapper"
         ],
@@ -195,10 +182,7 @@
     {
         "_id": "7735959e",
         "name": "Mortisan Soulreaper",
-        "warband": "Ossiarch Bonereapers",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "death",
         "movement": 4,
         "toughness": 4,
         "wounds": 20,
@@ -223,6 +207,7 @@
             }
         ],
         "runemarks": [
+            "Ossiarch Bonereapers",
             "hero",
             "terrifying"
         ],
@@ -231,10 +216,7 @@
     {
         "_id": "922f9c6f",
         "name": "Immortis Guard",
-        "warband": "Ossiarch Bonereapers",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "death",
         "movement": 4,
         "toughness": 5,
         "wounds": 28,
@@ -250,6 +232,7 @@
             }
         ],
         "runemarks": [
+            "Ossiarch Bonereapers",
             "bulwark"
         ],
         "points": 165
@@ -257,10 +240,7 @@
     {
         "_id": "7aa77f42",
         "name": "Mortisan Soulmason",
-        "warband": "Ossiarch Bonereapers",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "death",
         "movement": 4,
         "toughness": 4,
         "wounds": 25,
@@ -285,6 +265,7 @@
             }
         ],
         "runemarks": [
+            "Ossiarch Bonereapers",
             "hero",
             "mystic",
             "mount"
@@ -294,10 +275,7 @@
     {
         "_id": "185fd94f",
         "name": "Necropolis Stalker with Dread Falchions",
-        "warband": "Ossiarch Bonereapers",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "death",
         "movement": 5,
         "toughness": 4,
         "wounds": 28,
@@ -313,6 +291,7 @@
             }
         ],
         "runemarks": [
+            "Ossiarch Bonereapers",
             "destroyer"
         ],
         "points": 195
@@ -320,10 +299,7 @@
     {
         "_id": "4b6b872f",
         "name": "Necropolis Stalker with Spirit Blades",
-        "warband": "Ossiarch Bonereapers",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "death",
         "movement": 5,
         "toughness": 4,
         "wounds": 28,
@@ -339,6 +315,7 @@
             }
         ],
         "runemarks": [
+            "Ossiarch Bonereapers",
             "destroyer"
         ],
         "points": 200
@@ -346,10 +323,7 @@
     {
         "_id": "5aabc095",
         "name": "Kavalos Deathrider Mortek Hekatos",
-        "warband": "Ossiarch Bonereapers",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "death",
         "movement": 8,
         "toughness": 5,
         "wounds": 25,
@@ -365,6 +339,7 @@
             }
         ],
         "runemarks": [
+            "Ossiarch Bonereapers",
             "hero",
             "warrior",
             "mount"
@@ -374,10 +349,7 @@
     {
         "_id": "21c2d19e",
         "name": "Morghast Harbinger with Spirit Swords",
-        "warband": "Ossiarch Bonereapers",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "death",
         "movement": 8,
         "toughness": 4,
         "wounds": 35,
@@ -393,6 +365,7 @@
             }
         ],
         "runemarks": [
+            "Ossiarch Bonereapers",
             "fly",
             "berserker"
         ],
@@ -401,10 +374,7 @@
     {
         "_id": "1901fcb4",
         "name": "Liege-Kavalos",
-        "warband": "Ossiarch Bonereapers",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "death",
         "movement": 8,
         "toughness": 5,
         "wounds": 30,
@@ -420,6 +390,7 @@
             }
         ],
         "runemarks": [
+            "Ossiarch Bonereapers",
             "hero",
             "champion",
             "mount"
@@ -429,10 +400,7 @@
     {
         "_id": "19b3b63f",
         "name": "Morghast Harbinger with Spirit Halberd",
-        "warband": "Ossiarch Bonereapers",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "death",
         "movement": 8,
         "toughness": 4,
         "wounds": 35,
@@ -448,6 +416,7 @@
             }
         ],
         "runemarks": [
+            "Ossiarch Bonereapers",
             "fly",
             "berserker"
         ],
@@ -456,10 +425,7 @@
     {
         "_id": "5f6e5f3d",
         "name": "Morghast Archai with Spirit Swords",
-        "warband": "Ossiarch Bonereapers",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "death",
         "movement": 8,
         "toughness": 5,
         "wounds": 35,
@@ -475,6 +441,7 @@
             }
         ],
         "runemarks": [
+            "Ossiarch Bonereapers",
             "fly"
         ],
         "points": 275
@@ -482,10 +449,7 @@
     {
         "_id": "8f9c65ce",
         "name": "Morghast Archai with Spirit Halberd",
-        "warband": "Ossiarch Bonereapers",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "death",
         "movement": 8,
         "toughness": 5,
         "wounds": 35,
@@ -501,6 +465,7 @@
             }
         ],
         "runemarks": [
+            "Ossiarch Bonereapers",
             "fly"
         ],
         "points": 280
@@ -508,10 +473,7 @@
     {
         "_id": "6ac50bd5",
         "name": "Mortisan Ossifector",
-        "warband": "Ossiarch Bonereapers",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "death",
         "movement": 4,
         "toughness": 4,
         "wounds": 20,
@@ -536,6 +498,7 @@
             }
         ],
         "runemarks": [
+            "Ossiarch Bonereapers",
             "hero",
             "elite"
         ],
@@ -544,10 +507,7 @@
     {
         "_id": "98a12abf",
         "name": "Senha",
-        "warband": "Ossiarch Bonereapers",
-        "subfaction": "Kainan's Reapers",
         "singleton": false,
-        "grand_alliance": "death",
         "movement": 3,
         "toughness": 5,
         "wounds": 12,
@@ -563,6 +523,8 @@
             }
         ],
         "runemarks": [
+            "Ossiarch Bonereapers",
+            "Kainan's Reapers",
             "bulwark"
         ],
         "points": 65
@@ -570,10 +532,7 @@
     {
         "_id": "15629237",
         "name": "Karu",
-        "warband": "Ossiarch Bonereapers",
-        "subfaction": "Kainan's Reapers",
         "singleton": false,
-        "grand_alliance": "death",
         "movement": 3,
         "toughness": 5,
         "wounds": 12,
@@ -589,6 +548,8 @@
             }
         ],
         "runemarks": [
+            "Ossiarch Bonereapers",
+            "Kainan's Reapers",
             "bulwark"
         ],
         "points": 65
@@ -596,10 +557,7 @@
     {
         "_id": "a52a130c",
         "name": "Nohem",
-        "warband": "Ossiarch Bonereapers",
-        "subfaction": "Kainan's Reapers",
         "singleton": false,
-        "grand_alliance": "death",
         "movement": 3,
         "toughness": 4,
         "wounds": 12,
@@ -623,16 +581,16 @@
                 "strength": 3
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Ossiarch Bonereapers",
+            "Kainan's Reapers"
+        ],
         "points": 70
     },
     {
         "_id": "d7463aab",
         "name": "Hakor",
-        "warband": "Ossiarch Bonereapers",
-        "subfaction": "Kainan's Reapers",
         "singleton": false,
-        "grand_alliance": "death",
         "movement": 3,
         "toughness": 4,
         "wounds": 12,
@@ -648,6 +606,8 @@
             }
         ],
         "runemarks": [
+            "Ossiarch Bonereapers",
+            "Kainan's Reapers",
             "bulwark"
         ],
         "points": 95
@@ -655,10 +615,7 @@
     {
         "_id": "325bcfd9",
         "name": "Binar Khenta",
-        "warband": "Ossiarch Bonereapers",
-        "subfaction": "Kainan's Reapers",
         "singleton": false,
-        "grand_alliance": "death",
         "movement": 3,
         "toughness": 5,
         "wounds": 22,
@@ -674,6 +631,8 @@
             }
         ],
         "runemarks": [
+            "Ossiarch Bonereapers",
+            "Kainan's Reapers",
             "bulwark"
         ],
         "points": 140
@@ -681,10 +640,7 @@
     {
         "_id": "f647899c",
         "name": "Mir Kainan",
-        "warband": "Ossiarch Bonereapers",
-        "subfaction": "Kainan's Reapers",
         "singleton": false,
-        "grand_alliance": "death",
         "movement": 4,
         "toughness": 5,
         "wounds": 26,
@@ -709,6 +665,8 @@
             }
         ],
         "runemarks": [
+            "Ossiarch Bonereapers",
+            "Kainan's Reapers",
             "hero"
         ],
         "points": 205
@@ -716,10 +674,7 @@
     {
         "_id": "66e5f053",
         "name": "Liege-Mortek",
-        "warband": "Ossiarch Bonereapers",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "death",
         "movement": 3,
         "toughness": 6,
         "wounds": 20,
@@ -735,6 +690,7 @@
             }
         ],
         "runemarks": [
+            "Ossiarch Bonereapers",
             "hero",
             "brute"
         ],
@@ -743,10 +699,7 @@
     {
         "_id": "f385e780",
         "name": "Mortis Reaper",
-        "warband": "Ossiarch Bonereapers",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "death",
         "movement": 5,
         "toughness": 4,
         "wounds": 15,
@@ -762,6 +715,7 @@
             }
         ],
         "runemarks": [
+            "Ossiarch Bonereapers",
             "agile"
         ],
         "points": 125
@@ -769,10 +723,7 @@
     {
         "_id": "a655d75e",
         "name": "Mortek Triax",
-        "warband": "Ossiarch Bonereapers",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "death",
         "movement": 3,
         "toughness": 4,
         "wounds": 10,
@@ -797,6 +748,7 @@
             }
         ],
         "runemarks": [
+            "Ossiarch Bonereapers",
             "scout"
         ],
         "points": 100
@@ -804,10 +756,7 @@
     {
         "_id": "4cc7fc60",
         "name": "Thanatek",
-        "warband": "Ossiarch Bonereapers",
-        "subfaction": "Thanatek's Tithe",
         "singleton": true,
-        "grand_alliance": "death",
         "movement": 3,
         "toughness": 4,
         "wounds": 20,
@@ -832,6 +781,8 @@
             }
         ],
         "runemarks": [
+            "Ossiarch Bonereapers",
+            "Thanatek's Tithe",
             "elite"
         ],
         "points": 150
@@ -839,10 +790,7 @@
     {
         "_id": "96729594",
         "name": "Tukhar",
-        "warband": "Ossiarch Bonereapers",
-        "subfaction": "Thanatek's Tithe",
         "singleton": true,
-        "grand_alliance": "death",
         "movement": 5,
         "toughness": 4,
         "wounds": 15,
@@ -858,6 +806,8 @@
             }
         ],
         "runemarks": [
+            "Ossiarch Bonereapers",
+            "Thanatek's Tithe",
             "agile"
         ],
         "points": 130
@@ -865,10 +815,7 @@
     {
         "_id": "64629c9b",
         "name": "Sekhmor",
-        "warband": "Ossiarch Bonereapers",
-        "subfaction": "Thanatek's Tithe",
         "singleton": true,
-        "grand_alliance": "death",
         "movement": 5,
         "toughness": 4,
         "wounds": 15,
@@ -884,6 +831,8 @@
             }
         ],
         "runemarks": [
+            "Ossiarch Bonereapers",
+            "Thanatek's Tithe",
             "agile"
         ],
         "points": 130
@@ -891,10 +840,7 @@
     {
         "_id": "c82d3913",
         "name": "Xar-Tamok",
-        "warband": "Ossiarch Bonereapers",
-        "subfaction": "Thanatek's Tithe",
         "singleton": true,
-        "grand_alliance": "death",
         "movement": 3,
         "toughness": 4,
         "wounds": 12,
@@ -910,6 +856,8 @@
             }
         ],
         "runemarks": [
+            "Ossiarch Bonereapers",
+            "Thanatek's Tithe",
             "sentience"
         ],
         "points": 115
@@ -917,10 +865,7 @@
     {
         "_id": "9d57333e",
         "name": "Medeb-Ahk",
-        "warband": "Ossiarch Bonereapers",
-        "subfaction": "Thanatek's Tithe",
         "singleton": true,
-        "grand_alliance": "death",
         "movement": 3,
         "toughness": 4,
         "wounds": 12,
@@ -936,6 +881,8 @@
             }
         ],
         "runemarks": [
+            "Ossiarch Bonereapers",
+            "Thanatek's Tithe",
             "sentience"
         ],
         "points": 115

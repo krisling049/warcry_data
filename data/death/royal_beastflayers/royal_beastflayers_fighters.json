@@ -2,10 +2,7 @@
     {
         "_id": "8x3l1r2h",
         "name": "Ghoul Tracker",
-        "warband": "Royal Beastflayers",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "death",
         "movement": 5,
         "toughness": 3,
         "wounds": 8,
@@ -20,16 +17,15 @@
                 "strength": 3
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Royal Beastflayers"
+        ],
         "points": 60
     },
     {
         "_id": "5a7z9b1q",
         "name": "Ghoul Gore-Squire",
-        "warband": "Royal Beastflayers",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "death",
         "movement": 5,
         "toughness": 4,
         "wounds": 12,
@@ -45,6 +41,7 @@
             }
         ],
         "runemarks": [
+            "Royal Beastflayers",
             "champion"
         ],
         "points": 95
@@ -52,10 +49,7 @@
     {
         "_id": "m2n8v1f7",
         "name": "Beastflayer Baron",
-        "warband": "Royal Beastflayers",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "death",
         "movement": 5,
         "toughness": 4,
         "wounds": 16,
@@ -71,6 +65,7 @@
             }
         ],
         "runemarks": [
+            "Royal Beastflayers",
             "brute"
         ],
         "points": 115
@@ -78,10 +73,7 @@
     {
         "_id": "q2p6j4h9",
         "name": "Offal Hound",
-        "warband": "Royal Beastflayers",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "death",
         "movement": 7,
         "toughness": 3,
         "wounds": 18,
@@ -97,6 +89,7 @@
             }
         ],
         "runemarks": [
+            "Royal Beastflayers",
             "beast"
         ],
         "points": 130
@@ -104,10 +97,7 @@
     {
         "_id": "3c8m9kx1",
         "name": "Royal Flaymaster",
-        "warband": "Royal Beastflayers",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "death",
         "movement": 5,
         "toughness": 4,
         "wounds": 20,
@@ -123,6 +113,7 @@
             }
         ],
         "runemarks": [
+            "Royal Beastflayers",
             "hero"
         ],
         "points": 175

@@ -2,18 +2,19 @@
     {
         "_id": "73a644b7",
         "name": "Blood for the Blood God",
-        "warband": "Blades of Khorne: Bloodbound",
         "cost": "double",
         "description": "A fighter can only use this ability if an enemy fighter has been taken down by an attack action made by them this activation. This fighter makes a bonus move action or a bonus attack action.",
-        "runemarks": []
+        "runemarks": [
+            "Blades of Khorne: Bloodbound"
+        ]
     },
     {
         "_id": "c809cf34",
         "name": "Bloodbind",
-        "warband": "Blades of Khorne: Bloodbound",
         "cost": "double",
         "description": "Pick a visible enemy fighter within 8\" of this fighter. That enemy fighter makes a bonus move action directly towards this fighter, as if they were jumping, a number of inches equal to the value of this ability. When doing so, they can move away from enemy fighters within 1\" at the start of that move action.",
         "runemarks": [
+            "Blades of Khorne: Bloodbound",
             "hero",
             "priest"
         ]
@@ -21,10 +22,10 @@
     {
         "_id": "116fbfdb",
         "name": "Flesh Hound's Blood-dark Claws",
-        "warband": "Blades of Khorne: Bloodbound",
         "cost": "double",
         "description": "Pick a visible enemy fighter within 1\" of this fighter and roll 2 dice. For each roll of 4-5, allocate D3 damage points to that fighter. For each roll of 6, allocate D6 damage points to that fighter.",
         "runemarks": [
+            "Blades of Khorne: Bloodbound",
             "hero",
             "champion"
         ]
@@ -32,30 +33,30 @@
     {
         "_id": "a33d848b",
         "name": "Gorefist",
-        "warband": "Blades of Khorne: Bloodbound",
         "cost": "double",
         "description": "Pick a visible enemy fighter within 1\" of this fighter and roll a dice. On a roll of 3+, allocate 3 damage points to that fighter.",
         "runemarks": [
+            "Blades of Khorne: Bloodbound",
             "bulwark"
         ]
     },
     {
         "_id": "83ac22a1",
         "name": "Lashing Bone Tentacles",
-        "warband": "Blades of Khorne: Bloodbound",
         "cost": "double",
         "description": "Pick a visible enemy fighter within 6\" of this fighter and roll 2 dice. For each roll of 4-5, allocate 1 damage point to that fighter. For each roll of 6, allocate a number of damage points to that fighter equal to the value of this ability.",
         "runemarks": [
+            "Blades of Khorne: Bloodbound",
             "ferocious"
         ]
     },
     {
         "_id": "088bc8b5",
         "name": "Whipped to Fury",
-        "warband": "Blades of Khorne: Bloodbound",
         "cost": "double",
         "description": "Pick a visible friendly fighter with the Ferocious runemark within 4\" of this fighter. That fighter makes a bonus attack action.",
         "runemarks": [
+            "Blades of Khorne: Bloodbound",
             "trapper",
             "hero"
         ]
@@ -63,10 +64,10 @@
     {
         "_id": "1086976f",
         "name": "Bloodboil",
-        "warband": "Blades of Khorne: Bloodbound",
         "cost": "triple",
         "description": "Pick a visible enemy fighter within 8\" of this fighter and roll a number of dice equal to the value of this ability. For each roll of 4+, allocate D3 damage points to that fighter.",
         "runemarks": [
+            "Blades of Khorne: Bloodbound",
             "hero",
             "priest"
         ]
@@ -74,50 +75,50 @@
     {
         "_id": "1ceb4736",
         "name": "Daemon-forged Weapons",
-        "warband": "Blades of Khorne: Bloodbound",
         "cost": "triple",
         "description": "Until the end of this fighter's activation, add the value of this ability to the damage points allocated to enemy fighters by each critical hit from melee attack actions made by this fighter.",
         "runemarks": [
+            "Blades of Khorne: Bloodbound",
             "destroyer"
         ]
     },
     {
         "_id": "a6a3c9f1",
         "name": "Lord of Skulls",
-        "warband": "Blades of Khorne: Bloodbound",
         "cost": "triple",
         "description": "A fighter can only use this ability if an enemy fighter has been taken down by an attack action made by them this activation. Until the end of the battle round, add 1 to the Attacks characteristic of melee attack actions made by visible friendly fighters while they are within 6\" of this fighter.",
         "runemarks": [
+            "Blades of Khorne: Bloodbound",
             "hero"
         ]
     },
     {
         "_id": "9a6e199b",
         "name": "Murderous Charge",
-        "warband": "Blades of Khorne: Bloodbound",
         "cost": "triple",
         "description": "Until the end of this fighter's activation, the next time this fighter finishes a move action within 1\" of an enemy fighter, pick a visible enemy fighter within 1\" of this fighter. Allocate a number of damage points to that fighter equal to the value of this ability.",
         "runemarks": [
+            "Blades of Khorne: Bloodbound",
             "mount"
         ]
     },
     {
         "_id": "458d0aa1",
         "name": "Blood-fuelled Assault",
-        "warband": "Blades of Khorne: Bloodbound",
         "cost": "quad",
         "description": "This fighter makes a bonus move action. Then, they can make a bonus attack action. In addition, until the end of this fighter's activation, add half the value of this ability (rounding up) to the Strength characteristic of melee attack actions made by this fighter.",
         "runemarks": [
+            "Blades of Khorne: Bloodbound",
             "frenzied"
         ]
     },
     {
         "_id": "6ec5fa66",
         "name": "Rage of Khorne",
-        "warband": "Blades of Khorne: Bloodbound",
         "cost": "quad",
         "description": "Until the end of the battle round, add 1 to the Attacks characteristic of melee attack actions made by friendly fighters while they are within 8\" of this fighter.",
         "runemarks": [
+            "Blades of Khorne: Bloodbound",
             "hero",
             "icon-bearer"
         ]
@@ -125,112 +126,116 @@
     {
         "_id": "017ae05b",
         "name": "Khorne's Due",
-        "warband": "Blades of Khorne: Bloodbound",
         "cost": "reaction",
         "description": "A fighter can make this reaction after they are targeted by a melee attack action but before the hit rolls are made. For each hit roll from that attack action that misses, allocate 2 damage points to the attacking fighter. For each critical hit from that attack action, allocate 1 additional damage point to this fighter.",
-        "runemarks": []
+        "runemarks": [
+            "Blades of Khorne: Bloodbound"
+        ]
     },
     {
         "_id": "8ddef5ee",
         "name": "No Respite",
-        "warband": "Blades of Khorne: Bloodbound",
         "cost": "battletrait",
         "description": "When a friendly fighter with this battle trait is taken down, before they are removed from play, pick a visible enemy fighter within 1\" of them and roll a dice. On a 4+, allocate D3 damage points to that fighter.",
-        "runemarks": []
+        "runemarks": [
+            "Blades of Khorne: Bloodbound"
+        ]
     },
     {
         "_id": "a659404f",
         "name": "Decapitating Strike",
-        "warband": "Garrek's Reavers",
         "cost": "double",
         "description": "Add half the value of this ability (rounding up) to the number of damage points allocated by each critical hit from the next attack action made by this fighter this activation that has a Range characteristic of 3 or less.",
         "runemarks": [
+            "Garrek's Reavers",
             "hero"
         ]
     },
     {
         "_id": "bf38750f",
         "name": "Ever Advancing",
-        "warband": "Garrek's Reavers",
         "cost": "double",
         "description": "Add half the value of this ability (rounding up) to the Move characteristic of this fighter for the next move action they make this activation.",
-        "runemarks": []
+        "runemarks": [
+            "Garrek's Reavers"
+        ]
     },
     {
         "_id": "17f594a0",
         "name": "Frenzied Attack",
-        "warband": "Garrek's Reavers",
         "cost": "triple",
         "description": "Allocate a number of damage points equal to half the value of this ability (rounding up) to all visible enemy fighters within 3\" of this fighter.",
         "runemarks": [
+            "Garrek's Reavers",
             "berserker"
         ]
     },
     {
         "_id": "08af612c",
         "name": "Khorne Cares Not",
-        "warband": "Garrek's Reavers",
         "cost": "quad",
         "description": "This fighter makes a bonus attack action. In addition, count the number of fighters that have been taken down during this battle round and add the total to the Attacks characteristic of that bonus attack action.",
-        "runemarks": []
+        "runemarks": [
+            "Garrek's Reavers"
+        ]
     },
     {
         "_id": "71bb3212",
         "name": "Overhead Smash",
-        "warband": "Gorechosen of Dromm",
         "cost": "double",
         "description": "You can only use this ability if this fighter has jumped and then moved 2\" or more vertically downwards during this activation. Pick an enemy fighter within 1\" of this fighter and roll a number of dice equal to the value of this ability. For each roll of 4+, allocate 3 damage points to that enemy fighter.",
         "runemarks": [
+            "Gorechosen of Dromm",
             "brute"
         ]
     },
     {
         "_id": "f785a02a",
         "name": "Chains of Blood",
-        "warband": "Gorechosen of Dromm",
         "cost": "triple",
         "description": "Add half the value of this ability to the Range characteristic of this fighter's melee attack actions until the end of this activation.",
         "runemarks": [
+            "Gorechosen of Dromm",
             "elite"
         ]
     },
     {
         "_id": "7491920a",
         "name": "Wound the Realm",
-        "warband": "Gorechosen of Dromm",
         "cost": "quad",
         "description": "Pick two visible battlefield corners or pick two visible objective tokens and draw a 1mm line between each. Roll a dice for each model touching that line. On a 3+, allocate a number of damage points equal to the value of this ability to that fighter.",
         "runemarks": [
+            "Gorechosen of Dromm",
             "priest"
         ]
     },
     {
         "_id": "11e3cee9",
         "name": "Daemonic Maw",
-        "warband": "Magore's Fiends",
         "cost": "double",
         "description": "Pick a visible enemy fighter within 1\" of this fighter and roll a number of dice equal to the value of this ability.  For each 4-5, allocate 1 damage point to that fighter.  For each 6, allocate 3 damage points to that fighter.",
         "runemarks": [
+            "Magore's Fiends",
             "hero"
         ]
     },
     {
         "_id": "f7fedb39",
         "name": "Bloodscent",
-        "warband": "Magore's Fiends",
         "cost": "triple",
         "description": "Each friendly fighter with the Magore's Fiends runemark within 6\" of this fighter when this fighter uses this ability can make a bonus move action.",
         "runemarks": [
+            "Magore's Fiends",
             "beast"
         ]
     },
     {
         "_id": "a91550f4",
         "name": "Killer of Kings",
-        "warband": "Blades of Khorne: Bloodbound",
         "cost": "triple",
         "description": "Pick an enemy fighter that was allocated any damage points this activation by any of this fighter’s melee attack actions to be the target and roll a number of dice equal to the value of this ability. On any unmodified rolls of 6, allocate a number of damage points to that enemy fighter equal to their Wounds characteristic. Those damage points cannot be ignored.",
         "runemarks": [
+            "Blades of Khorne: Bloodbound",
             "hero",
             "warrior"
         ]
@@ -238,10 +243,10 @@
     {
         "_id": "f6e733c3",
         "name": "Desecrating Blood Runes",
-        "warband": "Blades of Khorne: Bloodbound",
         "cost": "triple",
         "description": "Pick a terrain feature within 1\" of this fighter. For the rest of the battle round, if a melee attack action made by a friendly fighter within 3\" of that terrain feature and that has the Blades of Khorne: Bloodbound runemark scores any critical hits, allocate D3 damage points to the target of that attack action after that attack action is resolved.",
         "runemarks": [
+            "Blades of Khorne: Bloodbound",
             "hero",
             "mystic"
         ]
@@ -249,19 +254,20 @@
     {
         "_id": "e40d6c52",
         "name": "Eruption of Hate",
-        "warband": "Kamandora's Blades",
         "cost": "double",
         "description": "For the rest of the battle round, add 1 to the Attacks characteristic of melee attack actions used by friendly fighters with the Kamandora's Blades runemark for each enemy fighter that is bleeding out.",
         "runemarks": [
+            "Kamandora's Blades",
             "hero"
         ]
     },
     {
         "_id": "ba5487b3",
         "name": "Bleed 'Em Slow",
-        "warband": "Kamandora's Blades",
         "cost": "double",
         "description": "Pick each enemy fighter that was allocated any damage points by this fighter's attack actions this activation. That fighter is bleeding out. At the start of each battle round, after the initiative roll, allocate D3 damage points to each enemy fighter that is bleeding out.",
-        "runemarks": []
+        "runemarks": [
+            "Kamandora's Blades"
+        ]
     }
 ]

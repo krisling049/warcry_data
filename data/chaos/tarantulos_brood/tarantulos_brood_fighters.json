@@ -2,10 +2,7 @@
     {
         "_id": "96036a6f",
         "name": "Spider Swarm",
-        "warband": "Tarantulos Brood",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 6,
         "toughness": 1,
         "wounds": 6,
@@ -21,6 +18,7 @@
             }
         ],
         "runemarks": [
+            "Tarantulos Brood",
             "agile",
             "beast"
         ],
@@ -29,10 +27,7 @@
     {
         "_id": "54323fbf",
         "name": "Broodkin with Scythe and Spider Claw",
-        "warband": "Tarantulos Brood",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 5,
         "toughness": 3,
         "wounds": 8,
@@ -57,6 +52,7 @@
             }
         ],
         "runemarks": [
+            "Tarantulos Brood",
             "scout",
             "sentience"
         ],
@@ -65,10 +61,7 @@
     {
         "_id": "094de044",
         "name": "Broodkin",
-        "warband": "Tarantulos Brood",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 5,
         "toughness": 3,
         "wounds": 8,
@@ -84,6 +77,7 @@
             }
         ],
         "runemarks": [
+            "Tarantulos Brood",
             "scout",
             "sentience"
         ],
@@ -92,10 +86,7 @@
     {
         "_id": "ac58a78d",
         "name": "Broodkin with Sai",
-        "warband": "Tarantulos Brood",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 5,
         "toughness": 3,
         "wounds": 8,
@@ -111,6 +102,7 @@
             }
         ],
         "runemarks": [
+            "Tarantulos Brood",
             "scout",
             "sentience"
         ],
@@ -119,10 +111,7 @@
     {
         "_id": "c30a039d",
         "name": "Doomweaver with Flail and Goad",
-        "warband": "Tarantulos Brood",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 5,
         "toughness": 3,
         "wounds": 10,
@@ -147,6 +136,7 @@
             }
         ],
         "runemarks": [
+            "Tarantulos Brood",
             "sentience",
             "agile"
         ],
@@ -155,10 +145,7 @@
     {
         "_id": "24c8b39e",
         "name": "Doomweaver with Trident and Net",
-        "warband": "Tarantulos Brood",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 5,
         "toughness": 3,
         "wounds": 10,
@@ -174,6 +161,7 @@
             }
         ],
         "runemarks": [
+            "Tarantulos Brood",
             "sentience",
             "agile",
             "trapper"
@@ -183,10 +171,7 @@
     {
         "_id": "c0252322",
         "name": "Broodmaster",
-        "warband": "Tarantulos Brood",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 6,
         "toughness": 4,
         "wounds": 18,
@@ -202,6 +187,7 @@
             }
         ],
         "runemarks": [
+            "Tarantulos Brood",
             "hero",
             "sentience",
             "agile"

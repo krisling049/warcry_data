@@ -1,0 +1,162 @@
+{
+	"$schema": "https://json-schema.org/draft/2019-09/schema",
+	"$id": "https://raw.githubusercontent.com/krisling049/warcry_data/main/schemas/source_fighter_schema.json",
+	"type": "object",
+	"title": "Source Fighter Schema",
+	"description": "A fighter in data/ and in the published v2/fighters.json. The export adds 'warband', 'subfaction' and 'grand_alliance' to make the published fighter of fighter_schema.json.",
+	"required": [
+		"_id",
+		"singleton",
+		"movement",
+		"name",
+		"points",
+		"runemarks",
+		"toughness",
+		"weapons",
+		"wounds"
+	],
+	"propertyNames": {
+		"description": "The export derives these fields from 'runemarks'",
+		"not": {
+			"enum": [
+				"warband",
+				"subfaction",
+				"grand_alliance"
+			]
+		}
+	},
+	"properties": {
+		"_id": {
+			"type": "string",
+			"description": "A unique ID for this fighter: 8 lowercase letters or digits, e.g. the start of a uuid4.",
+			"pattern": "^[0-9a-z]{8}$",
+			"minLength": 8,
+			"maxLength": 8,
+			"examples": [
+				"c0fadcc5"
+			]
+		},
+		"singleton": {
+			"type": "boolean",
+			"description": "True if a warband can include this fighter only once"
+		},
+		"movement": {
+			"type": "integer",
+			"description": "Movement characteristic of the fighter",
+			"examples": [
+				4
+			]
+		},
+		"name": {
+			"type": "string",
+			"description": "Name of the fighter as it appears on their profile card",
+			"examples": [
+				"Savage Orruk Arrowboy"
+			]
+		},
+		"points": {
+			"type": "integer",
+			"description": "Points value of the fighter",
+			"examples": [
+				110
+			]
+		},
+		"runemarks": {
+			"type": "array",
+			"default": [],
+			"description": "Every runemark of the fighter, by its name in runemarks.json: its faction runemarks, its subfaction runemark and all others",
+			"items": {
+				"type": "string",
+				"examples": [
+					"Bonesplitterz",
+					"destroyer"
+				]
+			}
+		},
+		"toughness": {
+			"type": "integer",
+			"description": "Toughness characteristic of the fighter",
+			"examples": [
+				3
+			]
+		},
+		"weapons": {
+			"type": "array",
+			"description": "Each attack profile available to the fighter",
+			"items": {
+				"type": "object",
+				"required": [
+					"attacks",
+					"dmg_crit",
+					"dmg_hit",
+					"max_range",
+					"min_range",
+					"runemark",
+					"strength"
+				],
+				"properties": {
+					"attacks": {
+						"type": "integer"
+					},
+					"dmg_crit": {
+						"type": "integer"
+					},
+					"dmg_hit": {
+						"type": "integer"
+					},
+					"max_range": {
+						"type": "integer"
+					},
+					"min_range": {
+						"type": "integer",
+						"description": "If no minimum range, use 0"
+					},
+					"runemark": {
+						"type": "string",
+						"description": "Runemark of this weapon profile",
+						"examples": [
+							"unarmed",
+							"ranged"
+						]
+					},
+					"strength": {
+						"type": "integer"
+					}
+				}
+			}
+		},
+		"wounds": {
+			"type": "integer",
+			"description": "Wounds characteristic of the fighter",
+			"examples": [
+				15
+			]
+		}
+	},
+	"examples": [
+		{
+			"_id": "c0fadcc5",
+			"singleton": false,
+			"movement": 4,
+			"name": "Savage Orruk Arrowboy",
+			"points": 110,
+			"runemarks": [
+				"Bonesplitterz",
+				"destroyer"
+			],
+			"toughness": 3,
+			"weapons": [
+				{
+					"attacks": 3,
+					"dmg_crit": 2,
+					"dmg_hit": 1,
+					"max_range": 1,
+					"min_range": 0,
+					"runemark": "unarmed",
+					"strength": 3
+				}
+			],
+			"wounds": 15
+		}
+	]
+}

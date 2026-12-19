@@ -2,10 +2,7 @@
     {
         "_id": "bb658018",
         "name": "Plaguebearer",
-        "warband": "Maggotkin of Nurgle",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 3,
         "toughness": 4,
         "wounds": 10,
@@ -21,6 +18,7 @@
             }
         ],
         "runemarks": [
+            "Maggotkin of Nurgle",
             "warrior"
         ],
         "points": 80
@@ -28,10 +26,7 @@
     {
         "_id": "68ef25a4",
         "name": "Plagueridden",
-        "warband": "Maggotkin of Nurgle",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 3,
         "toughness": 4,
         "wounds": 15,
@@ -47,6 +42,7 @@
             }
         ],
         "runemarks": [
+            "Maggotkin of Nurgle",
             "hero",
             "warrior"
         ],
@@ -55,10 +51,7 @@
     {
         "_id": "64aee8cd",
         "name": "Nurglings",
-        "warband": "Maggotkin of Nurgle",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 5,
         "toughness": 3,
         "wounds": 20,
@@ -74,6 +67,7 @@
             }
         ],
         "runemarks": [
+            "Maggotkin of Nurgle",
             "minion"
         ],
         "points": 100
@@ -81,10 +75,7 @@
     {
         "_id": "384d1420",
         "name": "Poxbringer",
-        "warband": "Maggotkin of Nurgle",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 3,
         "toughness": 4,
         "wounds": 20,
@@ -109,6 +100,7 @@
             }
         ],
         "runemarks": [
+            "Maggotkin of Nurgle",
             "hero"
         ],
         "points": 120
@@ -116,10 +108,7 @@
     {
         "_id": "04b82f5a",
         "name": "Sloppity Bilepiper",
-        "warband": "Maggotkin of Nurgle",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 4,
         "wounds": 20,
@@ -135,6 +124,7 @@
             }
         ],
         "runemarks": [
+            "Maggotkin of Nurgle",
             "hero",
             "agile"
         ],
@@ -143,10 +133,7 @@
     {
         "_id": "f252c741",
         "name": "Spoilpox Scrivener",
-        "warband": "Maggotkin of Nurgle",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 3,
         "toughness": 4,
         "wounds": 22,
@@ -162,6 +149,7 @@
             }
         ],
         "runemarks": [
+            "Maggotkin of Nurgle",
             "hero",
             "champion"
         ],
@@ -170,10 +158,7 @@
     {
         "_id": "872ffe2e",
         "name": "Beast of Nurgle",
-        "warband": "Maggotkin of Nurgle",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 4,
         "wounds": 30,
@@ -189,6 +174,7 @@
             }
         ],
         "runemarks": [
+            "Maggotkin of Nurgle",
             "beast",
             "ferocious"
         ],
@@ -197,10 +183,7 @@
     {
         "_id": "67ae7666",
         "name": "Plague Drone",
-        "warband": "Maggotkin of Nurgle",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 6,
         "toughness": 4,
         "wounds": 30,
@@ -216,6 +199,7 @@
             }
         ],
         "runemarks": [
+            "Maggotkin of Nurgle",
             "fly",
             "destroyer"
         ],
@@ -224,10 +208,7 @@
     {
         "_id": "f3ef89d8",
         "name": "Plaguebringer",
-        "warband": "Maggotkin of Nurgle",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 6,
         "toughness": 4,
         "wounds": 35,
@@ -243,6 +224,7 @@
             }
         ],
         "runemarks": [
+            "Maggotkin of Nurgle",
             "fly",
             "hero",
             "destroyer"
@@ -252,10 +234,7 @@
     {
         "_id": "h6aj4nmw",
         "name": "Phleghmus Potbelly",
-        "warband": "Maggotkin of Nurgle",
-        "subfaction": "Grandfather's Gardeners",
         "singleton": true,
-        "grand_alliance": "chaos",
         "movement": 3,
         "toughness": 4,
         "wounds": 25,
@@ -271,6 +250,8 @@
             }
         ],
         "runemarks": [
+            "Maggotkin of Nurgle",
+            "Grandfather's Gardeners",
             "hero"
         ],
         "points": 160
@@ -278,10 +259,7 @@
     {
         "_id": "0aa544kc",
         "name": "Bug-eye Dripterus",
-        "warband": "Maggotkin of Nurgle",
-        "subfaction": "Grandfather's Gardeners",
         "singleton": true,
-        "grand_alliance": "chaos",
         "movement": 3,
         "toughness": 4,
         "wounds": 15,
@@ -297,6 +275,8 @@
             }
         ],
         "runemarks": [
+            "Maggotkin of Nurgle",
+            "Grandfather's Gardeners",
             "icon-bearer"
         ],
         "points": 95
@@ -304,10 +284,7 @@
     {
         "_id": "ss2onktu",
         "name": "Slunge",
-        "warband": "Maggotkin of Nurgle",
-        "subfaction": "Grandfather's Gardeners",
         "singleton": true,
-        "grand_alliance": "chaos",
         "movement": 3,
         "toughness": 4,
         "wounds": 10,
@@ -323,6 +300,8 @@
             }
         ],
         "runemarks": [
+            "Maggotkin of Nurgle",
+            "Grandfather's Gardeners",
             "warrior"
         ],
         "points": 70
@@ -330,10 +309,7 @@
     {
         "_id": "34be1gzm",
         "name": "Maggoty Strewg",
-        "warband": "Maggotkin of Nurgle",
-        "subfaction": "Grandfather's Gardeners",
         "singleton": true,
-        "grand_alliance": "chaos",
         "movement": 3,
         "toughness": 4,
         "wounds": 10,
@@ -349,6 +325,8 @@
             }
         ],
         "runemarks": [
+            "Maggotkin of Nurgle",
+            "Grandfather's Gardeners",
             "warrior"
         ],
         "points": 75
@@ -356,10 +334,7 @@
     {
         "_id": "ptlosfhz",
         "name": "Squort",
-        "warband": "Maggotkin of Nurgle",
-        "subfaction": "Grandfather's Gardeners",
         "singleton": true,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 3,
         "wounds": 6,
@@ -375,6 +350,8 @@
             }
         ],
         "runemarks": [
+            "Maggotkin of Nurgle",
+            "Grandfather's Gardeners",
             "beast",
             "fly"
         ],
@@ -383,10 +360,7 @@
     {
         "_id": "a0c7c03d",
         "name": "Putrid Blightking with Blighted Weapon",
-        "warband": "Maggotkin of Nurgle",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 3,
         "toughness": 4,
         "wounds": 25,
@@ -401,16 +375,15 @@
                 "strength": 4
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Maggotkin of Nurgle"
+        ],
         "points": 110
     },
     {
         "_id": "5e06958f",
         "name": "Putrid Blightking with Filth-encrusted Shield",
-        "warband": "Maggotkin of Nurgle",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 3,
         "toughness": 5,
         "wounds": 25,
@@ -425,16 +398,15 @@
                 "strength": 4
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Maggotkin of Nurgle"
+        ],
         "points": 110
     },
     {
         "_id": "693c826f",
         "name": "Putrid Blightking Icon Bearer",
-        "warband": "Maggotkin of Nurgle",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 3,
         "toughness": 4,
         "wounds": 25,
@@ -450,6 +422,7 @@
             }
         ],
         "runemarks": [
+            "Maggotkin of Nurgle",
             "icon-bearer"
         ],
         "points": 115
@@ -457,10 +430,7 @@
     {
         "_id": "c4653f51",
         "name": "Putrid Blightking with Sonorous Tocsin",
-        "warband": "Maggotkin of Nurgle",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 3,
         "toughness": 4,
         "wounds": 25,
@@ -476,6 +446,7 @@
             }
         ],
         "runemarks": [
+            "Maggotkin of Nurgle",
             "champion"
         ],
         "points": 120
@@ -483,10 +454,7 @@
     {
         "_id": "b5374eef",
         "name": "Rotbringer Sorcerer",
-        "warband": "Maggotkin of Nurgle",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 3,
         "toughness": 3,
         "wounds": 22,
@@ -511,6 +479,7 @@
             }
         ],
         "runemarks": [
+            "Maggotkin of Nurgle",
             "hero",
             "mystic"
         ],
@@ -519,10 +488,7 @@
     {
         "_id": "8391675f",
         "name": "Putrid Blightking Blightlord",
-        "warband": "Maggotkin of Nurgle",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 3,
         "toughness": 4,
         "wounds": 30,
@@ -538,6 +504,7 @@
             }
         ],
         "runemarks": [
+            "Maggotkin of Nurgle",
             "hero"
         ],
         "points": 135
@@ -545,10 +512,7 @@
     {
         "_id": "8ad9b33a",
         "name": "Lord of Blights",
-        "warband": "Maggotkin of Nurgle",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 3,
         "toughness": 5,
         "wounds": 32,
@@ -564,6 +528,7 @@
             }
         ],
         "runemarks": [
+            "Maggotkin of Nurgle",
             "hero",
             "bulwark"
         ],
@@ -572,10 +537,7 @@
     {
         "_id": "167f9948",
         "name": "Lord of Plagues",
-        "warband": "Maggotkin of Nurgle",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 3,
         "toughness": 4,
         "wounds": 32,
@@ -591,6 +553,7 @@
             }
         ],
         "runemarks": [
+            "Maggotkin of Nurgle",
             "hero"
         ],
         "points": 170
@@ -598,10 +561,7 @@
     {
         "_id": "f1437afa",
         "name": "Harbinger of Decay",
-        "warband": "Maggotkin of Nurgle",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 6,
         "toughness": 4,
         "wounds": 25,
@@ -617,6 +577,7 @@
             }
         ],
         "runemarks": [
+            "Maggotkin of Nurgle",
             "hero",
             "terrifying",
             "mount"
@@ -626,10 +587,7 @@
     {
         "_id": "537fc489",
         "name": "Pusgoyle Blightlord",
-        "warband": "Maggotkin of Nurgle",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 6,
         "toughness": 4,
         "wounds": 38,
@@ -645,6 +603,7 @@
             }
         ],
         "runemarks": [
+            "Maggotkin of Nurgle",
             "destroyer",
             "fly"
         ],
@@ -653,10 +612,7 @@
     {
         "_id": "cfb33ba1",
         "name": "Lord of Afflictions",
-        "warband": "Maggotkin of Nurgle",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 6,
         "toughness": 4,
         "wounds": 42,
@@ -672,6 +628,7 @@
             }
         ],
         "runemarks": [
+            "Maggotkin of Nurgle",
             "fly",
             "hero",
             "destroyer"
@@ -681,10 +638,7 @@
     {
         "_id": "d22aa232",
         "name": "Sepsimus the Plaguesworn",
-        "warband": "Maggotkin of Nurgle",
-        "subfaction": "The Wurmspat",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 3,
         "toughness": 4,
         "wounds": 26,
@@ -699,16 +653,16 @@
                 "strength": 4
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Maggotkin of Nurgle",
+            "The Wurmspat"
+        ],
         "points": 120
     },
     {
         "_id": "6ecb17bc",
         "name": "Ghulgoch the Butcher",
-        "warband": "Maggotkin of Nurgle",
-        "subfaction": "The Wurmspat",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 3,
         "toughness": 4,
         "wounds": 26,
@@ -724,6 +678,8 @@
             }
         ],
         "runemarks": [
+            "Maggotkin of Nurgle",
+            "The Wurmspat",
             "beast"
         ],
         "points": 140
@@ -731,10 +687,7 @@
     {
         "_id": "7d372b98",
         "name": "Fecula Flyblown",
-        "warband": "Maggotkin of Nurgle",
-        "subfaction": "The Wurmspat",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 3,
         "toughness": 4,
         "wounds": 28,
@@ -759,6 +712,8 @@
             }
         ],
         "runemarks": [
+            "Maggotkin of Nurgle",
+            "The Wurmspat",
             "hero",
             "mystic"
         ],
@@ -767,10 +722,7 @@
     {
         "_id": "75a035fc",
         "name": "Harbinger of Decay with Doom Bell",
-        "warband": "Maggotkin of Nurgle",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 6,
         "toughness": 4,
         "wounds": 25,
@@ -786,6 +738,7 @@
             }
         ],
         "runemarks": [
+            "Maggotkin of Nurgle",
             "hero",
             "priest"
         ],

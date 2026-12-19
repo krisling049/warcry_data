@@ -2,10 +2,7 @@
     {
         "_id": "0fbb85de",
         "name": "Arkanaut Company Privateer with Privateer Pistol and Arkanaut Cutter",
-        "warband": "Kharadron Overlords",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 3,
         "toughness": 3,
         "wounds": 12,
@@ -29,16 +26,15 @@
                 "strength": 3
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Kharadron Overlords"
+        ],
         "points": 60
     },
     {
         "_id": "103c68c3",
         "name": "Arkanaut Company Privateer with Skypike",
-        "warband": "Kharadron Overlords",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 3,
         "toughness": 3,
         "wounds": 12,
@@ -53,16 +49,15 @@
                 "strength": 4
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Kharadron Overlords"
+        ],
         "points": 75
     },
     {
         "_id": "a22be631",
         "name": "Arkanaut Company Privateer with Aethermatic Volley Gun",
-        "warband": "Kharadron Overlords",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 3,
         "toughness": 3,
         "wounds": 12,
@@ -86,16 +81,15 @@
                 "strength": 3
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Kharadron Overlords"
+        ],
         "points": 80
     },
     {
         "_id": "eb8ae4f1",
         "name": "Company Captain",
-        "warband": "Kharadron Overlords",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 3,
         "toughness": 3,
         "wounds": 16,
@@ -120,6 +114,7 @@
             }
         ],
         "runemarks": [
+            "Kharadron Overlords",
             "hero"
         ],
         "points": 90
@@ -127,10 +122,7 @@
     {
         "_id": "ad08bb8b",
         "name": "Arkanaut Company Privateer with Light Skyhook",
-        "warband": "Kharadron Overlords",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 3,
         "toughness": 3,
         "wounds": 12,
@@ -154,16 +146,15 @@
                 "strength": 4
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Kharadron Overlords"
+        ],
         "points": 105
     },
     {
         "_id": "349aba3b",
         "name": "Grundstok Thunderer with Aethershot Rifle",
-        "warband": "Kharadron Overlords",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 3,
         "toughness": 4,
         "wounds": 12,
@@ -188,6 +179,7 @@
             }
         ],
         "runemarks": [
+            "Kharadron Overlords",
             "elite"
         ],
         "points": 105
@@ -195,10 +187,7 @@
     {
         "_id": "60c75c84",
         "name": "Grundstok Thunderer with Decksweeper",
-        "warband": "Kharadron Overlords",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 3,
         "toughness": 4,
         "wounds": 12,
@@ -223,6 +212,7 @@
             }
         ],
         "runemarks": [
+            "Kharadron Overlords",
             "elite"
         ],
         "points": 105
@@ -230,10 +220,7 @@
     {
         "_id": "f0608a76",
         "name": "Grundstok Thunderer with Aetheric Fumigator",
-        "warband": "Kharadron Overlords",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 3,
         "toughness": 4,
         "wounds": 12,
@@ -249,6 +236,7 @@
             }
         ],
         "runemarks": [
+            "Kharadron Overlords",
             "elite"
         ],
         "points": 105
@@ -256,10 +244,7 @@
     {
         "_id": "eced05ff",
         "name": "Grundstok Thunderer with Aethercannon",
-        "warband": "Kharadron Overlords",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 3,
         "toughness": 4,
         "wounds": 12,
@@ -284,6 +269,7 @@
             }
         ],
         "runemarks": [
+            "Kharadron Overlords",
             "elite"
         ],
         "points": 130
@@ -291,10 +277,7 @@
     {
         "_id": "1a02e8b8",
         "name": "Aetheric Navigator",
-        "warband": "Kharadron Overlords",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 3,
         "toughness": 4,
         "wounds": 20,
@@ -319,6 +302,7 @@
             }
         ],
         "runemarks": [
+            "Kharadron Overlords",
             "hero",
             "mystic"
         ],
@@ -327,10 +311,7 @@
     {
         "_id": "d16ca6c1",
         "name": "Grundstok Thunderer with Grundstok Mortar",
-        "warband": "Kharadron Overlords",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 3,
         "toughness": 4,
         "wounds": 12,
@@ -355,6 +336,7 @@
             }
         ],
         "runemarks": [
+            "Kharadron Overlords",
             "elite"
         ],
         "points": 145
@@ -362,10 +344,7 @@
     {
         "_id": "0f0676da",
         "name": "Endrinmaster with Endrinharness",
-        "warband": "Kharadron Overlords",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 3,
         "toughness": 4,
         "wounds": 22,
@@ -381,6 +360,7 @@
             }
         ],
         "runemarks": [
+            "Kharadron Overlords",
             "hero",
             "brute"
         ],
@@ -389,10 +369,7 @@
     {
         "_id": "cdc54cb8",
         "name": "Arkanaut Admiral",
-        "warband": "Kharadron Overlords",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 3,
         "toughness": 4,
         "wounds": 22,
@@ -417,6 +394,7 @@
             }
         ],
         "runemarks": [
+            "Kharadron Overlords",
             "hero"
         ],
         "points": 155
@@ -424,10 +402,7 @@
     {
         "_id": "e5a59966",
         "name": "Aether-khemist",
-        "warband": "Kharadron Overlords",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 3,
         "toughness": 4,
         "wounds": 20,
@@ -452,6 +427,7 @@
             }
         ],
         "runemarks": [
+            "Kharadron Overlords",
             "hero",
             "destroyer"
         ],
@@ -460,10 +436,7 @@
     {
         "_id": "f3383c50",
         "name": "Gunnery Sergeant",
-        "warband": "Kharadron Overlords",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 3,
         "toughness": 4,
         "wounds": 16,
@@ -488,6 +461,7 @@
             }
         ],
         "runemarks": [
+            "Kharadron Overlords",
             "hero",
             "elite",
             "scout"
@@ -497,10 +471,7 @@
     {
         "_id": "7e8f4932",
         "name": "Endrinrigger with Aethermatic Volley Gun",
-        "warband": "Kharadron Overlords",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 10,
         "toughness": 4,
         "wounds": 16,
@@ -525,6 +496,7 @@
             }
         ],
         "runemarks": [
+            "Kharadron Overlords",
             "fly"
         ],
         "points": 170
@@ -532,10 +504,7 @@
     {
         "_id": "0f301ca5",
         "name": "Skywarden with Aethermatic Volley Gun",
-        "warband": "Kharadron Overlords",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 10,
         "toughness": 4,
         "wounds": 16,
@@ -560,6 +529,7 @@
             }
         ],
         "runemarks": [
+            "Kharadron Overlords",
             "fly",
             "trapper"
         ],
@@ -568,10 +538,7 @@
     {
         "_id": "6d96d4da",
         "name": "Skywarden with Vulcaniser Pistol and Skypike",
-        "warband": "Kharadron Overlords",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 10,
         "toughness": 4,
         "wounds": 16,
@@ -596,6 +563,7 @@
             }
         ],
         "runemarks": [
+            "Kharadron Overlords",
             "fly",
             "trapper"
         ],
@@ -604,10 +572,7 @@
     {
         "_id": "fa7d34f2",
         "name": "Endrinrigger with Grapnel Launcher",
-        "warband": "Kharadron Overlords",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 10,
         "toughness": 4,
         "wounds": 16,
@@ -632,6 +597,7 @@
             }
         ],
         "runemarks": [
+            "Kharadron Overlords",
             "fly",
             "agile"
         ],
@@ -640,10 +606,7 @@
     {
         "_id": "c7591b05",
         "name": "Endrinrigger with Rapid-fire Rivet Gun and Aethermatic Saw",
-        "warband": "Kharadron Overlords",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 10,
         "toughness": 4,
         "wounds": 16,
@@ -668,6 +631,7 @@
             }
         ],
         "runemarks": [
+            "Kharadron Overlords",
             "fly"
         ],
         "points": 190
@@ -675,10 +639,7 @@
     {
         "_id": "9b7abae6",
         "name": "Skywarden with Grapnel Launcher",
-        "warband": "Kharadron Overlords",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 10,
         "toughness": 4,
         "wounds": 16,
@@ -703,6 +664,7 @@
             }
         ],
         "runemarks": [
+            "Kharadron Overlords",
             "fly",
             "trapper",
             "agile"
@@ -712,10 +674,7 @@
     {
         "_id": "74604216",
         "name": "Endrinrigger with Drill Launcher",
-        "warband": "Kharadron Overlords",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 10,
         "toughness": 4,
         "wounds": 16,
@@ -740,6 +699,7 @@
             }
         ],
         "runemarks": [
+            "Kharadron Overlords",
             "fly"
         ],
         "points": 215
@@ -747,10 +707,7 @@
     {
         "_id": "f7b036d0",
         "name": "Skywarden with Drill Launcher",
-        "warband": "Kharadron Overlords",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 10,
         "toughness": 4,
         "wounds": 16,
@@ -775,6 +732,7 @@
             }
         ],
         "runemarks": [
+            "Kharadron Overlords",
             "fly",
             "trapper"
         ],
@@ -783,10 +741,7 @@
     {
         "_id": "6dca67c5",
         "name": "Endrinrigger with Skyhook",
-        "warband": "Kharadron Overlords",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 10,
         "toughness": 4,
         "wounds": 16,
@@ -811,6 +766,7 @@
             }
         ],
         "runemarks": [
+            "Kharadron Overlords",
             "fly"
         ],
         "points": 230
@@ -818,10 +774,7 @@
     {
         "_id": "75db5d9d",
         "name": "Skywarden with Skyhook",
-        "warband": "Kharadron Overlords",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 10,
         "toughness": 4,
         "wounds": 16,
@@ -846,6 +799,7 @@
             }
         ],
         "runemarks": [
+            "Kharadron Overlords",
             "fly",
             "trapper"
         ],
@@ -854,10 +808,7 @@
     {
         "_id": "c20a5b9b",
         "name": "Custodian",
-        "warband": "Kharadron Overlords",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 10,
         "toughness": 4,
         "wounds": 20,
@@ -882,6 +833,7 @@
             }
         ],
         "runemarks": [
+            "Kharadron Overlords",
             "fly",
             "hero",
             "trapper"
@@ -891,10 +843,7 @@
     {
         "_id": "768f9dcd",
         "name": "Mizzenmaster",
-        "warband": "Kharadron Overlords",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 10,
         "toughness": 4,
         "wounds": 20,
@@ -919,6 +868,7 @@
             }
         ],
         "runemarks": [
+            "Kharadron Overlords",
             "fly",
             "hero"
         ],
@@ -927,10 +877,7 @@
     {
         "_id": "73be6480",
         "name": "Endrinmaster with Dirigible Suit",
-        "warband": "Kharadron Overlords",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 10,
         "toughness": 4,
         "wounds": 25,
@@ -955,6 +902,7 @@
             }
         ],
         "runemarks": [
+            "Kharadron Overlords",
             "fly",
             "hero"
         ],
@@ -963,10 +911,7 @@
     {
         "_id": "bba5121c",
         "name": "Garodd Alensen",
-        "warband": "Kharadron Overlords",
-        "subfaction": "Thundrik's Profiteers",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 3,
         "toughness": 3,
         "wounds": 14,
@@ -990,16 +935,16 @@
                 "strength": 3
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Kharadron Overlords",
+            "Thundrik's Profiteers"
+        ],
         "points": 60
     },
     {
         "_id": "4ef78342",
         "name": "Enrik Ironhail",
-        "warband": "Kharadron Overlords",
-        "subfaction": "Thundrik's Profiteers",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 3,
         "toughness": 3,
         "wounds": 14,
@@ -1023,16 +968,16 @@
                 "strength": 3
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Kharadron Overlords",
+            "Thundrik's Profiteers"
+        ],
         "points": 140
     },
     {
         "_id": "dde0d2e8",
         "name": "Dead-eye Lund",
-        "warband": "Kharadron Overlords",
-        "subfaction": "Thundrik's Profiteers",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 3,
         "toughness": 4,
         "wounds": 14,
@@ -1057,6 +1002,8 @@
             }
         ],
         "runemarks": [
+            "Kharadron Overlords",
+            "Thundrik's Profiteers",
             "elite"
         ],
         "points": 115
@@ -1064,10 +1011,7 @@
     {
         "_id": "f49d9de4",
         "name": "Bjorgen Thundrik",
-        "warband": "Kharadron Overlords",
-        "subfaction": "Thundrik's Profiteers",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 3,
         "toughness": 4,
         "wounds": 24,
@@ -1092,6 +1036,8 @@
             }
         ],
         "runemarks": [
+            "Kharadron Overlords",
+            "Thundrik's Profiteers",
             "hero",
             "destroyer"
         ],
@@ -1100,10 +1046,7 @@
     {
         "_id": "7ce57849",
         "name": "Khazgan Drakkskewer",
-        "warband": "Kharadron Overlords",
-        "subfaction": "Thundrik's Profiteers",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 10,
         "toughness": 4,
         "wounds": 18,
@@ -1128,6 +1071,8 @@
             }
         ],
         "runemarks": [
+            "Kharadron Overlords",
+            "Thundrik's Profiteers",
             "fly"
         ],
         "points": 185
@@ -1135,10 +1080,7 @@
     {
         "_id": "311fd049",
         "name": "Codewright",
-        "warband": "Kharadron Overlords",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 3,
         "toughness": 4,
         "wounds": 16,
@@ -1163,6 +1105,7 @@
             }
         ],
         "runemarks": [
+            "Kharadron Overlords",
             "hero",
             "icon-bearer"
         ],
@@ -1171,10 +1114,7 @@
     {
         "_id": "ab53faae",
         "name": "Null-Khemist",
-        "warband": "Kharadron Overlords",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 10,
         "toughness": 4,
         "wounds": 25,
@@ -1199,6 +1139,7 @@
             }
         ],
         "runemarks": [
+            "Kharadron Overlords",
             "hero",
             "fly",
             "champion"
@@ -1208,10 +1149,7 @@
     {
         "_id": "f1c7be0e",
         "name": "Vongrim Harpoon Crew",
-        "warband": "Kharadron Overlords",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 10,
         "toughness": 3,
         "wounds": 14,
@@ -1236,6 +1174,7 @@
             }
         ],
         "runemarks": [
+            "Kharadron Overlords",
             "fly",
             "bulwark"
         ],
@@ -1244,10 +1183,7 @@
     {
         "_id": "634ea06d",
         "name": "Vongrim Salvager",
-        "warband": "Kharadron Overlords",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 10,
         "toughness": 3,
         "wounds": 14,
@@ -1272,6 +1208,7 @@
             }
         ],
         "runemarks": [
+            "Kharadron Overlords",
             "fly",
             "warrior"
         ],

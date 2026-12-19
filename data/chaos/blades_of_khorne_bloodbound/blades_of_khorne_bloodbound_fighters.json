@@ -2,10 +2,7 @@
     {
         "_id": "d32fb6ba",
         "name": "Bloodreaver with Meatripper Axe",
-        "warband": "Blades of Khorne: Bloodbound",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 5,
         "toughness": 3,
         "wounds": 10,
@@ -20,16 +17,15 @@
                 "strength": 4
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Blades of Khorne: Bloodbound"
+        ],
         "points": 65
     },
     {
         "_id": "6fa3829c",
         "name": "Bloodreaver with Reaver Blades",
-        "warband": "Blades of Khorne: Bloodbound",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 5,
         "toughness": 3,
         "wounds": 10,
@@ -44,16 +40,15 @@
                 "strength": 3
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Blades of Khorne: Bloodbound"
+        ],
         "points": 65
     },
     {
         "_id": "3af7fec3",
         "name": "Blood Warrior with Goreaxe and Gorefist",
-        "warband": "Blades of Khorne: Bloodbound",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 4,
         "wounds": 15,
@@ -69,6 +64,7 @@
             }
         ],
         "runemarks": [
+            "Blades of Khorne: Bloodbound",
             "bulwark"
         ],
         "points": 100
@@ -76,10 +72,7 @@
     {
         "_id": "fb322974",
         "name": "Blood Warrior with Goreglaive",
-        "warband": "Blades of Khorne: Bloodbound",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 4,
         "wounds": 15,
@@ -94,16 +87,15 @@
                 "strength": 5
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Blades of Khorne: Bloodbound"
+        ],
         "points": 110
     },
     {
         "_id": "87153906",
         "name": "Blood Warrior with Pair of Goreaxes",
-        "warband": "Blades of Khorne: Bloodbound",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 4,
         "wounds": 15,
@@ -118,16 +110,15 @@
                 "strength": 4
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Blades of Khorne: Bloodbound"
+        ],
         "points": 110
     },
     {
         "_id": "811b35cc",
         "name": "Bloodreaver Chieftain",
-        "warband": "Blades of Khorne: Bloodbound",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 5,
         "toughness": 3,
         "wounds": 15,
@@ -143,6 +134,7 @@
             }
         ],
         "runemarks": [
+            "Blades of Khorne: Bloodbound",
             "hero"
         ],
         "points": 120
@@ -150,10 +142,7 @@
     {
         "_id": "05a4c6b4",
         "name": "Skullreaper",
-        "warband": "Blades of Khorne: Bloodbound",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 4,
         "wounds": 20,
@@ -169,6 +158,7 @@
             }
         ],
         "runemarks": [
+            "Blades of Khorne: Bloodbound",
             "destroyer"
         ],
         "points": 130
@@ -176,10 +166,7 @@
     {
         "_id": "5584f517",
         "name": "Chaos Champion",
-        "warband": "Blades of Khorne: Bloodbound",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 4,
         "wounds": 20,
@@ -195,6 +182,7 @@
             }
         ],
         "runemarks": [
+            "Blades of Khorne: Bloodbound",
             "hero",
             "bulwark"
         ],
@@ -203,10 +191,7 @@
     {
         "_id": "98435f2d",
         "name": "Wrathmonger",
-        "warband": "Blades of Khorne: Bloodbound",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 4,
         "wounds": 20,
@@ -222,6 +207,7 @@
             }
         ],
         "runemarks": [
+            "Blades of Khorne: Bloodbound",
             "frenzied"
         ],
         "points": 140
@@ -229,10 +215,7 @@
     {
         "_id": "559f286c",
         "name": "Bloodsecrator",
-        "warband": "Blades of Khorne: Bloodbound",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 5,
         "wounds": 25,
@@ -248,6 +231,7 @@
             }
         ],
         "runemarks": [
+            "Blades of Khorne: Bloodbound",
             "hero",
             "icon-bearer"
         ],
@@ -256,10 +240,7 @@
     {
         "_id": "23e300d7",
         "name": "Skullseeker",
-        "warband": "Blades of Khorne: Bloodbound",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 4,
         "wounds": 25,
@@ -275,6 +256,7 @@
             }
         ],
         "runemarks": [
+            "Blades of Khorne: Bloodbound",
             "hero",
             "destroyer"
         ],
@@ -283,10 +265,7 @@
     {
         "_id": "ddd14dc6",
         "name": "Aspiring Deathbringer",
-        "warband": "Blades of Khorne: Bloodbound",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 5,
         "wounds": 25,
@@ -302,6 +281,7 @@
             }
         ],
         "runemarks": [
+            "Blades of Khorne: Bloodbound",
             "hero"
         ],
         "points": 165
@@ -309,10 +289,7 @@
     {
         "_id": "95cd6182",
         "name": "Bloodstoker",
-        "warband": "Blades of Khorne: Bloodbound",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 4,
         "wounds": 25,
@@ -337,6 +314,7 @@
             }
         ],
         "runemarks": [
+            "Blades of Khorne: Bloodbound",
             "hero",
             "trapper"
         ],
@@ -345,10 +323,7 @@
     {
         "_id": "13f5bb8d",
         "name": "Flesh Hound",
-        "warband": "Blades of Khorne: Bloodbound",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 8,
         "toughness": 4,
         "wounds": 20,
@@ -364,6 +339,7 @@
             }
         ],
         "runemarks": [
+            "Blades of Khorne: Bloodbound",
             "beast"
         ],
         "points": 175
@@ -371,10 +347,7 @@
     {
         "_id": "55ff1296",
         "name": "Skullgrinder",
-        "warband": "Blades of Khorne: Bloodbound",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 5,
         "wounds": 28,
@@ -390,6 +363,7 @@
             }
         ],
         "runemarks": [
+            "Blades of Khorne: Bloodbound",
             "hero"
         ],
         "points": 180
@@ -397,10 +371,7 @@
     {
         "_id": "3c23da85",
         "name": "Exalted Deathbringer with Impaling Spear",
-        "warband": "Blades of Khorne: Bloodbound",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 4,
         "wounds": 28,
@@ -416,6 +387,7 @@
             }
         ],
         "runemarks": [
+            "Blades of Khorne: Bloodbound",
             "hero"
         ],
         "points": 185
@@ -423,10 +395,7 @@
     {
         "_id": "43ff3553",
         "name": "Exalted Deathbringer with Ruinous Axe",
-        "warband": "Blades of Khorne: Bloodbound",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 4,
         "wounds": 28,
@@ -442,6 +411,7 @@
             }
         ],
         "runemarks": [
+            "Blades of Khorne: Bloodbound",
             "hero"
         ],
         "points": 185
@@ -449,10 +419,7 @@
     {
         "_id": "78231166",
         "name": "Slaughterpriest with Wrath-hammer and Hackblade",
-        "warband": "Blades of Khorne: Bloodbound",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 4,
         "wounds": 30,
@@ -477,6 +444,7 @@
             }
         ],
         "runemarks": [
+            "Blades of Khorne: Bloodbound",
             "hero",
             "priest"
         ],
@@ -485,10 +453,7 @@
     {
         "_id": "fc268557",
         "name": "Slaughterpriest with Bloodbathed Axe",
-        "warband": "Blades of Khorne: Bloodbound",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 4,
         "wounds": 30,
@@ -504,6 +469,7 @@
             }
         ],
         "runemarks": [
+            "Blades of Khorne: Bloodbound",
             "hero",
             "priest"
         ],
@@ -512,10 +478,7 @@
     {
         "_id": "743cfea8",
         "name": "Khorgorath",
-        "warband": "Blades of Khorne: Bloodbound",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 4,
         "wounds": 30,
@@ -531,6 +494,7 @@
             }
         ],
         "runemarks": [
+            "Blades of Khorne: Bloodbound",
             "ferocious"
         ],
         "points": 205
@@ -538,10 +502,7 @@
     {
         "_id": "8ac2e833",
         "name": "Mighty Skullcrusher with Bloodglaive",
-        "warband": "Blades of Khorne: Bloodbound",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 6,
         "toughness": 6,
         "wounds": 30,
@@ -557,6 +518,7 @@
             }
         ],
         "runemarks": [
+            "Blades of Khorne: Bloodbound",
             "mount"
         ],
         "points": 210
@@ -564,10 +526,7 @@
     {
         "_id": "12d7cc73",
         "name": "Mighty Skullcrusher with Ensorcelled Axe",
-        "warband": "Blades of Khorne: Bloodbound",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 6,
         "toughness": 6,
         "wounds": 30,
@@ -583,6 +542,7 @@
             }
         ],
         "runemarks": [
+            "Blades of Khorne: Bloodbound",
             "mount"
         ],
         "points": 210
@@ -590,10 +550,7 @@
     {
         "_id": "f4bd8604",
         "name": "Wrathmaster",
-        "warband": "Blades of Khorne: Bloodbound",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 4,
         "wounds": 25,
@@ -609,6 +566,7 @@
             }
         ],
         "runemarks": [
+            "Blades of Khorne: Bloodbound",
             "hero",
             "frenzied"
         ],
@@ -617,10 +575,7 @@
     {
         "_id": "191f2f84",
         "name": "Mighty Lord of Khorne",
-        "warband": "Blades of Khorne: Bloodbound",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 5,
         "wounds": 32,
@@ -636,6 +591,7 @@
             }
         ],
         "runemarks": [
+            "Blades of Khorne: Bloodbound",
             "hero",
             "champion"
         ],
@@ -644,10 +600,7 @@
     {
         "_id": "5ec5fd0c",
         "name": "Skullhunter",
-        "warband": "Blades of Khorne: Bloodbound",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 6,
         "toughness": 6,
         "wounds": 35,
@@ -663,6 +616,7 @@
             }
         ],
         "runemarks": [
+            "Blades of Khorne: Bloodbound",
             "hero",
             "mount"
         ],
@@ -671,10 +625,7 @@
     {
         "_id": "7ccb3e43",
         "name": "Mighty Lord of Khorne on Juggernaut",
-        "warband": "Blades of Khorne: Bloodbound",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 6,
         "toughness": 6,
         "wounds": 38,
@@ -690,6 +641,7 @@
             }
         ],
         "runemarks": [
+            "Blades of Khorne: Bloodbound",
             "hero",
             "mount"
         ],
@@ -698,10 +650,7 @@
     {
         "_id": "229cb33e",
         "name": "Arnulf",
-        "warband": "Blades of Khorne: Bloodbound",
-        "subfaction": "Garrek's Reavers",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 5,
         "toughness": 3,
         "wounds": 12,
@@ -716,16 +665,16 @@
                 "strength": 3
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Blades of Khorne: Bloodbound",
+            "Garrek's Reavers"
+        ],
         "points": 70
     },
     {
         "_id": "95b69c8d",
         "name": "Targor",
-        "warband": "Blades of Khorne: Bloodbound",
-        "subfaction": "Garrek's Reavers",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 5,
         "toughness": 3,
         "wounds": 12,
@@ -740,16 +689,16 @@
                 "strength": 3
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Blades of Khorne: Bloodbound",
+            "Garrek's Reavers"
+        ],
         "points": 70
     },
     {
         "_id": "d93a8925",
         "name": "Karsus the Chained",
-        "warband": "Blades of Khorne: Bloodbound",
-        "subfaction": "Garrek's Reavers",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 5,
         "toughness": 4,
         "wounds": 12,
@@ -765,6 +714,8 @@
             }
         ],
         "runemarks": [
+            "Blades of Khorne: Bloodbound",
+            "Garrek's Reavers",
             "berserker"
         ],
         "points": 120
@@ -772,10 +723,7 @@
     {
         "_id": "eb787473",
         "name": "Blooded Saek",
-        "warband": "Blades of Khorne: Bloodbound",
-        "subfaction": "Garrek's Reavers",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 5,
         "toughness": 4,
         "wounds": 12,
@@ -790,16 +738,16 @@
                 "strength": 4
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Blades of Khorne: Bloodbound",
+            "Garrek's Reavers"
+        ],
         "points": 115
     },
     {
         "_id": "9a693167",
         "name": "Garrek Gorebeard",
-        "warband": "Blades of Khorne: Bloodbound",
-        "subfaction": "Garrek's Reavers",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 5,
         "toughness": 4,
         "wounds": 22,
@@ -815,6 +763,8 @@
             }
         ],
         "runemarks": [
+            "Blades of Khorne: Bloodbound",
+            "Garrek's Reavers",
             "hero"
         ],
         "points": 170
@@ -822,10 +772,7 @@
     {
         "_id": "742ef8d7",
         "name": "Skullgrinder Herax",
-        "warband": "Blades of Khorne: Bloodbound",
-        "subfaction": "Gorechosen of Dromm",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 5,
         "wounds": 24,
@@ -841,6 +788,8 @@
             }
         ],
         "runemarks": [
+            "Blades of Khorne: Bloodbound",
+            "Gorechosen of Dromm",
             "elite"
         ],
         "points": 155
@@ -848,10 +797,7 @@
     {
         "_id": "b850aa39",
         "name": "Dromm, Wounder of Worlds",
-        "warband": "Blades of Khorne: Bloodbound",
-        "subfaction": "Gorechosen of Dromm",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 4,
         "wounds": 30,
@@ -867,6 +813,8 @@
             }
         ],
         "runemarks": [
+            "Blades of Khorne: Bloodbound",
+            "Gorechosen of Dromm",
             "hero",
             "priest"
         ],
@@ -875,10 +823,7 @@
     {
         "_id": "8293a286",
         "name": "The Gorehulk",
-        "warband": "Blades of Khorne: Bloodbound",
-        "subfaction": "Gorechosen of Dromm",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 5,
         "wounds": 36,
@@ -894,6 +839,8 @@
             }
         ],
         "runemarks": [
+            "Blades of Khorne: Bloodbound",
+            "Gorechosen of Dromm",
             "brute"
         ],
         "points": 225
@@ -901,10 +848,7 @@
     {
         "_id": "30840ed1",
         "name": "Ghartok Flayskull",
-        "warband": "Blades of Khorne: Bloodbound",
-        "subfaction": "Magore's Fiends",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 4,
         "wounds": 16,
@@ -920,6 +864,8 @@
             }
         ],
         "runemarks": [
+            "Blades of Khorne: Bloodbound",
+            "Magore's Fiends",
             "bulwark"
         ],
         "points": 95
@@ -927,10 +873,7 @@
     {
         "_id": "48ebc78c",
         "name": "Zharkus the Bloodsighted",
-        "warband": "Blades of Khorne: Bloodbound",
-        "subfaction": "Magore's Fiends",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 4,
         "wounds": 16,
@@ -946,6 +889,8 @@
             }
         ],
         "runemarks": [
+            "Blades of Khorne: Bloodbound",
+            "Magore's Fiends",
             "bulwark"
         ],
         "points": 95
@@ -953,10 +898,7 @@
     {
         "_id": "36cbb938",
         "name": "Magore Redhand",
-        "warband": "Blades of Khorne: Bloodbound",
-        "subfaction": "Magore's Fiends",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 4,
         "wounds": 26,
@@ -972,6 +914,8 @@
             }
         ],
         "runemarks": [
+            "Blades of Khorne: Bloodbound",
+            "Magore's Fiends",
             "hero"
         ],
         "points": 155
@@ -979,10 +923,7 @@
     {
         "_id": "47baf393",
         "name": "Riptooth",
-        "warband": "Blades of Khorne: Bloodbound",
-        "subfaction": "Magore's Fiends",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 8,
         "toughness": 4,
         "wounds": 22,
@@ -998,6 +939,8 @@
             }
         ],
         "runemarks": [
+            "Blades of Khorne: Bloodbound",
+            "Magore's Fiends",
             "beast"
         ],
         "points": 185
@@ -1005,10 +948,7 @@
     {
         "_id": "gi2vc1re",
         "name": "Deathbringer",
-        "warband": "Blades of Khorne: Bloodbound",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 5,
         "wounds": 26,
@@ -1024,6 +964,7 @@
             }
         ],
         "runemarks": [
+            "Blades of Khorne: Bloodbound",
             "hero",
             "warrior"
         ],
@@ -1032,10 +973,7 @@
     {
         "_id": "64mdxku6",
         "name": "Realmgore Ritualist",
-        "warband": "Blades of Khorne: Bloodbound",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 3,
         "wounds": 18,
@@ -1051,6 +989,7 @@
             }
         ],
         "runemarks": [
+            "Blades of Khorne: Bloodbound",
             "hero",
             "priest",
             "mystic"
@@ -1060,10 +999,7 @@
     {
         "_id": "d20f8ed3",
         "name": "Kamandora",
-        "warband": "Blades of Khorne: Bloodbound",
-        "subfaction": "Kamandora's Blades",
         "singleton": true,
-        "grand_alliance": "chaos",
         "movement": 5,
         "toughness": 3,
         "wounds": 25,
@@ -1079,6 +1015,8 @@
             }
         ],
         "runemarks": [
+            "Blades of Khorne: Bloodbound",
+            "Kamandora's Blades",
             "hero"
         ],
         "points": 90
@@ -1086,10 +1024,7 @@
     {
         "_id": "f34cc7da",
         "name": "Throkk",
-        "warband": "Blades of Khorne: Bloodbound",
-        "subfaction": "Kamandora's Blades",
         "singleton": true,
-        "grand_alliance": "chaos",
         "movement": 5,
         "toughness": 3,
         "wounds": 12,
@@ -1104,16 +1039,16 @@
                 "strength": 3
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Blades of Khorne: Bloodbound",
+            "Kamandora's Blades"
+        ],
         "points": 95
     },
     {
         "_id": "e77ca73d",
         "name": "Ghalista",
-        "warband": "Blades of Khorne: Bloodbound",
-        "subfaction": "Kamandora's Blades",
         "singleton": true,
-        "grand_alliance": "chaos",
         "movement": 5,
         "toughness": 3,
         "wounds": 12,
@@ -1128,16 +1063,16 @@
                 "strength": 3
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Blades of Khorne: Bloodbound",
+            "Kamandora's Blades"
+        ],
         "points": 70
     },
     {
         "_id": "68e1ae42",
         "name": "Antro Krast",
-        "warband": "Blades of Khorne: Bloodbound",
-        "subfaction": "Kamandora's Blades",
         "singleton": true,
-        "grand_alliance": "chaos",
         "movement": 5,
         "toughness": 3,
         "wounds": 12,
@@ -1152,16 +1087,16 @@
                 "strength": 3
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Blades of Khorne: Bloodbound",
+            "Kamandora's Blades"
+        ],
         "points": 70
     },
     {
         "_id": "8e677135",
         "name": "Kannat",
-        "warband": "Blades of Khorne: Bloodbound",
-        "subfaction": "Kamandora's Blades",
         "singleton": true,
-        "grand_alliance": "chaos",
         "movement": 6,
         "toughness": 3,
         "wounds": 6,
@@ -1177,6 +1112,8 @@
             }
         ],
         "runemarks": [
+            "Blades of Khorne: Bloodbound",
+            "Kamandora's Blades",
             "beast"
         ],
         "points": 70

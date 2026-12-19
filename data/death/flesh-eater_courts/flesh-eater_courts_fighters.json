@@ -2,10 +2,7 @@
     {
         "_id": "66574123",
         "name": "Crypt Ghoul",
-        "warband": "Flesh-eater Courts",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "death",
         "movement": 5,
         "toughness": 3,
         "wounds": 8,
@@ -21,6 +18,7 @@
             }
         ],
         "runemarks": [
+            "Flesh-eater Courts",
             "minion"
         ],
         "points": 60
@@ -28,10 +26,7 @@
     {
         "_id": "8181bc11",
         "name": "Crypt Ghast",
-        "warband": "Flesh-eater Courts",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "death",
         "movement": 5,
         "toughness": 3,
         "wounds": 12,
@@ -47,6 +42,7 @@
             }
         ],
         "runemarks": [
+            "Flesh-eater Courts",
             "hero"
         ],
         "points": 115
@@ -54,10 +50,7 @@
     {
         "_id": "a988d751",
         "name": "Crypt Ghast Courtier",
-        "warband": "Flesh-eater Courts",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "death",
         "movement": 5,
         "toughness": 3,
         "wounds": 16,
@@ -73,6 +66,7 @@
             }
         ],
         "runemarks": [
+            "Flesh-eater Courts",
             "hero"
         ],
         "points": 145
@@ -80,10 +74,7 @@
     {
         "_id": "ea1a6684",
         "name": "Abhorrant Ghoul King",
-        "warband": "Flesh-eater Courts",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "death",
         "movement": 5,
         "toughness": 4,
         "wounds": 20,
@@ -99,6 +90,7 @@
             }
         ],
         "runemarks": [
+            "Flesh-eater Courts",
             "hero",
             "frenzied"
         ],
@@ -107,10 +99,7 @@
     {
         "_id": "de97906c",
         "name": "Crypt Horror",
-        "warband": "Flesh-eater Courts",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "death",
         "movement": 6,
         "toughness": 4,
         "wounds": 28,
@@ -125,16 +114,15 @@
                 "strength": 4
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Flesh-eater Courts"
+        ],
         "points": 180
     },
     {
         "_id": "e449cafa",
         "name": "Abhorrant Archregent",
-        "warband": "Flesh-eater Courts",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "death",
         "movement": 5,
         "toughness": 4,
         "wounds": 25,
@@ -150,6 +138,7 @@
             }
         ],
         "runemarks": [
+            "Flesh-eater Courts",
             "hero",
             "berserker"
         ],
@@ -158,10 +147,7 @@
     {
         "_id": "e854834b",
         "name": "Crypt Haunter",
-        "warband": "Flesh-eater Courts",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "death",
         "movement": 6,
         "toughness": 4,
         "wounds": 32,
@@ -177,6 +163,7 @@
             }
         ],
         "runemarks": [
+            "Flesh-eater Courts",
             "hero"
         ],
         "points": 225
@@ -184,10 +171,7 @@
     {
         "_id": "0fee8245",
         "name": "Crypt Flayer",
-        "warband": "Flesh-eater Courts",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "death",
         "movement": 10,
         "toughness": 4,
         "wounds": 28,
@@ -203,6 +187,7 @@
             }
         ],
         "runemarks": [
+            "Flesh-eater Courts",
             "fly",
             "agile"
         ],
@@ -211,10 +196,7 @@
     {
         "_id": "3d8e97d4",
         "name": "Crypt Haunter Courtier",
-        "warband": "Flesh-eater Courts",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "death",
         "movement": 6,
         "toughness": 4,
         "wounds": 36,
@@ -230,6 +212,7 @@
             }
         ],
         "runemarks": [
+            "Flesh-eater Courts",
             "hero"
         ],
         "points": 255
@@ -237,10 +220,7 @@
     {
         "_id": "06c2a22b",
         "name": "Crypt Infernal",
-        "warband": "Flesh-eater Courts",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "death",
         "movement": 10,
         "toughness": 4,
         "wounds": 32,
@@ -256,6 +236,7 @@
             }
         ],
         "runemarks": [
+            "Flesh-eater Courts",
             "fly",
             "hero",
             "agile"
@@ -265,10 +246,7 @@
     {
         "_id": "71177574",
         "name": "Varghulf Courtier",
-        "warband": "Flesh-eater Courts",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "death",
         "movement": 8,
         "toughness": 4,
         "wounds": 35,
@@ -284,6 +262,7 @@
             }
         ],
         "runemarks": [
+            "Flesh-eater Courts",
             "hero",
             "terrifying"
         ],
@@ -292,10 +271,7 @@
     {
         "_id": "3aa35d63",
         "name": "Crypt Infernal Courtier",
-        "warband": "Flesh-eater Courts",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "death",
         "movement": 10,
         "toughness": 4,
         "wounds": 36,
@@ -311,6 +287,7 @@
             }
         ],
         "runemarks": [
+            "Flesh-eater Courts",
             "fly",
             "hero",
             "agile"
@@ -320,10 +297,7 @@
     {
         "_id": "6fdd0e19",
         "name": "Abhorrant Gorewarden",
-        "warband": "Flesh-eater Courts",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "death",
         "movement": 10,
         "toughness": 3,
         "wounds": 20,
@@ -339,6 +313,7 @@
             }
         ],
         "runemarks": [
+            "Flesh-eater Courts",
             "hero",
             "trapper",
             "fly"
@@ -348,10 +323,7 @@
     {
         "_id": "f7e9b234",
         "name": "Champion of Morbheg",
-        "warband": "Flesh-eater Courts",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "death",
         "movement": 10,
         "toughness": 5,
         "wounds": 25,
@@ -367,6 +339,7 @@
             }
         ],
         "runemarks": [
+            "Flesh-eater Courts",
             "hero",
             "mount",
             "fly"
@@ -376,10 +349,7 @@
     {
         "_id": "48828f14",
         "name": "Crypt Captain with Cursed Blade",
-        "warband": "Flesh-eater Courts",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "death",
         "movement": 5,
         "toughness": 4,
         "wounds": 10,
@@ -395,6 +365,7 @@
             }
         ],
         "runemarks": [
+            "Flesh-eater Courts",
             "hero",
             "bulwark",
             "minion"
@@ -404,10 +375,7 @@
     {
         "_id": "8de8ea05",
         "name": "Crypt Captain with Cursed Halberd",
-        "warband": "Flesh-eater Courts",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "death",
         "movement": 5,
         "toughness": 4,
         "wounds": 10,
@@ -423,6 +391,7 @@
             }
         ],
         "runemarks": [
+            "Flesh-eater Courts",
             "hero",
             "bulwark",
             "minion"
@@ -432,10 +401,7 @@
     {
         "_id": "d90931c1",
         "name": "Marrowscroll Herald",
-        "warband": "Flesh-eater Courts",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "death",
         "movement": 5,
         "toughness": 4,
         "wounds": 18,
@@ -451,6 +417,7 @@
             }
         ],
         "runemarks": [
+            "Flesh-eater Courts",
             "hero",
             "icon-bearer"
         ],
@@ -459,10 +426,7 @@
     {
         "_id": "109ef3fa",
         "name": "Royal Decapitator",
-        "warband": "Flesh-eater Courts",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "death",
         "movement": 5,
         "toughness": 4,
         "wounds": 18,
@@ -478,6 +442,7 @@
             }
         ],
         "runemarks": [
+            "Flesh-eater Courts",
             "hero"
         ],
         "points": 155
@@ -485,10 +450,7 @@
     {
         "_id": "9305b756",
         "name": "Cryptguard with Cursed Blade",
-        "warband": "Flesh-eater Courts",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "death",
         "movement": 5,
         "toughness": 4,
         "wounds": 10,
@@ -504,6 +466,7 @@
             }
         ],
         "runemarks": [
+            "Flesh-eater Courts",
             "bulwark",
             "minion"
         ],
@@ -512,10 +475,7 @@
     {
         "_id": "f1999f34",
         "name": "Cryptguard with Cursed Halberd",
-        "warband": "Flesh-eater Courts",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "death",
         "movement": 5,
         "toughness": 4,
         "wounds": 10,
@@ -531,6 +491,7 @@
             }
         ],
         "runemarks": [
+            "Flesh-eater Courts",
             "bulwark",
             "minion"
         ],
@@ -539,10 +500,7 @@
     {
         "_id": "169ae3b2",
         "name": "Morbheg Knight",
-        "warband": "Flesh-eater Courts",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "death",
         "movement": 10,
         "toughness": 5,
         "wounds": 20,
@@ -558,6 +516,7 @@
             }
         ],
         "runemarks": [
+            "Flesh-eater Courts",
             "mount",
             "fly"
         ],
@@ -566,10 +525,7 @@
     {
         "_id": "4e96345e",
         "name": "Valreek The Tracker",
-        "warband": "Flesh-eater Courts",
-        "subfaction": "The Grymwatch",
         "singleton": false,
-        "grand_alliance": "death",
         "movement": 5,
         "toughness": 3,
         "wounds": 10,
@@ -585,6 +541,8 @@
             }
         ],
         "runemarks": [
+            "Flesh-eater Courts",
+            "The Grymwatch",
             "minion"
         ],
         "points": 60
@@ -592,10 +550,7 @@
     {
         "_id": "5c3ba903",
         "name": "Night's Herald",
-        "warband": "Flesh-eater Courts",
-        "subfaction": "The Grymwatch",
         "singleton": false,
-        "grand_alliance": "death",
         "movement": 5,
         "toughness": 3,
         "wounds": 10,
@@ -611,6 +566,8 @@
             }
         ],
         "runemarks": [
+            "Flesh-eater Courts",
+            "The Grymwatch",
             "minion"
         ],
         "points": 65
@@ -618,10 +575,7 @@
     {
         "_id": "942253ae",
         "name": "Royal Butcher",
-        "warband": "Flesh-eater Courts",
-        "subfaction": "The Grymwatch",
         "singleton": false,
-        "grand_alliance": "death",
         "movement": 5,
         "toughness": 3,
         "wounds": 10,
@@ -637,6 +591,8 @@
             }
         ],
         "runemarks": [
+            "Flesh-eater Courts",
+            "The Grymwatch",
             "minion"
         ],
         "points": 75
@@ -644,10 +600,7 @@
     {
         "_id": "3042ac72",
         "name": "Duke's Harriers",
-        "warband": "Flesh-eater Courts",
-        "subfaction": "The Grymwatch",
         "singleton": false,
-        "grand_alliance": "death",
         "movement": 10,
         "toughness": 2,
         "wounds": 8,
@@ -663,6 +616,8 @@
             }
         ],
         "runemarks": [
+            "Flesh-eater Courts",
+            "The Grymwatch",
             "beast",
             "fly"
         ],
@@ -671,10 +626,7 @@
     {
         "_id": "1fc8577b",
         "name": "Master Talon",
-        "warband": "Flesh-eater Courts",
-        "subfaction": "The Grymwatch",
         "singleton": false,
-        "grand_alliance": "death",
         "movement": 5,
         "toughness": 3,
         "wounds": 10,
@@ -690,6 +642,8 @@
             }
         ],
         "runemarks": [
+            "Flesh-eater Courts",
+            "The Grymwatch",
             "minion"
         ],
         "points": 80
@@ -697,10 +651,7 @@
     {
         "_id": "f9eeb39d",
         "name": "Gristlewel, Greatsword",
-        "warband": "Flesh-eater Courts",
-        "subfaction": "The Grymwatch",
         "singleton": false,
-        "grand_alliance": "death",
         "movement": 5,
         "toughness": 3,
         "wounds": 10,
@@ -716,6 +667,8 @@
             }
         ],
         "runemarks": [
+            "Flesh-eater Courts",
+            "The Grymwatch",
             "minion"
         ],
         "points": 85
@@ -723,10 +676,7 @@
     {
         "_id": "382bda2d",
         "name": "Duke Crakmarrow",
-        "warband": "Flesh-eater Courts",
-        "subfaction": "The Grymwatch",
         "singleton": false,
-        "grand_alliance": "death",
         "movement": 5,
         "toughness": 3,
         "wounds": 20,
@@ -742,6 +692,8 @@
             }
         ],
         "runemarks": [
+            "Flesh-eater Courts",
+            "The Grymwatch",
             "hero"
         ],
         "points": 160
@@ -749,10 +701,7 @@
     {
         "_id": "0dcac829",
         "name": "Abhorrant Cardinal",
-        "warband": "Flesh-eater Courts",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "death",
         "movement": 5,
         "toughness": 4,
         "wounds": 18,
@@ -768,6 +717,7 @@
             }
         ],
         "runemarks": [
+            "Flesh-eater Courts",
             "hero",
             "priest"
         ],
@@ -776,10 +726,7 @@
     {
         "_id": "b8e65e65",
         "name": "Gristla Tenderhooke",
-        "warband": "Flesh-eater Courts",
-        "subfaction": "Skinnerkin",
         "singleton": false,
-        "grand_alliance": "death",
         "movement": 4,
         "toughness": 4,
         "wounds": 20,
@@ -795,6 +742,8 @@
             }
         ],
         "runemarks": [
+            "Flesh-eater Courts",
+            "Skinnerkin",
             "hero"
         ],
         "points": 160
@@ -802,10 +751,7 @@
     {
         "_id": "c01a33d6",
         "name": "Young Master Kretch",
-        "warband": "Flesh-eater Courts",
-        "subfaction": "Skinnerkin",
         "singleton": false,
-        "grand_alliance": "death",
         "movement": 4,
         "toughness": 3,
         "wounds": 8,
@@ -820,16 +766,16 @@
                 "strength": 4
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Flesh-eater Courts",
+            "Skinnerkin"
+        ],
         "points": 75
     },
     {
         "_id": "87dca115",
         "name": "Flensemaster Pewdrig",
-        "warband": "Flesh-eater Courts",
-        "subfaction": "Skinnerkin",
         "singleton": false,
-        "grand_alliance": "death",
         "movement": 4,
         "toughness": 3,
         "wounds": 8,
@@ -844,16 +790,16 @@
                 "strength": 3
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Flesh-eater Courts",
+            "Skinnerkin"
+        ],
         "points": 65
     },
     {
         "_id": "6688125c",
         "name": "Seddrik the Chain",
-        "warband": "Flesh-eater Courts",
-        "subfaction": "Skinnerkin",
         "singleton": false,
-        "grand_alliance": "death",
         "movement": 4,
         "toughness": 3,
         "wounds": 8,
@@ -868,16 +814,16 @@
                 "strength": 3
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Flesh-eater Courts",
+            "Skinnerkin"
+        ],
         "points": 60
     },
     {
         "_id": "051a483b",
         "name": "The Carnskyr",
-        "warband": "Flesh-eater Courts",
-        "subfaction": "Skinnerkin",
         "singleton": false,
-        "grand_alliance": "death",
         "movement": 7,
         "toughness": 3,
         "wounds": 10,
@@ -893,6 +839,8 @@
             }
         ],
         "runemarks": [
+            "Flesh-eater Courts",
+            "Skinnerkin",
             "fly"
         ],
         "points": 120
@@ -900,10 +848,7 @@
     {
         "_id": "o5iro0e3",
         "name": "High Falconer Felgryn",
-        "warband": "Flesh-eater Courts",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "death",
         "movement": 5,
         "toughness": 3,
         "wounds": 18,
@@ -928,6 +873,7 @@
             }
         ],
         "runemarks": [
+            "Flesh-eater Courts",
             "hero",
             "trapper"
         ],

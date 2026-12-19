@@ -2,10 +2,7 @@
     {
         "_id": "24608845",
         "name": "Gryph-Hound",
-        "warband": "Stormcast Eternals Sacrosanct Chamber",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 6,
         "toughness": 4,
         "wounds": 12,
@@ -21,6 +18,7 @@
             }
         ],
         "runemarks": [
+            "Stormcast Eternals Sacrosanct Chamber",
             "beast"
         ],
         "points": 90
@@ -28,10 +26,7 @@
     {
         "_id": "0a2d1530",
         "name": "Sequitor with Stormsmite Maul and Soulshield",
-        "warband": "Stormcast Eternals Sacrosanct Chamber",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 4,
         "toughness": 6,
         "wounds": 20,
@@ -47,6 +42,7 @@
             }
         ],
         "runemarks": [
+            "Stormcast Eternals Sacrosanct Chamber",
             "bulwark"
         ],
         "points": 120
@@ -54,10 +50,7 @@
     {
         "_id": "ad900d23",
         "name": "Sequitor with Tempest Blade and Soulshield",
-        "warband": "Stormcast Eternals Sacrosanct Chamber",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 4,
         "toughness": 6,
         "wounds": 20,
@@ -73,6 +66,7 @@
             }
         ],
         "runemarks": [
+            "Stormcast Eternals Sacrosanct Chamber",
             "bulwark"
         ],
         "points": 125
@@ -80,10 +74,7 @@
     {
         "_id": "8cb0966e",
         "name": "Evocator with Grandstave",
-        "warband": "Stormcast Eternals Sacrosanct Chamber",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 4,
         "toughness": 5,
         "wounds": 20,
@@ -99,6 +90,7 @@
             }
         ],
         "runemarks": [
+            "Stormcast Eternals Sacrosanct Chamber",
             "mystic"
         ],
         "points": 140
@@ -106,10 +98,7 @@
     {
         "_id": "2843fb51",
         "name": "Evocator with Tempest Blade and Stormstave",
-        "warband": "Stormcast Eternals Sacrosanct Chamber",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 4,
         "toughness": 5,
         "wounds": 20,
@@ -125,6 +114,7 @@
             }
         ],
         "runemarks": [
+            "Stormcast Eternals Sacrosanct Chamber",
             "mystic"
         ],
         "points": 150
@@ -132,10 +122,7 @@
     {
         "_id": "05e2b8f1",
         "name": "Sequitor-Prime with Stormsmite Maul and Soulshield",
-        "warband": "Stormcast Eternals Sacrosanct Chamber",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 4,
         "toughness": 6,
         "wounds": 25,
@@ -151,6 +138,7 @@
             }
         ],
         "runemarks": [
+            "Stormcast Eternals Sacrosanct Chamber",
             "hero",
             "bulwark"
         ],
@@ -159,10 +147,7 @@
     {
         "_id": "d80a1ee9",
         "name": "Sequitor with Stormsmite Greatmace",
-        "warband": "Stormcast Eternals Sacrosanct Chamber",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 4,
         "toughness": 5,
         "wounds": 20,
@@ -177,16 +162,15 @@
                 "strength": 5
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Stormcast Eternals Sacrosanct Chamber"
+        ],
         "points": 150
     },
     {
         "_id": "b800f747",
         "name": "Sequitor-Prime with Redemption Cache",
-        "warband": "Stormcast Eternals Sacrosanct Chamber",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 4,
         "toughness": 6,
         "wounds": 25,
@@ -202,6 +186,7 @@
             }
         ],
         "runemarks": [
+            "Stormcast Eternals Sacrosanct Chamber",
             "hero",
             "bulwark",
             "frenzied"
@@ -211,10 +196,7 @@
     {
         "_id": "0b7655ff",
         "name": "Sequitor-Prime with Tempest Blade and Soulshield",
-        "warband": "Stormcast Eternals Sacrosanct Chamber",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 4,
         "toughness": 6,
         "wounds": 25,
@@ -230,6 +212,7 @@
             }
         ],
         "runemarks": [
+            "Stormcast Eternals Sacrosanct Chamber",
             "hero",
             "bulwark"
         ],
@@ -238,10 +221,7 @@
     {
         "_id": "d09a68fb",
         "name": "Evocator-Prime with Tempest Blade and Stormstave",
-        "warband": "Stormcast Eternals Sacrosanct Chamber",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 4,
         "toughness": 5,
         "wounds": 25,
@@ -257,6 +237,7 @@
             }
         ],
         "runemarks": [
+            "Stormcast Eternals Sacrosanct Chamber",
             "hero",
             "mystic"
         ],
@@ -265,10 +246,7 @@
     {
         "_id": "82eb25b8",
         "name": "Evocator-Prime with Grandstave",
-        "warband": "Stormcast Eternals Sacrosanct Chamber",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 4,
         "toughness": 5,
         "wounds": 25,
@@ -284,6 +262,7 @@
             }
         ],
         "runemarks": [
+            "Stormcast Eternals Sacrosanct Chamber",
             "hero",
             "mystic"
         ],
@@ -292,10 +271,7 @@
     {
         "_id": "0565c5a3",
         "name": "Knight-Incantor",
-        "warband": "Stormcast Eternals Sacrosanct Chamber",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 4,
         "toughness": 5,
         "wounds": 28,
@@ -320,6 +296,7 @@
             }
         ],
         "runemarks": [
+            "Stormcast Eternals Sacrosanct Chamber",
             "hero",
             "berserker"
         ],
@@ -328,10 +305,7 @@
     {
         "_id": "c913785c",
         "name": "Castigator",
-        "warband": "Stormcast Eternals Sacrosanct Chamber",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 4,
         "toughness": 5,
         "wounds": 20,
@@ -356,6 +330,7 @@
             }
         ],
         "runemarks": [
+            "Stormcast Eternals Sacrosanct Chamber",
             "destroyer"
         ],
         "points": 210
@@ -363,10 +338,7 @@
     {
         "_id": "66b2c53c",
         "name": "Lord-Arcanum",
-        "warband": "Stormcast Eternals Sacrosanct Chamber",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 4,
         "toughness": 5,
         "wounds": 30,
@@ -391,6 +363,7 @@
             }
         ],
         "runemarks": [
+            "Stormcast Eternals Sacrosanct Chamber",
             "hero",
             "berserker"
         ],
@@ -399,10 +372,7 @@
     {
         "_id": "94483481",
         "name": "Lord-Exorcist",
-        "warband": "Stormcast Eternals Sacrosanct Chamber",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 4,
         "toughness": 5,
         "wounds": 30,
@@ -427,6 +397,7 @@
             }
         ],
         "runemarks": [
+            "Stormcast Eternals Sacrosanct Chamber",
             "hero",
             "frenzied"
         ],
@@ -435,10 +406,7 @@
     {
         "_id": "2c84b33d",
         "name": "Lord-Ordinator with Paired Astral Hammers",
-        "warband": "Stormcast Eternals Sacrosanct Chamber",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 4,
         "toughness": 5,
         "wounds": 30,
@@ -454,6 +422,7 @@
             }
         ],
         "runemarks": [
+            "Stormcast Eternals Sacrosanct Chamber",
             "hero",
             "brute"
         ],
@@ -462,10 +431,7 @@
     {
         "_id": "f894aa33",
         "name": "Lord-Ordinator with Astral Grandhammer",
-        "warband": "Stormcast Eternals Sacrosanct Chamber",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 4,
         "toughness": 5,
         "wounds": 30,
@@ -481,6 +447,7 @@
             }
         ],
         "runemarks": [
+            "Stormcast Eternals Sacrosanct Chamber",
             "hero",
             "brute"
         ],
@@ -489,10 +456,7 @@
     {
         "_id": "3d21c818",
         "name": "Castigator-Prime",
-        "warband": "Stormcast Eternals Sacrosanct Chamber",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 4,
         "toughness": 5,
         "wounds": 25,
@@ -517,6 +481,7 @@
             }
         ],
         "runemarks": [
+            "Stormcast Eternals Sacrosanct Chamber",
             "hero",
             "destroyer"
         ],
@@ -525,10 +490,7 @@
     {
         "_id": "78bc261c",
         "name": "Evocator on Celestial Dracoline with Grandstave",
-        "warband": "Stormcast Eternals Sacrosanct Chamber",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 10,
         "toughness": 5,
         "wounds": 30,
@@ -544,6 +506,7 @@
             }
         ],
         "runemarks": [
+            "Stormcast Eternals Sacrosanct Chamber",
             "mystic",
             "ferocious"
         ],
@@ -552,10 +515,7 @@
     {
         "_id": "cbf1558d",
         "name": "Evocator on Celestial Dracoline with Tempest Blade and Stormstave",
-        "warband": "Stormcast Eternals Sacrosanct Chamber",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 10,
         "toughness": 5,
         "wounds": 30,
@@ -571,6 +531,7 @@
             }
         ],
         "runemarks": [
+            "Stormcast Eternals Sacrosanct Chamber",
             "mystic",
             "ferocious"
         ],
@@ -579,10 +540,7 @@
     {
         "_id": "ac46dccc",
         "name": "Lord-Arcanum on Gryph-Charger",
-        "warband": "Stormcast Eternals Sacrosanct Chamber",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 10,
         "toughness": 5,
         "wounds": 38,
@@ -607,6 +565,7 @@
             }
         ],
         "runemarks": [
+            "Stormcast Eternals Sacrosanct Chamber",
             "hero",
             "berserker",
             "mount"
@@ -616,10 +575,7 @@
     {
         "_id": "2408cf92",
         "name": "Evocator-Prime on Celestial Dracoline with Grandstave",
-        "warband": "Stormcast Eternals Sacrosanct Chamber",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 10,
         "toughness": 5,
         "wounds": 35,
@@ -635,6 +591,7 @@
             }
         ],
         "runemarks": [
+            "Stormcast Eternals Sacrosanct Chamber",
             "hero",
             "mystic",
             "ferocious"
@@ -644,10 +601,7 @@
     {
         "_id": "2f6859a4",
         "name": "Lord-Arcanum on Celestial Dracoline",
-        "warband": "Stormcast Eternals Sacrosanct Chamber",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 10,
         "toughness": 5,
         "wounds": 40,
@@ -672,6 +626,7 @@
             }
         ],
         "runemarks": [
+            "Stormcast Eternals Sacrosanct Chamber",
             "hero",
             "ferocious",
             "berserker"
@@ -681,10 +636,7 @@
     {
         "_id": "83b1fcf3",
         "name": "Evocator-Prime on Celestial Dracoline with Tempest Blade and Stave",
-        "warband": "Stormcast Eternals Sacrosanct Chamber",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 10,
         "toughness": 5,
         "wounds": 35,
@@ -700,6 +652,7 @@
             }
         ],
         "runemarks": [
+            "Stormcast Eternals Sacrosanct Chamber",
             "hero",
             "mystic",
             "ferocious"
@@ -709,10 +662,7 @@
     {
         "_id": "11986e06",
         "name": "Ammis Dawnguard",
-        "warband": "Stormcast Eternals Sacrosanct Chamber",
-        "subfaction": "Stormsire's Cursebreakers",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 4,
         "toughness": 5,
         "wounds": 22,
@@ -728,6 +678,8 @@
             }
         ],
         "runemarks": [
+            "Stormcast Eternals Sacrosanct Chamber",
+            "Stormsire's Cursebreakers",
             "mystic"
         ],
         "points": 160
@@ -735,10 +687,7 @@
     {
         "_id": "aa9cb0c7",
         "name": "Rastus the Charmed",
-        "warband": "Stormcast Eternals Sacrosanct Chamber",
-        "subfaction": "Stormsire's Cursebreakers",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 4,
         "toughness": 5,
         "wounds": 22,
@@ -754,6 +703,8 @@
             }
         ],
         "runemarks": [
+            "Stormcast Eternals Sacrosanct Chamber",
+            "Stormsire's Cursebreakers",
             "mystic"
         ],
         "points": 160
@@ -761,10 +712,7 @@
     {
         "_id": "438b81dc",
         "name": "Averon Stormsire",
-        "warband": "Stormcast Eternals Sacrosanct Chamber",
-        "subfaction": "Stormsire's Cursebreakers",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 4,
         "toughness": 5,
         "wounds": 30,
@@ -789,6 +737,8 @@
             }
         ],
         "runemarks": [
+            "Stormcast Eternals Sacrosanct Chamber",
+            "Stormsire's Cursebreakers",
             "hero",
             "frenzied"
         ],

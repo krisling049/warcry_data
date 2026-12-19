@@ -2,10 +2,7 @@
     {
         "_id": "a0c2eb9f",
         "name": "Clearblood",
-        "warband": "Splintered Fang",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 3,
         "wounds": 10,
@@ -20,16 +17,15 @@
                 "strength": 3
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Splintered Fang"
+        ],
         "points": 65
     },
     {
         "_id": "298c9d36",
         "name": "Clearblood with Shield",
-        "warband": "Splintered Fang",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 4,
         "wounds": 10,
@@ -45,6 +41,7 @@
             }
         ],
         "runemarks": [
+            "Splintered Fang",
             "bulwark"
         ],
         "points": 65
@@ -52,10 +49,7 @@
     {
         "_id": "8eef5146",
         "name": "Serpents",
-        "warband": "Splintered Fang",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 6,
         "toughness": 2,
         "wounds": 6,
@@ -71,6 +65,7 @@
             }
         ],
         "runemarks": [
+            "Splintered Fang",
             "beast"
         ],
         "points": 75
@@ -78,10 +73,7 @@
     {
         "_id": "48930bbc",
         "name": "Venomblood with Blade and Barbed Whip",
-        "warband": "Splintered Fang",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 5,
         "toughness": 4,
         "wounds": 10,
@@ -105,16 +97,15 @@
                 "strength": 3
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Splintered Fang"
+        ],
         "points": 95
     },
     {
         "_id": "4e872f9a",
         "name": "Venomblood with Duelling Blades",
-        "warband": "Splintered Fang",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 5,
         "toughness": 4,
         "wounds": 10,
@@ -129,16 +120,15 @@
                 "strength": 3
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Splintered Fang"
+        ],
         "points": 95
     },
     {
         "_id": "e75b6a58",
         "name": "Venomblood with Barbed Whip",
-        "warband": "Splintered Fang",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 5,
         "wounds": 10,
@@ -154,6 +144,7 @@
             }
         ],
         "runemarks": [
+            "Splintered Fang",
             "bulwark"
         ],
         "points": 105
@@ -161,10 +152,7 @@
     {
         "_id": "c17299c3",
         "name": "Venomblood with Spear and Shield",
-        "warband": "Splintered Fang",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 5,
         "wounds": 10,
@@ -180,6 +168,7 @@
             }
         ],
         "runemarks": [
+            "Splintered Fang",
             "bulwark"
         ],
         "points": 105
@@ -187,10 +176,7 @@
     {
         "_id": "d52caefd",
         "name": "Pureblood",
-        "warband": "Splintered Fang",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 4,
         "wounds": 12,
@@ -206,6 +192,7 @@
             }
         ],
         "runemarks": [
+            "Splintered Fang",
             "brute"
         ],
         "points": 115
@@ -213,10 +200,7 @@
     {
         "_id": "141590d5",
         "name": "Serpent Caller",
-        "warband": "Splintered Fang",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 5,
         "toughness": 4,
         "wounds": 15,
@@ -241,6 +225,7 @@
             }
         ],
         "runemarks": [
+            "Splintered Fang",
             "mystic"
         ],
         "points": 130
@@ -248,10 +233,7 @@
     {
         "_id": "58c9475c",
         "name": "Trueblood",
-        "warband": "Splintered Fang",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 4,
         "wounds": 20,
@@ -267,6 +249,7 @@
             }
         ],
         "runemarks": [
+            "Splintered Fang",
             "hero"
         ],
         "points": 170

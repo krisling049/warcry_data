@@ -2,10 +2,7 @@
     {
         "_id": "11e83c0f",
         "name": "Orruk Ardboy with Ardboy Big Choppa [retired]",
-        "warband": "Ironjawz",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 3,
         "toughness": 4,
         "wounds": 15,
@@ -20,16 +17,15 @@
                 "strength": 4
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Ironjawz"
+        ],
         "points": 80
     },
     {
         "_id": "56d4f9e9",
         "name": "Orruk Ardboy with Choppas [retired]",
-        "warband": "Ironjawz",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 3,
         "toughness": 4,
         "wounds": 15,
@@ -44,16 +40,15 @@
                 "strength": 4
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Ironjawz"
+        ],
         "points": 85
     },
     {
         "_id": "6c9333d1",
         "name": "Orruk Ardboy with Ardboy Choppa and Orruk-forged Shield [retired]",
-        "warband": "Ironjawz",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 3,
         "toughness": 5,
         "wounds": 15,
@@ -68,16 +63,15 @@
                 "strength": 4
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Ironjawz"
+        ],
         "points": 80
     },
     {
         "_id": "dd9a70da",
         "name": "Ardboy Boss with Ardboy Choppas [retired]",
-        "warband": "Ironjawz",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 3,
         "toughness": 4,
         "wounds": 20,
@@ -93,6 +87,7 @@
             }
         ],
         "runemarks": [
+            "Ironjawz",
             "hero"
         ],
         "points": 140
@@ -100,10 +95,7 @@
     {
         "_id": "3ea25444",
         "name": "Orruk Brute with pair of Brute Choppas",
-        "warband": "Ironjawz",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 3,
         "toughness": 5,
         "wounds": 25,
@@ -119,6 +111,7 @@
             }
         ],
         "runemarks": [
+            "Ironjawz",
             "brute"
         ],
         "points": 140
@@ -126,10 +119,7 @@
     {
         "_id": "44bcd740",
         "name": "Orruk Brute with Jagged Gore-hacka",
-        "warband": "Ironjawz",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 3,
         "toughness": 5,
         "wounds": 25,
@@ -145,6 +135,7 @@
             }
         ],
         "runemarks": [
+            "Ironjawz",
             "brute"
         ],
         "points": 150
@@ -152,10 +143,7 @@
     {
         "_id": "612b4945",
         "name": "Orruk Weirdnob Shaman",
-        "warband": "Ironjawz",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 3,
         "toughness": 4,
         "wounds": 32,
@@ -180,6 +168,7 @@
             }
         ],
         "runemarks": [
+            "Ironjawz",
             "hero",
             "mystic"
         ],
@@ -188,10 +177,7 @@
     {
         "_id": "da0c7a68",
         "name": "Orruk Brute with Gore-Choppa",
-        "warband": "Ironjawz",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 3,
         "toughness": 5,
         "wounds": 25,
@@ -207,6 +193,7 @@
             }
         ],
         "runemarks": [
+            "Ironjawz",
             "brute"
         ],
         "points": 175
@@ -214,10 +201,7 @@
     {
         "_id": "e28a97d5",
         "name": "Orruk Warchanter",
-        "warband": "Ironjawz",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 3,
         "toughness": 5,
         "wounds": 32,
@@ -233,6 +217,7 @@
             }
         ],
         "runemarks": [
+            "Ironjawz",
             "hero",
             "frenzied"
         ],
@@ -241,10 +226,7 @@
     {
         "_id": "e5cf6edc",
         "name": "Brute Boss with Boss Choppa",
-        "warband": "Ironjawz",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 3,
         "toughness": 5,
         "wounds": 30,
@@ -260,6 +242,7 @@
             }
         ],
         "runemarks": [
+            "Ironjawz",
             "hero",
             "brute"
         ],
@@ -268,10 +251,7 @@
     {
         "_id": "1e64b938",
         "name": "Brute Boss with Boss Klaw and Brute Smasha",
-        "warband": "Ironjawz",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 3,
         "toughness": 5,
         "wounds": 30,
@@ -287,6 +267,7 @@
             }
         ],
         "runemarks": [
+            "Ironjawz",
             "hero",
             "brute",
             "berserker"
@@ -296,10 +277,7 @@
     {
         "_id": "95a5ddff",
         "name": "Orruk Megaboss",
-        "warband": "Ironjawz",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 3,
         "toughness": 5,
         "wounds": 35,
@@ -315,6 +293,7 @@
             }
         ],
         "runemarks": [
+            "Ironjawz",
             "hero",
             "champion"
         ],
@@ -323,10 +302,7 @@
     {
         "_id": "8838ae10",
         "name": "Orruk Gore-Grunta with Jagged Gore-Hacka",
-        "warband": "Ironjawz",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 8,
         "toughness": 4,
         "wounds": 35,
@@ -342,6 +318,7 @@
             }
         ],
         "runemarks": [
+            "Ironjawz",
             "ferocious",
             "mount"
         ],
@@ -350,10 +327,7 @@
     {
         "_id": "521ead0e",
         "name": "Orruk Gore-Grunta with Pig-iron Choppa",
-        "warband": "Ironjawz",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 8,
         "toughness": 4,
         "wounds": 35,
@@ -369,6 +343,7 @@
             }
         ],
         "runemarks": [
+            "Ironjawz",
             "ferocious",
             "mount"
         ],
@@ -377,10 +352,7 @@
     {
         "_id": "bfcbe715",
         "name": "Gore-grunta Boss with Jagged Gore-hacka",
-        "warband": "Ironjawz",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 8,
         "toughness": 4,
         "wounds": 40,
@@ -396,6 +368,7 @@
             }
         ],
         "runemarks": [
+            "Ironjawz",
             "hero",
             "ferocious",
             "mount"
@@ -405,10 +378,7 @@
     {
         "_id": "6d3c693f",
         "name": "Gore-Grunta Boss with Pig-iron Choppa",
-        "warband": "Ironjawz",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 8,
         "toughness": 4,
         "wounds": 40,
@@ -424,6 +394,7 @@
             }
         ],
         "runemarks": [
+            "Ironjawz",
             "hero",
             "ferocious",
             "mount"
@@ -433,10 +404,7 @@
     {
         "_id": "ab166f67",
         "name": "Basha",
-        "warband": "Ironjawz",
-        "subfaction": "Ironskull's Boyz",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 3,
         "toughness": 4,
         "wounds": 16,
@@ -451,16 +419,16 @@
                 "strength": 4
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Ironjawz",
+            "Ironskull's Boyz"
+        ],
         "points": 105
     },
     {
         "_id": "23103be7",
         "name": "Hakka",
-        "warband": "Ironjawz",
-        "subfaction": "Ironskull's Boyz",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 3,
         "toughness": 4,
         "wounds": 16,
@@ -475,16 +443,16 @@
                 "strength": 4
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Ironjawz",
+            "Ironskull's Boyz"
+        ],
         "points": 110
     },
     {
         "_id": "19aa2fa5",
         "name": "Bonekutta",
-        "warband": "Ironjawz",
-        "subfaction": "Ironskull's Boyz",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 3,
         "toughness": 4,
         "wounds": 16,
@@ -499,16 +467,16 @@
                 "strength": 5
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Ironjawz",
+            "Ironskull's Boyz"
+        ],
         "points": 100
     },
     {
         "_id": "5bf1a2a8",
         "name": "Gurzag Ironskull",
-        "warband": "Ironjawz",
-        "subfaction": "Ironskull's Boyz",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 3,
         "toughness": 4,
         "wounds": 26,
@@ -524,6 +492,8 @@
             }
         ],
         "runemarks": [
+            "Ironjawz",
+            "Ironskull's Boyz",
             "hero"
         ],
         "points": 175
@@ -531,10 +501,7 @@
     {
         "_id": "5a630853",
         "name": "Thugg",
-        "warband": "Ironjawz",
-        "subfaction": "Morgok's Krushas",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 3,
         "toughness": 5,
         "wounds": 26,
@@ -550,6 +517,8 @@
             }
         ],
         "runemarks": [
+            "Ironjawz",
+            "Morgok's Krushas",
             "brute"
         ],
         "points": 145
@@ -557,10 +526,7 @@
     {
         "_id": "cdb42889",
         "name": "'Ardskull",
-        "warband": "Ironjawz",
-        "subfaction": "Morgok's Krushas",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 3,
         "toughness": 5,
         "wounds": 26,
@@ -576,6 +542,8 @@
             }
         ],
         "runemarks": [
+            "Ironjawz",
+            "Morgok's Krushas",
             "brute"
         ],
         "points": 165
@@ -583,10 +551,7 @@
     {
         "_id": "034336b3",
         "name": "Morgok",
-        "warband": "Ironjawz",
-        "subfaction": "Morgok's Krushas",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 3,
         "toughness": 5,
         "wounds": 35,
@@ -602,6 +567,8 @@
             }
         ],
         "runemarks": [
+            "Ironjawz",
+            "Morgok's Krushas",
             "brute",
             "hero"
         ],
@@ -610,10 +577,7 @@
     {
         "_id": "27491f65",
         "name": "Ardboy With Choppa",
-        "warband": "Ironjawz",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 3,
         "toughness": 5,
         "wounds": 15,
@@ -629,6 +593,7 @@
             }
         ],
         "runemarks": [
+            "Ironjawz",
             "bulwark"
         ],
         "points": 100
@@ -636,10 +601,7 @@
     {
         "_id": "f48c1b61",
         "name": "Ardboy With Stikka",
-        "warband": "Ironjawz",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 3,
         "toughness": 5,
         "wounds": 15,
@@ -655,6 +617,7 @@
             }
         ],
         "runemarks": [
+            "Ironjawz",
             "bulwark"
         ],
         "points": 100
@@ -662,10 +625,7 @@
     {
         "_id": "2dd266be",
         "name": "Ardboy Boss With Choppa",
-        "warband": "Ironjawz",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 3,
         "toughness": 5,
         "wounds": 20,
@@ -681,6 +641,7 @@
             }
         ],
         "runemarks": [
+            "Ironjawz",
             "hero",
             "bulwark"
         ],
@@ -689,10 +650,7 @@
     {
         "_id": "57b116d4",
         "name": "Ardboy Boss With Stikka",
-        "warband": "Ironjawz",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 3,
         "toughness": 5,
         "wounds": 20,
@@ -708,6 +666,7 @@
             }
         ],
         "runemarks": [
+            "Ironjawz",
             "hero",
             "bulwark"
         ],
@@ -716,10 +675,7 @@
     {
         "_id": "9bc8ac77",
         "name": "Ardboy Big Boss",
-        "warband": "Ironjawz",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 3,
         "toughness": 5,
         "wounds": 25,
@@ -744,6 +700,7 @@
             }
         ],
         "runemarks": [
+            "Ironjawz",
             "hero",
             "bulwark",
             "icon-bearer"
@@ -753,10 +710,7 @@
     {
         "_id": "41c7e23f",
         "name": "Brute Rager",
-        "warband": "Ironjawz",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 4,
         "toughness": 4,
         "wounds": 25,
@@ -772,6 +726,7 @@
             }
         ],
         "runemarks": [
+            "Ironjawz",
             "destroyer"
         ],
         "points": 145
@@ -779,10 +734,7 @@
     {
         "_id": "69c2e9bf",
         "name": "Brute Wrekka",
-        "warband": "Ironjawz",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 4,
         "toughness": 4,
         "wounds": 25,
@@ -798,6 +750,7 @@
             }
         ],
         "runemarks": [
+            "Ironjawz",
             "terrifying"
         ],
         "points": 175

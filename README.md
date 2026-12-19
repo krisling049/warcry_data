@@ -55,6 +55,13 @@ curl https://krisling049.github.io/warcry_data/fighters_tts.json
 | `/fighters_tts.json` | Tabletop Simulator format | JSON |
 | `/fighters.html` | Human-readable fighter table | HTML |
 | `/fighters.csv` | Fighter data for spreadsheets | CSV |
+| `/v2/fighters.json` | All fighters, with all runemarks in `runemarks` | JSON |
+| `/v2/abilities.json` | All abilities including battletraits, with all runemarks in `runemarks` | JSON |
+| `/v2/runemarks.json` | The runemark list: faction runemarks with their Grand Alliance and subfaction runemarks, and all other runemarks | JSON |
+
+The v2 files use the formats of the source data. A v2 fighter or ability has no `warband`, `subfaction` or
+`grand_alliance`: a runemark is a faction or subfaction runemark when `v2/runemarks.json` lists it as one. An ability
+applies to a fighter that has all its runemarks; an ability with no faction or subfaction runemark is universal.
 
 ## Development
 
@@ -78,29 +85,41 @@ python -m pytest
 ### Data Structure
 ```
 data/
+├── runemarks.json   # The runemark list
 ├── chaos/           # Chaos Grand Alliance
 ├── death/           # Death Grand Alliance
 ├── destruction/     # Destruction Grand Alliance
 ├── order/           # Order Grand Alliance
 └── universal/       # Universal abilities
 
-Each warband contains:
+Each warband folder contains:
 ├── {warband}_fighters.json    # Fighter statistics
-├── {warband}_abilities.json   # Warband abilities
-└── {warband}_faction.json     # Faction metadata
+└── {warband}_abilities.json   # Warband abilities
 ```
 
-### Faction Metadata
+The folders are for convenience only. A fighter's faction comes from its runemarks, not from its folder.
 
-Each `{warband}_faction.json` file contains:
+### Runemarks
 
-- **grand_alliance**: The grand alliance (chaos, death, destruction, order)
-- **warband**: The warband name
-- **bladeborn**: Whether the "Bladeborn" rules apply to this warband
-- **heroes_all**: Whether the "Heroes All" rule from Questor Soulsworn applies to this warband 
-- **subfactions**: Array of subfaction definitions with the same properties
+`data/runemarks.json` lists every runemark:
 
-The faction schema refuses any other key, at both levels.
+- **factions**: the faction runemarks. A Grand Alliance runemark, such as `order`, is also a faction runemark. Each has:
+  - **name**: the runemark name
+  - **grand_alliance**: the grand alliance (chaos, death, destruction, order)
+  - **bladeborn**: whether the runemark is a Bladeborn runemark
+  - **heroes_all**: whether the "Heroes All" rule from Questor Soulsworn applies to the faction
+  - **subfactions**: the subfaction runemarks of the faction, with **name**, **bladeborn** and **heroes_all**
+- **other**: all other runemarks, such as `hero`
+
+The schema refuses any other key, at all levels.
+
+A fighter's `runemarks` holds all its runemarks, its faction runemark included. A fighter can have more than one
+faction runemark. An ability's `runemarks` holds every runemark that a fighter needs to use it. A fighter gets each
+ability whose runemarks it has.
+
+The published files keep their format. The export puts each fighter's faction runemark in `warband`, its subfaction
+runemark in `subfaction` and adds its `grand_alliance`. It puts each ability's faction or subfaction runemark in
+`warband`, or `universal` if it has none.
 
 ### Singleton vs Heroes All
 
