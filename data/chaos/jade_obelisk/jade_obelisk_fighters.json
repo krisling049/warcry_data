@@ -2,10 +2,7 @@
     {
         "_id": "3a603d57",
         "name": "Defacer with Antithete Bow",
-        "warband": "Jade Obelisk",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 4,
         "wounds": 10,
@@ -29,16 +26,15 @@
                 "strength": 3
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Jade Obelisk"
+        ],
         "points": 85
     },
     {
         "_id": "0107090d",
         "name": "Defacer with Stonecutter Tools",
-        "warband": "Jade Obelisk",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 4,
         "wounds": 10,
@@ -54,6 +50,7 @@
             }
         ],
         "runemarks": [
+            "Jade Obelisk",
             "warrior"
         ],
         "points": 95
@@ -61,10 +58,7 @@
     {
         "_id": "0f01b0fc",
         "name": "Desecrator with Iconoclast Warpick",
-        "warband": "Jade Obelisk",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 3,
         "toughness": 4,
         "wounds": 12,
@@ -80,6 +74,7 @@
             }
         ],
         "runemarks": [
+            "Jade Obelisk",
             "destroyer"
         ],
         "points": 100
@@ -87,10 +82,7 @@
     {
         "_id": "5d2df80c",
         "name": "Desecrator with Statue-Smasher Hammer",
-        "warband": "Jade Obelisk",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 3,
         "toughness": 4,
         "wounds": 12,
@@ -106,6 +98,7 @@
             }
         ],
         "runemarks": [
+            "Jade Obelisk",
             "destroyer"
         ],
         "points": 100
@@ -113,10 +106,7 @@
     {
         "_id": "6b58ba77",
         "name": "Idolarc",
-        "warband": "Jade Obelisk",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 8,
         "toughness": 3,
         "wounds": 8,
@@ -132,6 +122,7 @@
             }
         ],
         "runemarks": [
+            "Jade Obelisk",
             "beast",
             "fly"
         ],
@@ -140,10 +131,7 @@
     {
         "_id": "be116cfc",
         "name": "Nephrite Priestess",
-        "warband": "Jade Obelisk",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 3,
         "wounds": 20,
@@ -159,6 +147,7 @@
             }
         ],
         "runemarks": [
+            "Jade Obelisk",
             "hero",
             "priest"
         ],
@@ -167,10 +156,7 @@
     {
         "_id": "6095fdfa",
         "name": "Obelisk Bearer",
-        "warband": "Jade Obelisk",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 3,
         "toughness": 4,
         "wounds": 20,
@@ -186,6 +172,7 @@
             }
         ],
         "runemarks": [
+            "Jade Obelisk",
             "icon-bearer"
         ],
         "points": 110

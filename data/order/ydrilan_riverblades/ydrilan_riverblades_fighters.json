@@ -2,10 +2,7 @@
     {
         "_id": "ad524c22",
         "name": "Pureflood Seneschal with Ydrilan Warglaive",
-        "warband": "Ydrilan Riverblades",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 5,
         "toughness": 4,
         "wounds": 18,
@@ -21,6 +18,7 @@
             }
         ],
         "runemarks": [
+            "Ydrilan Riverblades",
             "elite",
             "hero"
         ],
@@ -29,10 +27,7 @@
     {
         "_id": "6e9c2283",
         "name": "Pureflood Seneschal with Master's Blades",
-        "warband": "Ydrilan Riverblades",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 5,
         "toughness": 4,
         "wounds": 18,
@@ -48,6 +43,7 @@
             }
         ],
         "runemarks": [
+            "Ydrilan Riverblades",
             "elite",
             "hero"
         ],
@@ -56,10 +52,7 @@
     {
         "_id": "67c44120",
         "name": "Pureflood Seneschal with Ythara Darts",
-        "warband": "Ydrilan Riverblades",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 5,
         "toughness": 4,
         "wounds": 18,
@@ -75,6 +68,7 @@
             }
         ],
         "runemarks": [
+            "Ydrilan Riverblades",
             "elite",
             "hero"
         ],
@@ -83,10 +77,7 @@
     {
         "_id": "b2937bc4",
         "name": "Crestdancer with Twin-spear",
-        "warband": "Ydrilan Riverblades",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 5,
         "toughness": 4,
         "wounds": 10,
@@ -102,6 +93,7 @@
             }
         ],
         "runemarks": [
+            "Ydrilan Riverblades",
             "elite"
         ],
         "points": 100
@@ -109,10 +101,7 @@
     {
         "_id": "6e2639f6",
         "name": "Crestdancer with Roped Sickle",
-        "warband": "Ydrilan Riverblades",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 5,
         "toughness": 4,
         "wounds": 10,
@@ -128,6 +117,7 @@
             }
         ],
         "runemarks": [
+            "Ydrilan Riverblades",
             "elite"
         ],
         "points": 100
@@ -135,10 +125,7 @@
     {
         "_id": "3d77dca0",
         "name": "Stream-runner with Crestblades",
-        "warband": "Ydrilan Riverblades",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 5,
         "toughness": 3,
         "wounds": 8,
@@ -154,6 +141,7 @@
             }
         ],
         "runemarks": [
+            "Ydrilan Riverblades",
             "agile"
         ],
         "points": 65
@@ -161,10 +149,7 @@
     {
         "_id": "217c9ace",
         "name": "Stream-runner with Riversteel Weapons",
-        "warband": "Ydrilan Riverblades",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 5,
         "toughness": 3,
         "wounds": 8,
@@ -179,7 +164,9 @@
                 "strength": 3
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Ydrilan Riverblades"
+        ],
         "points": 65
     }
 ]

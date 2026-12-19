@@ -2,10 +2,7 @@
     {
         "_id": "39ee76bf",
         "name": "Initiate with Flameburst Pot",
-        "warband": "Scions of the Flame",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 3,
         "wounds": 10,
@@ -21,6 +18,7 @@
             }
         ],
         "runemarks": [
+            "Scions of the Flame",
             "trapper"
         ],
         "points": 65
@@ -28,10 +26,7 @@
     {
         "_id": "53e6f9b9",
         "name": "Initiate with Morning Star",
-        "warband": "Scions of the Flame",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 3,
         "wounds": 10,
@@ -46,16 +41,15 @@
                 "strength": 3
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Scions of the Flame"
+        ],
         "points": 65
     },
     {
         "_id": "0763fc24",
         "name": "Initiate with Brazier Weapon",
-        "warband": "Scions of the Flame",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 3,
         "wounds": 10,
@@ -71,6 +65,7 @@
             }
         ],
         "runemarks": [
+            "Scions of the Flame",
             "trapper"
         ],
         "points": 70
@@ -78,10 +73,7 @@
     {
         "_id": "4ec6ae25",
         "name": "Initiate with Hooked Axe",
-        "warband": "Scions of the Flame",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 3,
         "wounds": 10,
@@ -96,16 +88,15 @@
                 "strength": 3
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Scions of the Flame"
+        ],
         "points": 70
     },
     {
         "_id": "5e849cc1",
         "name": "Fireborn with Sunblade and Kris",
-        "warband": "Scions of the Flame",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 4,
         "wounds": 12,
@@ -120,40 +111,15 @@
                 "strength": 3
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Scions of the Flame"
+        ],
         "points": 95
     },
     {
         "_id": "89ae9d7f",
         "name": "Fireborn with Sunblade and Brazier Axe",
-        "warband": "Scions of the Flame",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
-        "movement": 4,
-        "toughness": 4,
-        "wounds": 12,
-        "weapons": [
-            {
-                "attacks": 4,
-                "dmg_crit": 4,
-                "dmg_hit": 2,
-                "max_range": 1,
-                "min_range": 0,
-                "runemark": "axe",
-                "strength": 4
-            }
-        ],
-        "runemarks": [],
-        "points": 105
-    },
-    {
-        "_id": "c398eaa8",
-        "name": "Fireborn",
-        "warband": "Scions of the Flame",
-        "subfaction": "",
-        "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 4,
         "wounds": 12,
@@ -169,6 +135,30 @@
             }
         ],
         "runemarks": [
+            "Scions of the Flame"
+        ],
+        "points": 105
+    },
+    {
+        "_id": "c398eaa8",
+        "name": "Fireborn",
+        "singleton": false,
+        "movement": 4,
+        "toughness": 4,
+        "wounds": 12,
+        "weapons": [
+            {
+                "attacks": 4,
+                "dmg_crit": 4,
+                "dmg_hit": 2,
+                "max_range": 1,
+                "min_range": 0,
+                "runemark": "axe",
+                "strength": 4
+            }
+        ],
+        "runemarks": [
+            "Scions of the Flame",
             "trapper"
         ],
         "points": 110
@@ -176,10 +166,7 @@
     {
         "_id": "51a7d96c",
         "name": "Inferno Priest",
-        "warband": "Scions of the Flame",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 4,
         "wounds": 15,
@@ -204,6 +191,7 @@
             }
         ],
         "runemarks": [
+            "Scions of the Flame",
             "mystic"
         ],
         "points": 120
@@ -211,10 +199,7 @@
     {
         "_id": "40a57ff3",
         "name": "Immolator",
-        "warband": "Scions of the Flame",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 5,
         "toughness": 4,
         "wounds": 18,
@@ -230,6 +215,7 @@
             }
         ],
         "runemarks": [
+            "Scions of the Flame",
             "destroyer"
         ],
         "points": 150
@@ -237,10 +223,7 @@
     {
         "_id": "d96f656f",
         "name": "Brazen Champion",
-        "warband": "Scions of the Flame",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 4,
         "wounds": 18,
@@ -256,6 +239,7 @@
             }
         ],
         "runemarks": [
+            "Scions of the Flame",
             "brute"
         ],
         "points": 165
@@ -263,10 +247,7 @@
     {
         "_id": "21f028de",
         "name": "Blazing Lord",
-        "warband": "Scions of the Flame",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 5,
         "wounds": 20,
@@ -282,6 +263,7 @@
             }
         ],
         "runemarks": [
+            "Scions of the Flame",
             "hero",
             "brute"
         ],

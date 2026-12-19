@@ -2,10 +2,7 @@
     {
         "_id": "ad8709a0",
         "name": "Awakened One with Brutal Polearm",
-        "warband": "The Unmade",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 3,
         "wounds": 10,
@@ -20,16 +17,15 @@
                 "strength": 3
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "The Unmade"
+        ],
         "points": 65
     },
     {
         "_id": "b2e31ca2",
         "name": "Awakened One with Flail",
-        "warband": "The Unmade",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 3,
         "wounds": 10,
@@ -53,16 +49,15 @@
                 "strength": 3
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "The Unmade"
+        ],
         "points": 65
     },
     {
         "_id": "31740359",
         "name": "Ascended One",
-        "warband": "The Unmade",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 4,
         "wounds": 10,
@@ -78,6 +73,7 @@
             }
         ],
         "runemarks": [
+            "The Unmade",
             "warrior"
         ],
         "points": 110
@@ -85,10 +81,7 @@
     {
         "_id": "ac71c483",
         "name": "Joyous One",
-        "warband": "The Unmade",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 5,
         "toughness": 4,
         "wounds": 15,
@@ -104,6 +97,7 @@
             }
         ],
         "runemarks": [
+            "The Unmade",
             "destroyer"
         ],
         "points": 140
@@ -111,10 +105,7 @@
     {
         "_id": "9ecfd2ac",
         "name": "Blissful One",
-        "warband": "The Unmade",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 8,
         "toughness": 4,
         "wounds": 20,
@@ -130,6 +121,7 @@
             }
         ],
         "runemarks": [
+            "The Unmade",
             "hero"
         ],
         "points": 225

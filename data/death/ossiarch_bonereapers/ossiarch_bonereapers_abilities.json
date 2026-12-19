@@ -2,20 +2,20 @@
     {
         "_id": "76da2eab",
         "name": "Executioner's Strike",
-        "warband": "Kainan's Reapers",
         "cost": "quad",
         "description": "This fighter makes a bonus attack action.  In addition, add 1 to the Attacks and Strength characteristics of that attack action.",
         "runemarks": [
+            "Kainan's Reapers",
             "hero"
         ]
     },
     {
         "_id": "8fdbd27a",
         "name": "Endless Duty",
-        "warband": "Ossiarch Bonereapers",
         "cost": "double",
         "description": "A fighter can only use this ability if an enemy fighter has been taken down by an attack action made by them this activation. This fighter makes a bonus move action or a bonus attack action.",
         "runemarks": [
+            "Ossiarch Bonereapers",
             "hero",
             "champion"
         ]
@@ -23,48 +23,49 @@
     {
         "_id": "da3f058b",
         "name": "Form Shieldwall",
-        "warband": "Ossiarch Bonereapers",
         "cost": "double",
         "description": "Until the end of the battle round, add 1 to the Toughness characteristic of friendly fighters with the Ossiarch Bonereapers faction runemark and the Bulwark runemark while they are within 3\" of this fighter.",
         "runemarks": [
+            "Ossiarch Bonereapers",
             "bulwark"
         ]
     },
     {
         "_id": "945dc908",
         "name": "Hunt and Kill",
-        "warband": "Ossiarch Bonereapers",
         "cost": "double",
         "description": "A fighter can only use this ability if there is a visible enemy fighter within 6\" of them. This fighter makes a bonus move action and must finish closer to the closest visible enemy fighter than they were at the start of that move action.",
         "runemarks": [
+            "Ossiarch Bonereapers",
             "destroyer"
         ]
     },
     {
         "_id": "adad4b92",
         "name": "Nadirite Weapon",
-        "warband": "Ossiarch Bonereapers",
         "cost": "double",
         "description": "Until the end of this fighter's activation, add 1 to the damage points allocated to enemy fighters by each hit and critical hit from melee attack actions made by this fighter.",
-        "runemarks": []
+        "runemarks": [
+            "Ossiarch Bonereapers"
+        ]
     },
     {
         "_id": "96120f68",
         "name": "Deathrider Charge",
-        "warband": "Ossiarch Bonereapers",
         "cost": "triple",
         "description": "Until the end of this fighter's activation, the next time this fighter finishes a move action within 1\" of an enemy fighter, pick a visible enemy fighter within 1\" of this fighter. Allocate a number of damage points to that fighter equal to the value of this ability.",
         "runemarks": [
+            "Ossiarch Bonereapers",
             "warrior"
         ]
     },
     {
         "_id": "96c6da56",
         "name": "Soul-guide",
-        "warband": "Ossiarch Bonereapers",
         "cost": "triple",
         "description": "Until the end of the battle round, add 1 to the Attacks characteristic of melee attack actions made by visible friendly fighters while they are within 6\" of this fighter.",
         "runemarks": [
+            "Ossiarch Bonereapers",
             "hero",
             "mystic"
         ]
@@ -72,10 +73,10 @@
     {
         "_id": "6d4a1974",
         "name": "The Boneshaper's Art",
-        "warband": "Ossiarch Bonereapers",
         "cost": "triple",
         "description": "Remove up to D3 damage points allocated to each friendly fighter within 6\" of this fighter (roll for each).",
         "runemarks": [
+            "Ossiarch Bonereapers",
             "hero",
             "trapper"
         ]
@@ -83,40 +84,40 @@
     {
         "_id": "f74dc829",
         "name": "Unbridled Ferocity",
-        "warband": "Ossiarch Bonereapers",
         "cost": "triple",
         "description": "This fighter makes a bonus move action.",
         "runemarks": [
+            "Ossiarch Bonereapers",
             "berserker"
         ]
     },
     {
         "_id": "43124d95",
         "name": "Unstoppable Advance",
-        "warband": "Ossiarch Bonereapers",
         "cost": "triple",
         "description": "Until the end of the battle round, add half the value of this ability (rounding up) to the Move characteristic of friendly fighters that are in the same battle group as this fighter.",
         "runemarks": [
+            "Ossiarch Bonereapers",
             "hero"
         ]
     },
     {
         "_id": "21166137",
         "name": "Blade-strike Aspect",
-        "warband": "Ossiarch Bonereapers",
         "cost": "quad",
         "description": "Until the end of this fighter's activation, add 3 to the Attacks characteristic of attack actions made by this fighter.",
         "runemarks": [
+            "Ossiarch Bonereapers",
             "destroyer"
         ]
     },
     {
         "_id": "3026ca6f",
         "name": "Soulreaper Scythe",
-        "warband": "Ossiarch Bonereapers",
         "cost": "quad",
         "description": "Allocate a number of damage points equal to the value of this ability to all visible enemy fighters within 3\" of this fighter.",
         "runemarks": [
+            "Ossiarch Bonereapers",
             "hero",
             "terrifying"
         ]
@@ -124,84 +125,87 @@
     {
         "_id": "cb23e335",
         "name": "Deathly Prowess",
-        "warband": "Ossiarch Bonereapers",
         "cost": "reaction",
         "description": "A fighter can make this reaction after they are targeted by a melee attack action but before the hit rolls are made.  If each hit roll from that attack action results in a miss, allocate 5 damage points to the attacking fighter.",
-        "runemarks": []
+        "runemarks": [
+            "Ossiarch Bonereapers"
+        ]
     },
     {
         "_id": "c6ad14aa",
         "name": "Refined Creations",
-        "warband": "Ossiarch Bonereapers",
         "cost": "double",
         "description": "Pick a visible friendly fighter with the Ossiarch Bonereapers faction runemark and the Fly runemark within 3\" of this fighter. Until the end of the battle round, add half the value of this ability (rounding up) to the Attacks characteristic of the next melee attack action made by that fighter.",
         "runemarks": [
+            "Ossiarch Bonereapers",
             "elite"
         ]
     },
     {
         "_id": "2eddaae2",
         "name": "Ranks Unbroken By Dissent",
-        "warband": "Ossiarch Bonereapers",
         "cost": "battletrait",
         "description": "If a friendly fighter with this battle trait uses an ability that requires the Ossirach Bonereapers runemark and has a range, add 1\" to the range of the ability.",
-        "runemarks": []
+        "runemarks": [
+            "Ossiarch Bonereapers"
+        ]
     },
     {
         "_id": "f702cea7",
         "name": "Clinical Efficiency",
-        "warband": "Ossiarch Bonereapers",
         "cost": "triple",
         "description": "Each visible friendly fighter with the Ossiarch Bonereapers runemark and either the Bulwark or Scout runemark that is within 6\" of this fighter can make a bonus attack action that must target an enemy fighter within 1\" of this fighter. Any such bonus missile attack actions can be made against that enemy fighter even though they are within 1\" of another fighter from the attacking fighter's warband.",
         "runemarks": [
+            "Ossiarch Bonereapers",
             "brute"
         ]
     },
     {
         "_id": "dda2f0b7",
         "name": "No Escaping the Tithe",
-        "warband": "Ossiarch Bonereapers",
         "cost": "triple",
         "description": "Remove this fighter from the battlefield, then set them up again on a platform or the battlefield floor, either more than 6\" from all enemy fighters or within 1\" of an enemy fighter with the Hero runemark that is more than 3\" from all other fighters in their warband.",
         "runemarks": [
+            "Ossiarch Bonereapers",
             "agile"
         ]
     },
     {
         "_id": "79c0698f",
         "name": "Balefire Arrows",
-        "warband": "Ossiarch Bonereapers",
         "cost": "triple",
         "description": "Pick an enemy fighter that had any damage points allocated to them by missile attack actions made by this fighter this battle round. Give that enemy fighter a balefire brazier token for the rest of the battle round. While they have that token, that fighter counts as 0 fighters when determining which player controls an objective and they cannot have any damage points removed from them. If an ability would remove any damage points from that fighter, that ability has no effect; remove that fighter's balefire brazier token instead.",
         "runemarks": [
+            "Ossiarch Bonereapers",
             "scout"
         ]
     },
     {
         "_id": "7aae5a29",
         "name": "Truebone Hunters",
-        "warband": "Thanatek's Tithe",
         "cost": "passive",
         "description": "Add 1 to the Attacks characteristic of melee attack actions made by friendly fighters with the Thanatek's Tithe and Agile runemarks that target truebone tithe enemy fighters, and add 1 to the damage points allocated by each critical hit from those melee attack actions.\n\nFor each truebone tithe enemy fighter that is taken down while they are within 6\" of any friendly fighters with the Thanatek's Tithe and Sentience runemarks, gain 2 additional wild dice at the start of each subsequent initiative phase this battle.",
-        "runemarks": []
+        "runemarks": [
+            "Thanatek's Tithe"
+        ]
     },
     {
         "_id": "a599f923",
         "name": "Endless Duty",
-        "warband": "Thanatek's Tithe",
         "cost": "double",
         "description": "This fighter makes a bonus move action of 3\". This fighter can make a bonus move action of 6\" instead if they finish that move action within 1\" of a truebone tithe enemy fighter.",
         "runemarks": [
+            "Thanatek's Tithe",
             "agile"
         ]
     },
     {
         "_id": "c0e3f0b4",
         "name": "Sense Truebone",
-        "warband": "Thanatek's Tithe",
         "cost": "triple",
         "description": "Pick a visible enemy fighter within 12\" of this fighter. That fighter is a truebone tithe enemy fighter for the rest of the battle.",
         "runemarks": [
+            "Thanatek's Tithe",
             "elite"
         ]
     }

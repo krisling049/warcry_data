@@ -1,13 +1,12 @@
 FIGHTERS = 'fighters'
 ABILITIES = 'abilities'
-FACTIONS = 'factions'
+RUNEMARKS = 'runemarks'
 
 FILE_SUFFIXES = {
     FIGHTERS: '_fighters.json',
     ABILITIES: '_abilities.json',
-    FACTIONS: '_faction.json',
 }
+RUNEMARKS_FILE = 'runemarks.json'
 
 UNIVERSAL = 'universal'
 BATTLETRAIT = 'battletrait'
-TTS_EXCLUDED_WARBANDS = {'Cities of Sigmar'}

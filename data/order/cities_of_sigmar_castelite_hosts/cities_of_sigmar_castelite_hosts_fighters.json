@@ -2,10 +2,7 @@
     {
         "_id": "f25b52f4",
         "name": "Freeguild Command Corps Mascot Gargoylian",
-        "warband": "Cities of Sigmar: Castelite Hosts",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 4,
         "toughness": 3,
         "wounds": 10,
@@ -21,6 +18,7 @@
             }
         ],
         "runemarks": [
+            "Cities of Sigmar: Castelite Hosts",
             "beast"
         ],
         "points": 50
@@ -28,10 +26,7 @@
     {
         "_id": "7a86de3c",
         "name": "Freeguild Command Corps War Surgeon",
-        "warband": "Cities of Sigmar: Castelite Hosts",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 4,
         "toughness": 3,
         "wounds": 12,
@@ -47,6 +42,7 @@
             }
         ],
         "runemarks": [
+            "Cities of Sigmar: Castelite Hosts",
             "sentience"
         ],
         "points": 60
@@ -54,10 +50,7 @@
     {
         "_id": "e1b3c0d5",
         "name": "Flagellant",
-        "warband": "Cities of Sigmar: Castelite Hosts",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 4,
         "toughness": 3,
         "wounds": 10,
@@ -72,16 +65,15 @@
                 "strength": 3
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Cities of Sigmar: Castelite Hosts"
+        ],
         "points": 60
     },
     {
         "_id": "8c569252",
         "name": "Freeguild Steelhelm",
-        "warband": "Cities of Sigmar: Castelite Hosts",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 4,
         "toughness": 4,
         "wounds": 10,
@@ -97,6 +89,7 @@
             }
         ],
         "runemarks": [
+            "Cities of Sigmar: Castelite Hosts",
             "bulwark"
         ],
         "points": 60
@@ -104,10 +97,7 @@
     {
         "_id": "fb5f13f5",
         "name": "Battle Priest",
-        "warband": "Cities of Sigmar: Castelite Hosts",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 4,
         "toughness": 4,
         "wounds": 12,
@@ -123,6 +113,7 @@
             }
         ],
         "runemarks": [
+            "Cities of Sigmar: Castelite Hosts",
             "hero"
         ],
         "points": 65
@@ -130,10 +121,7 @@
     {
         "_id": "a5ec546b",
         "name": "Freeguild Command Corps Soul Shepherd",
-        "warband": "Cities of Sigmar: Castelite Hosts",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 4,
         "toughness": 3,
         "wounds": 14,
@@ -158,6 +146,7 @@
             }
         ],
         "runemarks": [
+            "Cities of Sigmar: Castelite Hosts",
             "priest"
         ],
         "points": 70
@@ -165,10 +154,7 @@
     {
         "_id": "20090195",
         "name": "Freeguild Command Corps Whisperblade",
-        "warband": "Cities of Sigmar: Castelite Hosts",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 4,
         "toughness": 3,
         "wounds": 15,
@@ -184,6 +170,7 @@
             }
         ],
         "runemarks": [
+            "Cities of Sigmar: Castelite Hosts",
             "agile"
         ],
         "points": 80
@@ -191,10 +178,7 @@
     {
         "_id": "65ff23d0",
         "name": "Prophet",
-        "warband": "Cities of Sigmar: Castelite Hosts",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 4,
         "toughness": 3,
         "wounds": 15,
@@ -210,6 +194,7 @@
             }
         ],
         "runemarks": [
+            "Cities of Sigmar: Castelite Hosts",
             "hero"
         ],
         "points": 95
@@ -217,10 +202,7 @@
     {
         "_id": "adad5f32",
         "name": "Sergeant at Arms",
-        "warband": "Cities of Sigmar: Castelite Hosts",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 4,
         "toughness": 4,
         "wounds": 12,
@@ -236,6 +218,7 @@
             }
         ],
         "runemarks": [
+            "Cities of Sigmar: Castelite Hosts",
             "hero",
             "bulwark"
         ],
@@ -244,10 +227,7 @@
     {
         "_id": "d904eb38",
         "name": "Freeguild Command Corps Great Herald",
-        "warband": "Cities of Sigmar: Castelite Hosts",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 4,
         "toughness": 4,
         "wounds": 15,
@@ -263,6 +243,7 @@
             }
         ],
         "runemarks": [
+            "Cities of Sigmar: Castelite Hosts",
             "icon-bearer"
         ],
         "points": 105
@@ -270,10 +251,7 @@
     {
         "_id": "e2b99289",
         "name": "Battlemage",
-        "warband": "Cities of Sigmar: Castelite Hosts",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 4,
         "toughness": 3,
         "wounds": 18,
@@ -298,6 +276,7 @@
             }
         ],
         "runemarks": [
+            "Cities of Sigmar: Castelite Hosts",
             "hero",
             "mystic"
         ],
@@ -306,10 +285,7 @@
     {
         "_id": "89ff4d46",
         "name": "Freeguild Command Corps Arch-Knight",
-        "warband": "Cities of Sigmar: Castelite Hosts",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 4,
         "toughness": 4,
         "wounds": 15,
@@ -325,6 +301,7 @@
             }
         ],
         "runemarks": [
+            "Cities of Sigmar: Castelite Hosts",
             "hero",
             "destroyer"
         ],
@@ -333,10 +310,7 @@
     {
         "_id": "d8bd3ecb",
         "name": "Freeguild Fusilier",
-        "warband": "Cities of Sigmar: Castelite Hosts",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 4,
         "toughness": 5,
         "wounds": 10,
@@ -361,6 +335,7 @@
             }
         ],
         "runemarks": [
+            "Cities of Sigmar: Castelite Hosts",
             "elite"
         ],
         "points": 120
@@ -368,10 +343,7 @@
     {
         "_id": "d565d395",
         "name": "Alchemite Warforger",
-        "warband": "Cities of Sigmar: Castelite Hosts",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 4,
         "toughness": 4,
         "wounds": 18,
@@ -396,6 +368,7 @@
             }
         ],
         "runemarks": [
+            "Cities of Sigmar: Castelite Hosts",
             "hero",
             "warrior"
         ],
@@ -404,10 +377,7 @@
     {
         "_id": "0712ac67",
         "name": "Fusil-Sergeant",
-        "warband": "Cities of Sigmar: Castelite Hosts",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 4,
         "toughness": 5,
         "wounds": 12,
@@ -432,6 +402,7 @@
             }
         ],
         "runemarks": [
+            "Cities of Sigmar: Castelite Hosts",
             "hero",
             "elite"
         ],
@@ -440,10 +411,7 @@
     {
         "_id": "67c20f2c",
         "name": "Freeguild Marshal with Duelling Pistols",
-        "warband": "Cities of Sigmar: Castelite Hosts",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 4,
         "toughness": 4,
         "wounds": 20,
@@ -468,6 +436,7 @@
             }
         ],
         "runemarks": [
+            "Cities of Sigmar: Castelite Hosts",
             "hero",
             "elite"
         ],
@@ -476,10 +445,7 @@
     {
         "_id": "68566e40",
         "name": "Freeguild Marshal with Shield",
-        "warband": "Cities of Sigmar: Castelite Hosts",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 4,
         "toughness": 5,
         "wounds": 20,
@@ -495,6 +461,7 @@
             }
         ],
         "runemarks": [
+            "Cities of Sigmar: Castelite Hosts",
             "hero",
             "bulwark"
         ],
@@ -503,10 +470,7 @@
     {
         "_id": "22452def",
         "name": "Freeguild Marshal with Heirloom Weapon",
-        "warband": "Cities of Sigmar: Castelite Hosts",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 4,
         "toughness": 4,
         "wounds": 20,
@@ -522,6 +486,7 @@
             }
         ],
         "runemarks": [
+            "Cities of Sigmar: Castelite Hosts",
             "hero",
             "destroyer"
         ],
@@ -530,10 +495,7 @@
     {
         "_id": "fc246066",
         "name": "Freeguild Cavalier",
-        "warband": "Cities of Sigmar: Castelite Hosts",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 9,
         "toughness": 5,
         "wounds": 20,
@@ -549,6 +511,7 @@
             }
         ],
         "runemarks": [
+            "Cities of Sigmar: Castelite Hosts",
             "mount"
         ],
         "points": 165
@@ -556,10 +519,7 @@
     {
         "_id": "a594cd6b",
         "name": "Freeguild Cavalier Arch-Knight",
-        "warband": "Cities of Sigmar: Castelite Hosts",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 9,
         "toughness": 5,
         "wounds": 24,
@@ -575,6 +535,7 @@
             }
         ],
         "runemarks": [
+            "Cities of Sigmar: Castelite Hosts",
             "hero",
             "mount"
         ],
@@ -583,10 +544,7 @@
     {
         "_id": "12ae35bc",
         "name": "Fusil-Major on Ogor Warhulk",
-        "warband": "Cities of Sigmar: Castelite Hosts",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 4,
         "toughness": 6,
         "wounds": 35,
@@ -611,6 +569,7 @@
             }
         ],
         "runemarks": [
+            "Cities of Sigmar: Castelite Hosts",
             "hero",
             "elite",
             "bulwark"
@@ -620,10 +579,7 @@
     {
         "_id": "cf0d60d4",
         "name": "Freeguild Cavalier-Marshal",
-        "warband": "Cities of Sigmar: Castelite Hosts",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 9,
         "toughness": 5,
         "wounds": 26,
@@ -639,6 +595,7 @@
             }
         ],
         "runemarks": [
+            "Cities of Sigmar: Castelite Hosts",
             "hero",
             "mount"
         ],
@@ -647,10 +604,7 @@
     {
         "_id": "234e87ad",
         "name": "Pater Filius",
-        "warband": "Cities of Sigmar: Castelite Hosts",
-        "subfaction": "Brethren of the Bolt",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 4,
         "toughness": 4,
         "wounds": 25,
@@ -675,6 +629,8 @@
             }
         ],
         "runemarks": [
+            "Cities of Sigmar: Castelite Hosts",
+            "Brethren of the Bolt",
             "hero"
         ],
         "points": 150
@@ -682,10 +638,7 @@
     {
         "_id": "adf9a5d6",
         "name": "Friar Galvic",
-        "warband": "Cities of Sigmar: Castelite Hosts",
-        "subfaction": "Brethren of the Bolt",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 4,
         "toughness": 4,
         "wounds": 18,
@@ -709,16 +662,16 @@
                 "strength": 1
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Cities of Sigmar: Castelite Hosts",
+            "Brethren of the Bolt"
+        ],
         "points": 140
     },
     {
         "_id": "58eca0a9",
         "name": "Soror Tazat",
-        "warband": "Cities of Sigmar: Castelite Hosts",
-        "subfaction": "Brethren of the Bolt",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 4,
         "toughness": 3,
         "wounds": 12,
@@ -742,16 +695,16 @@
                 "strength": 1
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Cities of Sigmar: Castelite Hosts",
+            "Brethren of the Bolt"
+        ],
         "points": 105
     },
     {
         "_id": "e9705ef3",
         "name": "Acolyte Arcus",
-        "warband": "Cities of Sigmar: Castelite Hosts",
-        "subfaction": "Brethren of the Bolt",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 4,
         "toughness": 3,
         "wounds": 10,
@@ -775,16 +728,16 @@
                 "strength": 1
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Cities of Sigmar: Castelite Hosts",
+            "Brethren of the Bolt"
+        ],
         "points": 95
     },
     {
         "_id": "07be27e9",
         "name": "Scorched Yakob",
-        "warband": "Cities of Sigmar: Castelite Hosts",
-        "subfaction": "Brethren of the Bolt",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 4,
         "toughness": 3,
         "wounds": 10,
@@ -808,16 +761,16 @@
                 "strength": 1
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Cities of Sigmar: Castelite Hosts",
+            "Brethren of the Bolt"
+        ],
         "points": 85
     },
     {
         "_id": "8c7d6aca",
         "name": "Jorvan Kreel, Heir of the Kraken",
-        "warband": "Cities of Sigmar: Castelite Hosts",
-        "subfaction": "",
         "singleton": true,
-        "grand_alliance": "order",
         "movement": 5,
         "toughness": 4,
         "wounds": 22,
@@ -833,6 +786,7 @@
             }
         ],
         "runemarks": [
+            "Cities of Sigmar: Castelite Hosts",
             "hero",
             "trapper"
         ],
@@ -841,10 +795,7 @@
     {
         "_id": "cfdb1d9b",
         "name": "Mallus Forgepriest",
-        "warband": "Cities of Sigmar: Castelite Hosts",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 4,
         "toughness": 4,
         "wounds": 20,
@@ -860,6 +811,7 @@
             }
         ],
         "runemarks": [
+            "Cities of Sigmar: Castelite Hosts",
             "hero",
             "brute"
         ],
@@ -868,10 +820,7 @@
     {
         "_id": "21803a63",
         "name": "Amethyst Knellmage",
-        "warband": "Cities of Sigmar: Castelite Hosts",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 4,
         "toughness": 3,
         "wounds": 18,
@@ -896,6 +845,7 @@
             }
         ],
         "runemarks": [
+            "Cities of Sigmar: Castelite Hosts",
             "hero",
             "terrifying"
         ],
@@ -904,10 +854,7 @@
     {
         "_id": "1d470a76",
         "name": "Aqshian Pyrocaster",
-        "warband": "Cities of Sigmar: Castelite Hosts",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 4,
         "toughness": 3,
         "wounds": 18,
@@ -932,6 +879,7 @@
             }
         ],
         "runemarks": [
+            "Cities of Sigmar: Castelite Hosts",
             "hero",
             "frenzied"
         ],
@@ -940,10 +888,7 @@
     {
         "_id": "61177757",
         "name": "Freeguild Gallant",
-        "warband": "Cities of Sigmar: Castelite Hosts",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 4,
         "toughness": 4,
         "wounds": 12,
@@ -959,6 +904,7 @@
             }
         ],
         "runemarks": [
+            "Cities of Sigmar: Castelite Hosts",
             "champion"
         ],
         "points": 85
@@ -966,10 +912,7 @@
     {
         "_id": "037f52d7",
         "name": "Freeguild Grenadier",
-        "warband": "Cities of Sigmar: Castelite Hosts",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 4,
         "toughness": 3,
         "wounds": 10,
@@ -994,6 +937,7 @@
             }
         ],
         "runemarks": [
+            "Cities of Sigmar: Castelite Hosts",
             "scout"
         ],
         "points": 100
@@ -1001,10 +945,7 @@
     {
         "_id": "65660ef6",
         "name": "Freeguild Grenadier Sapper",
-        "warband": "Cities of Sigmar: Castelite Hosts",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 4,
         "toughness": 3,
         "wounds": 10,
@@ -1029,6 +970,7 @@
             }
         ],
         "runemarks": [
+            "Cities of Sigmar: Castelite Hosts",
             "scout",
             "terrifying"
         ],
@@ -1037,10 +979,7 @@
     {
         "_id": "023beba3",
         "name": "Cindergout",
-        "warband": "Cities of Sigmar: Castelite Hosts",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 4,
         "toughness": 3,
         "wounds": 10,
@@ -1065,6 +1004,7 @@
             }
         ],
         "runemarks": [
+            "Cities of Sigmar: Castelite Hosts",
             "scout",
             "berserker"
         ],

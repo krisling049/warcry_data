@@ -2,10 +2,7 @@
     {
         "_id": "6e918c6c",
         "name": "Savage Orruk with Chompa and Bone Shield",
-        "warband": "Bonesplitterz",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 4,
         "toughness": 4,
         "wounds": 15,
@@ -20,16 +17,15 @@
                 "strength": 3
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Bonesplitterz"
+        ],
         "points": 80
     },
     {
         "_id": "b05d0854",
         "name": "Savage Orruk with Savage Stikka and Bone Shield",
-        "warband": "Bonesplitterz",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 4,
         "toughness": 4,
         "wounds": 15,
@@ -44,16 +40,15 @@
                 "strength": 3
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Bonesplitterz"
+        ],
         "points": 80
     },
     {
         "_id": "67ac0006",
         "name": "Savage Orruk Morboy",
-        "warband": "Bonesplitterz",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 4,
         "toughness": 3,
         "wounds": 15,
@@ -69,6 +64,7 @@
             }
         ],
         "runemarks": [
+            "Bonesplitterz",
             "elite"
         ],
         "points": 95
@@ -76,10 +72,7 @@
     {
         "_id": "c0fadcc5",
         "name": "Savage Orruk Arrowboy",
-        "warband": "Bonesplitterz",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 4,
         "toughness": 3,
         "wounds": 15,
@@ -104,6 +97,7 @@
             }
         ],
         "runemarks": [
+            "Bonesplitterz",
             "destroyer"
         ],
         "points": 110
@@ -111,10 +105,7 @@
     {
         "_id": "5d66d9dc",
         "name": "Savage Orruk Morboy Bone Totem Bearer",
-        "warband": "Bonesplitterz",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 4,
         "toughness": 3,
         "wounds": 15,
@@ -130,6 +121,7 @@
             }
         ],
         "runemarks": [
+            "Bonesplitterz",
             "mystic"
         ],
         "points": 115
@@ -137,10 +129,7 @@
     {
         "_id": "af631173",
         "name": "Savage Boarboy with Chompa",
-        "warband": "Bonesplitterz",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 10,
         "toughness": 4,
         "wounds": 20,
@@ -156,6 +145,7 @@
             }
         ],
         "runemarks": [
+            "Bonesplitterz",
             "mount"
         ],
         "points": 140
@@ -163,10 +153,7 @@
     {
         "_id": "da496c2a",
         "name": "Savage Boarboy with Savage Stikka",
-        "warband": "Bonesplitterz",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 10,
         "toughness": 4,
         "wounds": 20,
@@ -182,6 +169,7 @@
             }
         ],
         "runemarks": [
+            "Bonesplitterz",
             "mount"
         ],
         "points": 140
@@ -189,10 +177,7 @@
     {
         "_id": "13f3214d",
         "name": "Savage Arrow Boss",
-        "warband": "Bonesplitterz",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 4,
         "toughness": 4,
         "wounds": 20,
@@ -217,6 +202,7 @@
             }
         ],
         "runemarks": [
+            "Bonesplitterz",
             "hero",
             "destroyer"
         ],
@@ -225,10 +211,7 @@
     {
         "_id": "f0ae8e6a",
         "name": "Savage Orruk Boss with Chompa and Bone Shield",
-        "warband": "Bonesplitterz",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 4,
         "toughness": 4,
         "wounds": 20,
@@ -244,6 +227,7 @@
             }
         ],
         "runemarks": [
+            "Bonesplitterz",
             "hero"
         ],
         "points": 155
@@ -251,10 +235,7 @@
     {
         "_id": "3cc597c4",
         "name": "Wardokk",
-        "warband": "Bonesplitterz",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 4,
         "toughness": 4,
         "wounds": 22,
@@ -279,6 +260,7 @@
             }
         ],
         "runemarks": [
+            "Bonesplitterz",
             "hero",
             "berserker"
         ],
@@ -287,10 +269,7 @@
     {
         "_id": "88ec1e85",
         "name": "Wurrgog Prophet",
-        "warband": "Bonesplitterz",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 4,
         "toughness": 4,
         "wounds": 22,
@@ -315,6 +294,7 @@
             }
         ],
         "runemarks": [
+            "Bonesplitterz",
             "hero",
             "frenzied"
         ],
@@ -323,10 +303,7 @@
     {
         "_id": "eb79df6b",
         "name": "Savage Big Stabbas",
-        "warband": "Bonesplitterz",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 4,
         "toughness": 3,
         "wounds": 25,
@@ -341,16 +318,15 @@
                 "strength": 5
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Bonesplitterz"
+        ],
         "points": 165
     },
     {
         "_id": "70e40531",
         "name": "Savage Orruk Morboy Boss",
-        "warband": "Bonesplitterz",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 4,
         "toughness": 4,
         "wounds": 20,
@@ -366,6 +342,7 @@
             }
         ],
         "runemarks": [
+            "Bonesplitterz",
             "hero"
         ],
         "points": 175
@@ -373,10 +350,7 @@
     {
         "_id": "8825dd0e",
         "name": "Savage Big Boss",
-        "warband": "Bonesplitterz",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 4,
         "toughness": 4,
         "wounds": 25,
@@ -392,6 +366,7 @@
             }
         ],
         "runemarks": [
+            "Bonesplitterz",
             "hero",
             "champion"
         ],
@@ -400,10 +375,7 @@
     {
         "_id": "fca1a47c",
         "name": "Savage Boarboy Maniak",
-        "warband": "Bonesplitterz",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 10,
         "toughness": 3,
         "wounds": 20,
@@ -419,6 +391,7 @@
             }
         ],
         "runemarks": [
+            "Bonesplitterz",
             "elite",
             "mount"
         ],
@@ -427,10 +400,7 @@
     {
         "_id": "bd79fba4",
         "name": "Savage Boarboy Bone Totem Bearer",
-        "warband": "Bonesplitterz",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 10,
         "toughness": 4,
         "wounds": 20,
@@ -446,6 +416,7 @@
             }
         ],
         "runemarks": [
+            "Bonesplitterz",
             "mystic",
             "mount"
         ],
@@ -454,10 +425,7 @@
     {
         "_id": "92d74ec2",
         "name": "Maniak Weirdnob",
-        "warband": "Bonesplitterz",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 10,
         "toughness": 4,
         "wounds": 28,
@@ -482,6 +450,7 @@
             }
         ],
         "runemarks": [
+            "Bonesplitterz",
             "hero",
             "ferocious",
             "mount"
@@ -491,10 +460,7 @@
     {
         "_id": "b93491ef",
         "name": "Savage Boarboy Boss",
-        "warband": "Bonesplitterz",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 10,
         "toughness": 4,
         "wounds": 25,
@@ -510,6 +476,7 @@
             }
         ],
         "runemarks": [
+            "Bonesplitterz",
             "hero",
             "mount"
         ],
@@ -518,10 +485,7 @@
     {
         "_id": "99ea4c6e",
         "name": "Savage Boss Maniak",
-        "warband": "Bonesplitterz",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 10,
         "toughness": 4,
         "wounds": 25,
@@ -537,6 +501,7 @@
             }
         ],
         "runemarks": [
+            "Bonesplitterz",
             "hero",
             "mount"
         ],
@@ -545,10 +510,7 @@
     {
         "_id": "0366c594",
         "name": "Toofdagga",
-        "warband": "Bonesplitterz",
-        "subfaction": "Hedkrakka's Madmob",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 4,
         "toughness": 3,
         "wounds": 16,
@@ -563,16 +525,16 @@
                 "strength": 4
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Bonesplitterz",
+            "Hedkrakka's Madmob"
+        ],
         "points": 95
     },
     {
         "_id": "7ffa3914",
         "name": "Dakko Sharp-stikka",
-        "warband": "Bonesplitterz",
-        "subfaction": "Hedkrakka's Madmob",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 4,
         "toughness": 3,
         "wounds": 16,
@@ -597,6 +559,8 @@
             }
         ],
         "runemarks": [
+            "Bonesplitterz",
+            "Hedkrakka's Madmob",
             "destroyer"
         ],
         "points": 115
@@ -604,10 +568,7 @@
     {
         "_id": "b1122956",
         "name": "Wollop da Skul",
-        "warband": "Bonesplitterz",
-        "subfaction": "Hedkrakka's Madmob",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 4,
         "toughness": 3,
         "wounds": 16,
@@ -622,16 +583,16 @@
                 "strength": 5
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Bonesplitterz",
+            "Hedkrakka's Madmob"
+        ],
         "points": 120
     },
     {
         "_id": "757c7356",
         "name": "Hedkrakka, Gob of Gork",
-        "warband": "Bonesplitterz",
-        "subfaction": "Hedkrakka's Madmob",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 4,
         "toughness": 4,
         "wounds": 26,
@@ -656,6 +617,8 @@
             }
         ],
         "runemarks": [
+            "Bonesplitterz",
+            "Hedkrakka's Madmob",
             "hero",
             "frenzied"
         ],

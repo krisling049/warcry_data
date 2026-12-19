@@ -17,7 +17,7 @@ python python/validation.py [--data /path/to/data]
 # Validate, then write all published files (default out: docs/)
 python python/export_data.py [--data PATH] [--out PATH]
 
-# Web editor at http://127.0.0.1:4424/: create, edit and delete warbands, factions, fighters and abilities
+# Web editor at http://127.0.0.1:4424/: edit the runemark list, and create, edit and delete fighters and abilities
 python python/data_server.py [--data PATH] [--port 4424]
 
 # Tests
@@ -27,18 +27,31 @@ python -m pytest
 ## Architecture Overview
 
 ### Data Structure
-- **Source Data**: `data/{grand_alliance}/{warband}/` with three JSON files per warband:
-  - `{warband}_fighters.json` - Fighter statistics and weapons
-  - `{warband}_abilities.json` - Warband and subfaction abilities
-  - `{warband}_faction.json` - Faction metadata and subfactions
-- **Universal Data**: `data/universal/universal_abilities.json` contains abilities shared across warbands
-- **Schemas**: `schemas/{fighter|ability|faction}_schema.json`, one per entity type
+- **Runemark list**: `data/runemarks.json` lists every runemark. A runemark is a faction runemark when it is in
+  `factions`; each faction has its Grand Alliance and its subfaction runemarks. A Grand Alliance runemark (`order`) is
+  also a faction runemark. All other runemarks are in `other`
+- **Fighters and abilities**: `data/{grand_alliance}/{warband}/{warband}_fighters.json` and `_abilities.json`. The
+  validation and the export read every `*_fighters.json` and `*_abilities.json` under `data/`, and no check or export
+  uses the folders: they are only for convenience. The editor shows only `<folder>/<folder>_*.json` files
+- **Runemarks of a record**: a fighter's `runemarks` holds all its runemarks, faction and subfaction runemarks included.
+  An ability's `runemarks` holds every runemark a fighter needs to use it; an ability without a faction or subfaction
+  runemark is universal. A fighter gets each ability whose runemarks it has
+- **Schemas**: `schemas/source_{fighter|ability}_schema.json` and `schemas/runemarks_schema.json` for `data/`.
+  `schemas/{fighter|ability}_schema.json` describe the published records and must not change
 - **Localisation**: `localisation/{language}.json` maps ability `_id` to translated fields
 
+### Published Fields
+The export adds the fields of the published schemas: `warband` (the faction runemark), `subfaction` (the subfaction
+runemark or `""`) and `grand_alliance` to fighters, and `warband` (the faction or subfaction runemark, or `universal`) to
+abilities. The published `runemarks` are the others. For a record with two candidates for one field, `PUBLISHED_WARBAND`
+or `PUBLISHED_SUBFACTION` in `python/data_parsing/published.py` names the one to show; validation fails without it.
+
 ### Python (`python/data_parsing/`)
-- `data_loading.py` - `load_all_data` loads all source files in sorted path order
-- `schema_validation.py` - `validate_data` returns every schema error and duplicate `_id`
-- `data_processing.py` - assigns subfactions, then abilities, to fighters
+- `data_loading.py` - `load_all_data` loads the runemark list and all fighter and ability files in sorted path order
+- `runemarks.py` - `RunemarkList`: the kind (faction, subfaction, other) of each runemark
+- `published.py` - builds the published fighters and abilities
+- `schema_validation.py` - `validate_data` returns every schema error, duplicate `_id` and runemark error
+- `data_processing.py` - assigns abilities to fighters with one subset test
 - `warband_pipeline.py` - `WarbandDataPipeline` loads, validates (raises on any error), processes and exports
 - `exporters/` - `json_exporter`, `tts_exporter`, `html_exporter` (HTML and CSV through pandas), `index_exporter`
 - `data_store.py` - reads and writes source files one entity at a time for the editor: `python/data_server.py`
@@ -63,20 +76,25 @@ python -m pytest
 # Find a fighter or ability by name
 grep -rn '"name": "Bloodstoker"' data/
 
-# All fighters of a warband
-jq -r '.[].name' data/order/twistweald/twistweald_fighters.json
+# All fighters that have one runemark, for example a faction runemark
+jq -r --arg r Twistweald '.[] | select(.runemarks | index($r)) | .name' data/*/*/*_fighters.json
 
 # Fighters with movement 6 or more, across all warbands
-jq -r '.[] | select(.movement >= 6) | "\(.warband): \(.name)"' data/*/*/*_fighters.json
+jq -r '.[] | select(.movement >= 6) | "\(.name): \(.runemarks | join(", "))"' data/*/*/*_fighters.json
 
 # Abilities of one cost type
-jq -r '.[] | select(.cost == "reaction") | "\(.warband): \(.name)"' data/*/*/*_abilities.json
+jq -r '.[] | select(.cost == "reaction") | "\(.runemarks): \(.name)"' data/*/*/*_abilities.json
+
+# The faction runemarks of one Grand Alliance
+jq -r '.factions[] | select(.grand_alliance == "death") | .name' data/runemarks.json
 ```
 
 ## Data Rules
-- Fighters and Abilities require a unique `_id` of 8 lowercase letters or digits (e.g. the start of a uuid4)
+- Fighters and Abilities require an `_id` of 8 lowercase letters or digits (e.g. the start of a uuid4), unique across
+  all fighters and abilities
 - Fighters require `singleton`: `true` if a warband can include the fighter only once
+- Each runemark of a fighter or ability must be in `data/runemarks.json`, once
+- Each fighter needs at least one faction runemark, and all its faction runemarks need the same Grand Alliance
 - Grand alliances must be one of: chaos, death, destruction, order
-- All weapon and ability references must be consistent across related files
 - Schema validation is enforced - the export fails if any validation error exists
 - A localisation entry holds only translated text; leave an ability out until it is translated

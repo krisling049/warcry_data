@@ -10,9 +10,9 @@ from pathlib import Path
 from urllib.parse import parse_qs, urlsplit
 
 from data_parsing import data_store
-from data_parsing.constants import ABILITIES, FACTIONS, FIGHTERS
+from data_parsing.constants import ABILITIES, FIGHTERS, RUNEMARKS, RUNEMARKS_FILE
 from data_parsing.data_loading import load_all_data
-from data_parsing.data_store import ABILITY_COSTS, GRAND_ALLIANCES, Warband
+from data_parsing.data_store import ABILITY_COSTS, GRAND_ALLIANCES, Folder
 from data_parsing.models import PROJECT_DATA
 from data_parsing.schema_validation import validate_data
 
@@ -49,25 +49,21 @@ class Server(HTTPServer):
         self.src = src
 
 
-def summary(src: Path, warband: Warband) -> dict:
-    rel = warband.folder.relative_to(src)
-    has_faction = warband.has_faction()
+def summary(src: Path, folder: Folder) -> dict:
+    rel = folder.path.relative_to(src)
     lists = {}
     for data_type in (FIGHTERS, ABILITIES):
-        if has_faction or warband.file(data_type).is_file():
+        if folder.file(data_type).is_file():
             lists[data_type] = [{
                 '_id': e.get('_id', ''),
                 'name': e.get('name', ''),
                 'detail': f"{e.get('points')} pts" if data_type == FIGHTERS else e.get('cost', ''),
-                'subfaction': e.get('subfaction', '') if data_type == FIGHTERS else e.get('warband', ''),
-            } for e in data_store.read_entities(warband.file(data_type))]
+                'runemarks': ', '.join(map(str, e.get('runemarks', []))),
+            } for e in data_store.read_entities(folder.file(data_type))]
     return {
         'id': rel.as_posix(),
         'group': rel.parent.as_posix() if rel.parent != Path('.') else '',
-        'name': data_store.read_faction(warband).get('warband', rel.name) if has_faction else rel.name,
-        'has_faction': has_faction,
-        'subfactions': data_store.subfactions(warband),
-        'ability_warbands': data_store.ability_warbands(warband),
+        'name': rel.name,
         'lists': lists,
     }
 
@@ -151,77 +147,81 @@ class Handler(BaseHTTPRequestHandler):
             raise ValueError('request body must be a JSON object')
         return content
 
-    def warband(self, query: Query) -> Warband:
-        warbands = {w.folder.relative_to(self.server.src).as_posix(): w
-                    for w in data_store.list_warbands(self.server.src)}
-        if query.get('warband', '') not in warbands:
-            raise NotFound(f"unknown warband: {query.get('warband', '')}")
-        return warbands[query['warband']]
+    def folder(self, query: Query) -> Folder:
+        folders = {f.path.relative_to(self.server.src).as_posix(): f for f in data_store.list_folders(self.server.src)}
+        if query.get('folder', '') not in folders:
+            raise NotFound(f"unknown folder: {query.get('folder', '')}")
+        return folders[query['folder']]
 
-    def data_type(self, query: Query, allowed: tuple[str, ...] = (FIGHTERS, ABILITIES, FACTIONS)) -> str:
+    def data_type(self, query: Query, allowed: tuple[str, ...] = (FIGHTERS, ABILITIES)) -> str:
         if query.get('type', '') not in allowed:
             raise ValueError(f"type must be one of {', '.join(allowed)}")
         return query['type']
 
     def tree(self, _query: Query) -> Reply:
-        warbands, problems = [], []
-        for warband in data_store.list_warbands(self.server.src):
+        folders, problems = [], []
+        for folder in data_store.list_folders(self.server.src):
             try:
-                warbands.append(summary(self.server.src, warband))
+                folders.append(summary(self.server.src, folder))
             except Exception as e:
-                problems.append(f'{warband.folder}: {e}')
-        return HTTPStatus.OK, {'warbands': warbands, 'problems': problems}
+                problems.append(f'{folder.path}: {e}')
+        return HTTPStatus.OK, {'folders': folders, 'problems': problems}
 
     def meta(self, _query: Query) -> Reply:
         return HTTPStatus.OK, {'grand_alliances': GRAND_ALLIANCES, 'ability_costs': ABILITY_COSTS,
-                               'data': str(self.server.src)}
+                               'data': str(self.server.src), 'runemarks_file': RUNEMARKS_FILE}
 
     def get_entity(self, query: Query) -> Reply:
-        entity = data_store.find_entity(self.warband(query), self.data_type(query), query.get('id', ''))
+        if self.data_type(query, (FIGHTERS, ABILITIES, RUNEMARKS)) == RUNEMARKS:
+            return HTTPStatus.OK, data_store.read_runemark_list(self.server.src)
+        entity = data_store.find_entity(self.folder(query), query['type'], query.get('id', ''))
         if not entity:
             raise NotFound(f"no {query['type']} with _id {query.get('id', '')}")
         return HTTPStatus.OK, entity
 
     def put_entity(self, query: Query) -> Reply:
-        warband, data_type = self.warband(query), self.data_type(query)
-        entity, errors = data_store.merge_edit(self.server.src, warband, data_type, query.get('id', ''), self.body())
+        if self.data_type(query, (FIGHTERS, ABILITIES, RUNEMARKS)) == RUNEMARKS:
+            runemark_list, errors = data_store.merge_runemark_list(self.server.src, self.body())
+            if errors:
+                return HTTPStatus.BAD_REQUEST, {'errors': errors}
+            data_store.write_runemark_list(self.server.src, runemark_list)
+            return HTTPStatus.OK, runemark_list
+        folder, data_type = self.folder(query), query['type']
+        entity, errors = data_store.merge_edit(self.server.src, folder, data_type, query.get('id', ''), self.body())
         if errors:
             return HTTPStatus.BAD_REQUEST, {'errors': errors}
-        data_store.write_entity(warband, data_type, entity)
+        data_store.save_entity(folder.file(data_type), entity)
         return HTTPStatus.OK, entity
 
     def delete_entity(self, query: Query) -> Reply:
-        warband, data_type = self.warband(query), self.data_type(query, (FIGHTERS, ABILITIES))
-        if not data_store.find_entity(warband, data_type, query.get('id', '')):
+        folder, data_type = self.folder(query), self.data_type(query)
+        if not data_store.find_entity(folder, data_type, query.get('id', '')):
             raise NotFound(f"no {data_type} with _id {query.get('id', '')}")
-        data_store.delete_entity(warband.file(data_type), query['id'])
+        data_store.delete_entity(folder.file(data_type), query['id'])
         return HTTPStatus.OK, {'deleted': query['id']}
 
     def new_entity(self, query: Query) -> Reply:
-        warband, data_type = self.warband(query), self.data_type(query, (FIGHTERS, ABILITIES))
-        return HTTPStatus.OK, data_store.new_entity(self.server.src, warband, data_type)
+        self.folder(query)
+        return HTTPStatus.OK, data_store.new_entity(self.server.src, self.data_type(query))
 
     def duplicate(self, query: Query) -> Reply:
-        warband, data_type = self.warband(query), self.data_type(query, (FIGHTERS, ABILITIES))
-        return HTTPStatus.OK, data_store.duplicate_entity(self.server.src, warband, data_type, query.get('id', ''))
+        folder, data_type = self.folder(query), self.data_type(query)
+        return HTTPStatus.OK, data_store.duplicate_entity(self.server.src, folder, data_type, query.get('id', ''))
 
     def create_warband(self, _query: Query) -> Reply:
         body = self.body()
-        warband = data_store.create_warband(self.server.src, str(body.get('grand_alliance', '')),
-                                            str(body.get('name', '')).strip())
-        return HTTPStatus.OK, {'id': warband.folder.relative_to(self.server.src).as_posix()}
+        folder = data_store.create_warband(self.server.src, str(body.get('grand_alliance', '')),
+                                           str(body.get('name', '')).strip())
+        return HTTPStatus.OK, {'id': folder.path.relative_to(self.server.src).as_posix()}
 
-    def delete_warband(self, query: Query) -> Reply:
-        warband = self.warband(query)
-        if not warband.has_faction():
-            raise ValueError(f"{query['warband']} has no faction file")
-        data_store.delete_warband(warband)
-        return HTTPStatus.OK, {'deleted': query['warband']}
+    def delete_folder(self, query: Query) -> Reply:
+        data_store.delete_folder(self.folder(query))
+        return HTTPStatus.OK, {'deleted': query['folder']}
 
     def validate(self, _query: Query) -> Reply:
         try:
             return HTTPStatus.OK, {'errors': validate_data(load_all_data(self.server.src))}
-        except ValueError as e:
+        except (OSError, ValueError) as e:
             return HTTPStatus.OK, {'errors': [str(e)]}
 
 
@@ -234,7 +234,7 @@ ROUTES: dict[tuple[str, str], Callable[[Handler, Query], Reply]] = {
     ('POST', '/api/new'): Handler.new_entity,
     ('POST', '/api/duplicate'): Handler.duplicate,
     ('POST', '/api/warband'): Handler.create_warband,
-    ('DELETE', '/api/warband'): Handler.delete_warband,
+    ('DELETE', '/api/folder'): Handler.delete_folder,
     ('GET', '/api/validate'): Handler.validate,
 }
 

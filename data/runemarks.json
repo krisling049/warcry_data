@@ -1,0 +1,902 @@
+{
+    "factions": [
+        {
+            "name": "Beasts of Chaos",
+            "grand_alliance": "chaos",
+            "bladeborn": false,
+            "heroes_all": false,
+            "subfactions": [
+                {
+                    "name": "Grashrak's Despoilers",
+                    "bladeborn": true,
+                    "heroes_all": false
+                }
+            ]
+        },
+        {
+            "name": "Blades of Khorne: Bloodbound",
+            "grand_alliance": "chaos",
+            "bladeborn": false,
+            "heroes_all": false,
+            "subfactions": [
+                {
+                    "name": "Garrek's Reavers",
+                    "bladeborn": true,
+                    "heroes_all": false
+                },
+                {
+                    "name": "Magore's Fiends",
+                    "bladeborn": true,
+                    "heroes_all": false
+                },
+                {
+                    "name": "Gorechosen of Dromm",
+                    "bladeborn": true,
+                    "heroes_all": false
+                },
+                {
+                    "name": "Kamandora's Blades",
+                    "bladeborn": false,
+                    "heroes_all": false
+                }
+            ]
+        },
+        {
+            "name": "Blades of Khorne: Daemons",
+            "grand_alliance": "chaos",
+            "bladeborn": false,
+            "heroes_all": false,
+            "subfactions": []
+        },
+        {
+            "name": "chaos",
+            "grand_alliance": "chaos",
+            "bladeborn": false,
+            "heroes_all": false,
+            "subfactions": []
+        },
+        {
+            "name": "Chaos Legionnaires",
+            "grand_alliance": "chaos",
+            "bladeborn": false,
+            "heroes_all": false,
+            "subfactions": []
+        },
+        {
+            "name": "Claws of Karanak",
+            "grand_alliance": "chaos",
+            "bladeborn": false,
+            "heroes_all": false,
+            "subfactions": []
+        },
+        {
+            "name": "Corvus Cabal",
+            "grand_alliance": "chaos",
+            "bladeborn": false,
+            "heroes_all": false,
+            "subfactions": []
+        },
+        {
+            "name": "Cypher Lords",
+            "grand_alliance": "chaos",
+            "bladeborn": false,
+            "heroes_all": false,
+            "subfactions": []
+        },
+        {
+            "name": "Darkoath",
+            "grand_alliance": "chaos",
+            "bladeborn": false,
+            "heroes_all": false,
+            "subfactions": [
+                {
+                    "name": "Brand's Oathbound",
+                    "bladeborn": false,
+                    "heroes_all": false
+                }
+            ]
+        },
+        {
+            "name": "Darkoath Savagers",
+            "grand_alliance": "chaos",
+            "bladeborn": false,
+            "heroes_all": false,
+            "subfactions": []
+        },
+        {
+            "name": "Disciples of Tzeentch: Arcanites",
+            "grand_alliance": "chaos",
+            "bladeborn": false,
+            "heroes_all": false,
+            "subfactions": [
+                {
+                    "name": "Eyes of the Nine",
+                    "bladeborn": true,
+                    "heroes_all": false
+                }
+            ]
+        },
+        {
+            "name": "Disciples of Tzeentch: Daemons",
+            "grand_alliance": "chaos",
+            "bladeborn": false,
+            "heroes_all": false,
+            "subfactions": [
+                {
+                    "name": "Ephilim's Pandaemonium",
+                    "bladeborn": true,
+                    "heroes_all": false
+                }
+            ]
+        },
+        {
+            "name": "Hedonites of Slaanesh: Daemons",
+            "grand_alliance": "chaos",
+            "bladeborn": false,
+            "heroes_all": false,
+            "subfactions": [
+                {
+                    "name": "Thricefold Discord",
+                    "bladeborn": true,
+                    "heroes_all": false
+                }
+            ]
+        },
+        {
+            "name": "Hedonites of Slaanesh: Sybarites",
+            "grand_alliance": "chaos",
+            "bladeborn": false,
+            "heroes_all": false,
+            "subfactions": [
+                {
+                    "name": "The Dread Pageant",
+                    "bladeborn": true,
+                    "heroes_all": false
+                }
+            ]
+        },
+        {
+            "name": "Helsmiths of Hashut",
+            "grand_alliance": "chaos",
+            "bladeborn": false,
+            "heroes_all": false,
+            "subfactions": [
+                {
+                    "name": "Blood of the Bull",
+                    "bladeborn": false,
+                    "heroes_all": false
+                }
+            ]
+        },
+        {
+            "name": "Horns of Hashut",
+            "grand_alliance": "chaos",
+            "bladeborn": false,
+            "heroes_all": false,
+            "subfactions": []
+        },
+        {
+            "name": "Iron Golems",
+            "grand_alliance": "chaos",
+            "bladeborn": false,
+            "heroes_all": false,
+            "subfactions": []
+        },
+        {
+            "name": "Jade Obelisk",
+            "grand_alliance": "chaos",
+            "bladeborn": false,
+            "heroes_all": false,
+            "subfactions": []
+        },
+        {
+            "name": "Maggotkin of Nurgle",
+            "grand_alliance": "chaos",
+            "bladeborn": false,
+            "heroes_all": false,
+            "subfactions": [
+                {
+                    "name": "Grandfather's Gardeners",
+                    "bladeborn": false,
+                    "heroes_all": false
+                },
+                {
+                    "name": "The Wurmspat",
+                    "bladeborn": true,
+                    "heroes_all": false
+                }
+            ]
+        },
+        {
+            "name": "Rotmire Creed",
+            "grand_alliance": "chaos",
+            "bladeborn": false,
+            "heroes_all": false,
+            "subfactions": []
+        },
+        {
+            "name": "Scions of the Flame",
+            "grand_alliance": "chaos",
+            "bladeborn": false,
+            "heroes_all": false,
+            "subfactions": []
+        },
+        {
+            "name": "Skaven",
+            "grand_alliance": "chaos",
+            "bladeborn": false,
+            "heroes_all": false,
+            "subfactions": [
+                {
+                    "name": "Spiteclaw's Swarm",
+                    "bladeborn": true,
+                    "heroes_all": false
+                },
+                {
+                    "name": "Skittershank's Clawpack",
+                    "bladeborn": true,
+                    "heroes_all": false
+                },
+                {
+                    "name": "Skabbik's Plaguepack",
+                    "bladeborn": true,
+                    "heroes_all": false
+                },
+                {
+                    "name": "Zikkit's Tunnelpack",
+                    "bladeborn": false,
+                    "heroes_all": false
+                }
+            ]
+        },
+        {
+            "name": "Slaves to Darkness",
+            "grand_alliance": "chaos",
+            "bladeborn": false,
+            "heroes_all": false,
+            "subfactions": [
+                {
+                    "name": "Khagra's Ravagers",
+                    "bladeborn": true,
+                    "heroes_all": false
+                },
+                {
+                    "name": "Godsworn Hunt",
+                    "bladeborn": true,
+                    "heroes_all": false
+                },
+                {
+                    "name": "Gnarlspirit Pack",
+                    "bladeborn": true,
+                    "heroes_all": false
+                }
+            ]
+        },
+        {
+            "name": "Spire Tyrants",
+            "grand_alliance": "chaos",
+            "bladeborn": false,
+            "heroes_all": false,
+            "subfactions": []
+        },
+        {
+            "name": "Splintered Fang",
+            "grand_alliance": "chaos",
+            "bladeborn": false,
+            "heroes_all": false,
+            "subfactions": []
+        },
+        {
+            "name": "Tarantulos Brood",
+            "grand_alliance": "chaos",
+            "bladeborn": false,
+            "heroes_all": false,
+            "subfactions": []
+        },
+        {
+            "name": "The Unmade",
+            "grand_alliance": "chaos",
+            "bladeborn": false,
+            "heroes_all": false,
+            "subfactions": []
+        },
+        {
+            "name": "Untamed Beasts",
+            "grand_alliance": "chaos",
+            "bladeborn": false,
+            "heroes_all": false,
+            "subfactions": []
+        },
+        {
+            "name": "Askurgan Trueblades",
+            "grand_alliance": "death",
+            "bladeborn": false,
+            "heroes_all": false,
+            "subfactions": []
+        },
+        {
+            "name": "death",
+            "grand_alliance": "death",
+            "bladeborn": false,
+            "heroes_all": false,
+            "subfactions": []
+        },
+        {
+            "name": "Flesh-eater Courts",
+            "grand_alliance": "death",
+            "bladeborn": false,
+            "heroes_all": false,
+            "subfactions": [
+                {
+                    "name": "Skinnerkin",
+                    "bladeborn": true,
+                    "heroes_all": false
+                },
+                {
+                    "name": "The Grymwatch",
+                    "bladeborn": true,
+                    "heroes_all": false
+                }
+            ]
+        },
+        {
+            "name": "Nighthaunt",
+            "grand_alliance": "death",
+            "bladeborn": false,
+            "heroes_all": false,
+            "subfactions": [
+                {
+                    "name": "The Headsmen's Curse",
+                    "bladeborn": true,
+                    "heroes_all": false
+                },
+                {
+                    "name": "Thorns of the Briar Queen",
+                    "bladeborn": true,
+                    "heroes_all": false
+                }
+            ]
+        },
+        {
+            "name": "Ossiarch Bonereapers",
+            "grand_alliance": "death",
+            "bladeborn": false,
+            "heroes_all": false,
+            "subfactions": [
+                {
+                    "name": "Kainan's Reapers",
+                    "bladeborn": true,
+                    "heroes_all": false
+                },
+                {
+                    "name": "Thanatek's Tithe",
+                    "bladeborn": false,
+                    "heroes_all": false
+                }
+            ]
+        },
+        {
+            "name": "Pyregheists",
+            "grand_alliance": "death",
+            "bladeborn": false,
+            "heroes_all": false,
+            "subfactions": []
+        },
+        {
+            "name": "Royal Beastflayers",
+            "grand_alliance": "death",
+            "bladeborn": false,
+            "heroes_all": false,
+            "subfactions": []
+        },
+        {
+            "name": "Soulblight Gravelords",
+            "grand_alliance": "death",
+            "bladeborn": false,
+            "heroes_all": false,
+            "subfactions": [
+                {
+                    "name": "Sons of Velmorn",
+                    "bladeborn": true,
+                    "heroes_all": false
+                },
+                {
+                    "name": "The Crimson Court",
+                    "bladeborn": true,
+                    "heroes_all": false
+                },
+                {
+                    "name": "The Exiled Dead",
+                    "bladeborn": true,
+                    "heroes_all": false
+                },
+                {
+                    "name": "The Sepulchral Guard",
+                    "bladeborn": true,
+                    "heroes_all": false
+                },
+                {
+                    "name": "Zondara's Gravebreakers",
+                    "bladeborn": true,
+                    "heroes_all": false
+                },
+                {
+                    "name": "Hollow Blades",
+                    "bladeborn": false,
+                    "heroes_all": false
+                }
+            ]
+        },
+        {
+            "name": "Teratic Cohort",
+            "grand_alliance": "death",
+            "bladeborn": false,
+            "heroes_all": false,
+            "subfactions": []
+        },
+        {
+            "name": "Bonesplitterz",
+            "grand_alliance": "destruction",
+            "bladeborn": false,
+            "heroes_all": false,
+            "subfactions": [
+                {
+                    "name": "Hedkrakka's Madmob",
+                    "bladeborn": true,
+                    "heroes_all": false
+                }
+            ]
+        },
+        {
+            "name": "destruction",
+            "grand_alliance": "destruction",
+            "bladeborn": false,
+            "heroes_all": false,
+            "subfactions": []
+        },
+        {
+            "name": "Gloomspite Gitz",
+            "grand_alliance": "destruction",
+            "bladeborn": false,
+            "heroes_all": false,
+            "subfactions": [
+                {
+                    "name": "Zarbag's Gitz",
+                    "bladeborn": true,
+                    "heroes_all": false
+                },
+                {
+                    "name": "Grinkrak's Looncourt",
+                    "bladeborn": true,
+                    "heroes_all": false
+                },
+                {
+                    "name": "Mollog's Mob",
+                    "bladeborn": true,
+                    "heroes_all": false
+                },
+                {
+                    "name": "Rippa's Snarlfangs",
+                    "bladeborn": true,
+                    "heroes_all": false
+                },
+                {
+                    "name": "Borgit's Beastgrabbaz",
+                    "bladeborn": false,
+                    "heroes_all": false
+                }
+            ]
+        },
+        {
+            "name": "Gorger Mawpack",
+            "grand_alliance": "destruction",
+            "bladeborn": false,
+            "heroes_all": false,
+            "subfactions": []
+        },
+        {
+            "name": "Ironjawz",
+            "grand_alliance": "destruction",
+            "bladeborn": false,
+            "heroes_all": false,
+            "subfactions": [
+                {
+                    "name": "Morgok's Krushas",
+                    "bladeborn": true,
+                    "heroes_all": false
+                },
+                {
+                    "name": "Ironskull's Boyz",
+                    "bladeborn": true,
+                    "heroes_all": false
+                }
+            ]
+        },
+        {
+            "name": "Kruleboyz",
+            "grand_alliance": "destruction",
+            "bladeborn": false,
+            "heroes_all": false,
+            "subfactions": [
+                {
+                    "name": "Daggok's Stab-ladz",
+                    "bladeborn": true,
+                    "heroes_all": false
+                },
+                {
+                    "name": "Da Kunnin' Krew",
+                    "bladeborn": true,
+                    "heroes_all": false
+                }
+            ]
+        },
+        {
+            "name": "Kruleboyz Monsta-killaz",
+            "grand_alliance": "destruction",
+            "bladeborn": false,
+            "heroes_all": false,
+            "subfactions": []
+        },
+        {
+            "name": "Ogor Mawtribes",
+            "grand_alliance": "destruction",
+            "bladeborn": false,
+            "heroes_all": false,
+            "subfactions": [
+                {
+                    "name": "Blackpowder's Buccaneers",
+                    "bladeborn": true,
+                    "heroes_all": false
+                },
+                {
+                    "name": "Hrothgorn's Mantrappers",
+                    "bladeborn": true,
+                    "heroes_all": false
+                }
+            ]
+        },
+        {
+            "name": "Blacktalons",
+            "grand_alliance": "order",
+            "bladeborn": false,
+            "heroes_all": true,
+            "subfactions": []
+        },
+        {
+            "name": "Cities of Sigmar: Castelite Hosts",
+            "grand_alliance": "order",
+            "bladeborn": false,
+            "heroes_all": false,
+            "subfactions": [
+                {
+                    "name": "Brethren of the Bolt",
+                    "bladeborn": true,
+                    "heroes_all": false
+                }
+            ]
+        },
+        {
+            "name": "Cities of Sigmar: Darkling Covens",
+            "grand_alliance": "order",
+            "bladeborn": false,
+            "heroes_all": false,
+            "subfactions": []
+        },
+        {
+            "name": "Cities of Sigmar: Dispossessed",
+            "grand_alliance": "order",
+            "bladeborn": false,
+            "heroes_all": false,
+            "subfactions": []
+        },
+        {
+            "name": "Daughters of Khaine",
+            "grand_alliance": "order",
+            "bladeborn": false,
+            "heroes_all": false,
+            "subfactions": [
+                {
+                    "name": "Morgwaeth's Blade-Coven",
+                    "bladeborn": true,
+                    "heroes_all": false
+                },
+                {
+                    "name": "The Shadeborn",
+                    "bladeborn": true,
+                    "heroes_all": false
+                },
+                {
+                    "name": "Gryselle's Arenai",
+                    "bladeborn": true,
+                    "heroes_all": false
+                },
+                {
+                    "name": "Knives of the Crone",
+                    "bladeborn": false,
+                    "heroes_all": false
+                }
+            ]
+        },
+        {
+            "name": "Hunters of Huanchi",
+            "grand_alliance": "order",
+            "bladeborn": false,
+            "heroes_all": false,
+            "subfactions": []
+        },
+        {
+            "name": "Idoneth Deepkin",
+            "grand_alliance": "order",
+            "bladeborn": false,
+            "heroes_all": false,
+            "subfactions": [
+                {
+                    "name": "Elathain's Soulraid",
+                    "bladeborn": true,
+                    "heroes_all": false
+                },
+                {
+                    "name": "Cyreni's Razors",
+                    "bladeborn": true,
+                    "heroes_all": false
+                }
+            ]
+        },
+        {
+            "name": "Khainite Shadowstalkers",
+            "grand_alliance": "order",
+            "bladeborn": false,
+            "heroes_all": false,
+            "subfactions": []
+        },
+        {
+            "name": "Kharadron Overlords",
+            "grand_alliance": "order",
+            "bladeborn": false,
+            "heroes_all": false,
+            "subfactions": [
+                {
+                    "name": "Thundrik's Profiteers",
+                    "bladeborn": true,
+                    "heroes_all": false
+                }
+            ]
+        },
+        {
+            "name": "Khazalite Holds",
+            "grand_alliance": "order",
+            "bladeborn": false,
+            "heroes_all": false,
+            "subfactions": [
+                {
+                    "name": "The Chosen Axes",
+                    "bladeborn": true,
+                    "heroes_all": false
+                }
+            ]
+        },
+        {
+            "name": "Lumineth Realm-lords",
+            "grand_alliance": "order",
+            "bladeborn": false,
+            "heroes_all": false,
+            "subfactions": [
+                {
+                    "name": "Myari's Purifiers",
+                    "bladeborn": true,
+                    "heroes_all": false
+                },
+                {
+                    "name": "Thyrielle's Zephyrites",
+                    "bladeborn": false,
+                    "heroes_all": false
+                }
+            ]
+        },
+        {
+            "name": "order",
+            "grand_alliance": "order",
+            "bladeborn": false,
+            "heroes_all": false,
+            "subfactions": []
+        },
+        {
+            "name": "Order of Azyr",
+            "grand_alliance": "order",
+            "bladeborn": false,
+            "heroes_all": false,
+            "subfactions": [
+                {
+                    "name": "Hexbane's Hunters",
+                    "bladeborn": true,
+                    "heroes_all": false
+                },
+                {
+                    "name": "Saviours of Cinderfall",
+                    "bladeborn": false,
+                    "heroes_all": false
+                }
+            ]
+        },
+        {
+            "name": "Seraphon",
+            "grand_alliance": "order",
+            "bladeborn": false,
+            "heroes_all": false,
+            "subfactions": [
+                {
+                    "name": "The Starblood Stalkers",
+                    "bladeborn": true,
+                    "heroes_all": false
+                },
+                {
+                    "name": "Jaws of Itzl",
+                    "bladeborn": false,
+                    "heroes_all": false
+                }
+            ]
+        },
+        {
+            "name": "Stormcast Eternals Questor Soulsworn",
+            "grand_alliance": "order",
+            "bladeborn": false,
+            "heroes_all": true,
+            "subfactions": []
+        },
+        {
+            "name": "Stormcast Eternals Ruination Chamber",
+            "grand_alliance": "order",
+            "bladeborn": false,
+            "heroes_all": false,
+            "subfactions": []
+        },
+        {
+            "name": "Stormcast Eternals Sacrosanct Chamber",
+            "grand_alliance": "order",
+            "bladeborn": false,
+            "heroes_all": false,
+            "subfactions": [
+                {
+                    "name": "Stormsire's Cursebreakers",
+                    "bladeborn": true,
+                    "heroes_all": false
+                }
+            ]
+        },
+        {
+            "name": "Stormcast Eternals Thunderstrike Stormcast",
+            "grand_alliance": "order",
+            "bladeborn": false,
+            "heroes_all": false,
+            "subfactions": [
+                {
+                    "name": "Xandire's Truthseekers",
+                    "bladeborn": true,
+                    "heroes_all": false
+                },
+                {
+                    "name": "Domitan's Stormcoven",
+                    "bladeborn": true,
+                    "heroes_all": false
+                },
+                {
+                    "name": "Gladitorium",
+                    "bladeborn": false,
+                    "heroes_all": true
+                }
+            ]
+        },
+        {
+            "name": "Stormcast Eternals Vanguard Auxiliary Chamber",
+            "grand_alliance": "order",
+            "bladeborn": false,
+            "heroes_all": false,
+            "subfactions": [
+                {
+                    "name": "The Farstriders",
+                    "bladeborn": true,
+                    "heroes_all": false
+                },
+                {
+                    "name": "The Emberwatch",
+                    "bladeborn": false,
+                    "heroes_all": false
+                }
+            ]
+        },
+        {
+            "name": "Stormcast Eternals Warrior Chamber",
+            "grand_alliance": "order",
+            "bladeborn": false,
+            "heroes_all": false,
+            "subfactions": [
+                {
+                    "name": "Steelheart's Champions",
+                    "bladeborn": true,
+                    "heroes_all": false
+                }
+            ]
+        },
+        {
+            "name": "Sylvaneth",
+            "grand_alliance": "order",
+            "bladeborn": false,
+            "heroes_all": false,
+            "subfactions": [
+                {
+                    "name": "Ylthari's Guardians",
+                    "bladeborn": true,
+                    "heroes_all": false
+                },
+                {
+                    "name": "Skaeth's Wild Hunt",
+                    "bladeborn": true,
+                    "heroes_all": false
+                },
+                {
+                    "name": "Heralds of Kurnoth",
+                    "bladeborn": false,
+                    "heroes_all": false
+                }
+            ]
+        },
+        {
+            "name": "Twistweald",
+            "grand_alliance": "order",
+            "bladeborn": false,
+            "heroes_all": false,
+            "subfactions": []
+        },
+        {
+            "name": "Vulkyn Flameseekers",
+            "grand_alliance": "order",
+            "bladeborn": false,
+            "heroes_all": false,
+            "subfactions": []
+        },
+        {
+            "name": "Wildercorps Hunters",
+            "grand_alliance": "order",
+            "bladeborn": false,
+            "heroes_all": false,
+            "subfactions": []
+        },
+        {
+            "name": "Ydrilan Riverblades",
+            "grand_alliance": "order",
+            "bladeborn": false,
+            "heroes_all": false,
+            "subfactions": []
+        }
+    ],
+    "other": [
+        "agile",
+        "ally",
+        "beast",
+        "berserker",
+        "brute",
+        "bulwark",
+        "champion",
+        "destroyer",
+        "elite",
+        "ferocious",
+        "fly",
+        "frenzied",
+        "grimmdron",
+        "grombrindal",
+        "hero",
+        "icon-bearer",
+        "kromdron",
+        "minion",
+        "monster",
+        "mount",
+        "mystic",
+        "priest",
+        "scout",
+        "sentience",
+        "terrifying",
+        "thrall",
+        "trapper",
+        "warrior"
+    ]
+}

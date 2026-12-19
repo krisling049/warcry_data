@@ -1,6 +1,8 @@
 from copy import deepcopy
 
 from .abilities import Ability
+from .published import publish_fighter
+from .runemarks import RunemarkList
 
 
 def sort_fighters(data_to_sort: list[dict]) -> list[dict]:
@@ -10,18 +12,14 @@ def sort_fighters(data_to_sort: list[dict]) -> list[dict]:
 
 
 class Fighter:
-    def __init__(self, profile: dict):
-        self.name: str = profile['name']
-        self.warband: str = profile['warband']
-        self.runemarks: list[str] = profile['runemarks']
-        self.declared_subfaction: str = profile['subfaction']
-        # Empty when the fighter belongs to no subfaction of its warband.
-        self.subfaction: str = ''
+    def __init__(self, source: dict, runemark_list: RunemarkList):
+        self.name: str = source['name']
+        self.runemarks: set[str] = set(source['runemarks'])
+        self.published: dict = publish_fighter(source, runemark_list)
         self.abilities: list[Ability] = []
-        self._raw_data: dict = profile
 
     def __repr__(self) -> str:
         return self.name
 
     def as_dict(self) -> dict:
-        return deepcopy(self._raw_data)
+        return deepcopy(self.published)

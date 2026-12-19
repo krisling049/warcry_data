@@ -2,10 +2,7 @@
     {
         "_id": "2925e2c8",
         "name": "Darkoath Chieftain",
-        "warband": "Darkoath",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 4,
         "wounds": 20,
@@ -21,6 +18,7 @@
             }
         ],
         "runemarks": [
+            "Darkoath",
             "hero",
             "ferocious"
         ],
@@ -29,10 +27,7 @@
     {
         "_id": "d84ac50b",
         "name": "Darkoath Warqueen",
-        "warband": "Darkoath",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 5,
         "wounds": 20,
@@ -48,6 +43,7 @@
             }
         ],
         "runemarks": [
+            "Darkoath",
             "hero",
             "bulwark"
         ],
@@ -56,10 +52,7 @@
     {
         "_id": "9fe9a6ef",
         "name": "Darkoath Chieftain on Warsteed",
-        "warband": "Darkoath",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 10,
         "toughness": 3,
         "wounds": 28,
@@ -75,6 +68,7 @@
             }
         ],
         "runemarks": [
+            "Darkoath",
             "hero",
             "mount",
             "ferocious"
@@ -84,10 +78,7 @@
     {
         "_id": "1893ed13",
         "name": "Darkoath Fellrider With Javelin",
-        "warband": "Darkoath",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 10,
         "toughness": 3,
         "wounds": 18,
@@ -112,6 +103,7 @@
             }
         ],
         "runemarks": [
+            "Darkoath",
             "mount",
             "scout"
         ],
@@ -120,10 +112,7 @@
     {
         "_id": "f898a5dd",
         "name": "Marauder Champion",
-        "warband": "Darkoath",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 4,
         "wounds": 18,
@@ -139,6 +128,7 @@
             }
         ],
         "runemarks": [
+            "Darkoath",
             "hero",
             "warrior"
         ],
@@ -147,10 +137,7 @@
     {
         "_id": "3e5c0f6a",
         "name": "Marauder Champion With Spear",
-        "warband": "Darkoath",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 4,
         "wounds": 18,
@@ -166,6 +153,7 @@
             }
         ],
         "runemarks": [
+            "Darkoath",
             "hero",
             "warrior"
         ],
@@ -174,10 +162,7 @@
     {
         "_id": "b0ab3657",
         "name": "Fellrider Champion With Javelin",
-        "warband": "Darkoath",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 10,
         "toughness": 3,
         "wounds": 20,
@@ -202,6 +187,7 @@
             }
         ],
         "runemarks": [
+            "Darkoath",
             "hero",
             "mount",
             "scout"
@@ -211,10 +197,7 @@
     {
         "_id": "4541799a",
         "name": "Darkoath Marauder",
-        "warband": "Darkoath",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 4,
         "wounds": 10,
@@ -230,6 +213,7 @@
             }
         ],
         "runemarks": [
+            "Darkoath",
             "warrior"
         ],
         "points": 70
@@ -237,10 +221,7 @@
     {
         "_id": "071a6d6b",
         "name": "Fellrider Champion With Axe",
-        "warband": "Darkoath",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 10,
         "toughness": 3,
         "wounds": 20,
@@ -256,6 +237,7 @@
             }
         ],
         "runemarks": [
+            "Darkoath",
             "hero",
             "mount",
             "destroyer"
@@ -265,10 +247,7 @@
     {
         "_id": "55db755d",
         "name": "Darkoath Marauder With Spear",
-        "warband": "Darkoath",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 4,
         "wounds": 10,
@@ -284,6 +263,7 @@
             }
         ],
         "runemarks": [
+            "Darkoath",
             "warrior"
         ],
         "points": 70
@@ -291,10 +271,7 @@
     {
         "_id": "bc47956a",
         "name": "Darkoath Fellrider",
-        "warband": "Darkoath",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 10,
         "toughness": 3,
         "wounds": 18,
@@ -310,6 +287,7 @@
             }
         ],
         "runemarks": [
+            "Darkoath",
             "mount",
             "destroyer"
         ],
@@ -318,10 +296,7 @@
     {
         "_id": "77ca7f82",
         "name": "Darkoath Wilderfiend",
-        "warband": "Darkoath",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 6,
         "toughness": 5,
         "wounds": 35,
@@ -337,6 +312,7 @@
             }
         ],
         "runemarks": [
+            "Darkoath",
             "beast"
         ],
         "points": 295
@@ -344,10 +320,7 @@
     {
         "_id": "c01ecd2d",
         "name": "Gunnar Brand",
-        "warband": "Darkoath",
-        "subfaction": "Brand's Oathbound",
         "singleton": true,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 4,
         "wounds": 25,
@@ -363,6 +336,8 @@
             }
         ],
         "runemarks": [
+            "Darkoath",
+            "Brand's Oathbound",
             "hero",
             "berserker"
         ],
@@ -371,10 +346,7 @@
     {
         "_id": "5a7fe109",
         "name": "Singri Brand",
-        "warband": "Darkoath",
-        "subfaction": "Brand's Oathbound",
         "singleton": true,
-        "grand_alliance": "chaos",
         "movement": 10,
         "toughness": 3,
         "wounds": 25,
@@ -399,6 +371,8 @@
             }
         ],
         "runemarks": [
+            "Darkoath",
+            "Brand's Oathbound",
             "mount",
             "agile"
         ],
@@ -407,10 +381,7 @@
     {
         "_id": "0e98c118",
         "name": "Warqueen Tanari",
-        "warband": "Darkoath",
-        "subfaction": "Brand's Oathbound",
         "singleton": true,
-        "grand_alliance": "chaos",
         "movement": 5,
         "toughness": 4,
         "wounds": 25,
@@ -426,6 +397,8 @@
             }
         ],
         "runemarks": [
+            "Darkoath",
+            "Brand's Oathbound",
             "hero",
             "elite"
         ],
@@ -434,10 +407,7 @@
     {
         "_id": "92a54ad7",
         "name": "Broken Nadja",
-        "warband": "Darkoath",
-        "subfaction": "Brand's Oathbound",
         "singleton": true,
-        "grand_alliance": "chaos",
         "movement": 3,
         "toughness": 3,
         "wounds": 15,
@@ -462,6 +432,8 @@
             }
         ],
         "runemarks": [
+            "Darkoath",
+            "Brand's Oathbound",
             "mystic"
         ],
         "points": 95
@@ -469,10 +441,7 @@
     {
         "_id": "aa7bec1d",
         "name": "Dendrel Direbrand",
-        "warband": "Darkoath",
-        "subfaction": "Brand's Oathbound",
         "singleton": true,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 4,
         "wounds": 18,
@@ -488,6 +457,8 @@
             }
         ],
         "runemarks": [
+            "Darkoath",
+            "Brand's Oathbound",
             "brute"
         ],
         "points": 120

@@ -2,10 +2,7 @@
     {
         "_id": "w82oy9ke",
         "name": "Twistroot Warden with Spitespear",
-        "warband": "Twistweald",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 4,
         "toughness": 5,
         "wounds": 12,
@@ -20,16 +17,15 @@
                 "strength": 4
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Twistweald"
+        ],
         "points": 115
     },
     {
         "_id": "yj5dkhz9",
         "name": "Twistroot Revenant with Harvester Blade",
-        "warband": "Twistweald",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 4,
         "toughness": 4,
         "wounds": 12,
@@ -45,6 +41,7 @@
             }
         ],
         "runemarks": [
+            "Twistweald",
             "destroyer"
         ],
         "points": 105
@@ -52,10 +49,7 @@
     {
         "_id": "t6gzalfu",
         "name": "Twistroot Spite-revenant with Briarlash",
-        "warband": "Twistweald",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 4,
         "toughness": 4,
         "wounds": 12,
@@ -71,6 +65,7 @@
             }
         ],
         "runemarks": [
+            "Twistweald",
             "berserker",
             "destroyer"
         ],
@@ -79,10 +74,7 @@
     {
         "_id": "nxy63tdg",
         "name": "Swarmsage",
-        "warband": "Twistweald",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 4,
         "toughness": 4,
         "wounds": 22,
@@ -107,6 +99,7 @@
             }
         ],
         "runemarks": [
+            "Twistweald",
             "berserker",
             "hero"
         ],
@@ -115,10 +108,7 @@
     {
         "_id": "0mn9hope",
         "name": "Twistroot Warden with Guardian Bow",
-        "warband": "Twistweald",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 4,
         "toughness": 4,
         "wounds": 12,
@@ -142,16 +132,15 @@
                 "strength": 4
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Twistweald"
+        ],
         "points": 115
     },
     {
         "_id": "olr4u0n9",
         "name": "Twistroot Dryad",
-        "warband": "Twistweald",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 5,
         "toughness": 4,
         "wounds": 10,
@@ -167,6 +156,7 @@
             }
         ],
         "runemarks": [
+            "Twistweald",
             "destroyer"
         ],
         "points": 100
@@ -174,10 +164,7 @@
     {
         "_id": "0awo336h",
         "name": "Twistroot Warden with Guardian Halberd",
-        "warband": "Twistweald",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 4,
         "toughness": 4,
         "wounds": 12,
@@ -192,7 +179,9 @@
                 "strength": 5
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Twistweald"
+        ],
         "points": 120
     }
 ]

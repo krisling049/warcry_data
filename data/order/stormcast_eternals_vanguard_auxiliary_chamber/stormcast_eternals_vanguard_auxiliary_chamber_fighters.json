@@ -2,10 +2,7 @@
     {
         "_id": "5597b674",
         "name": "Aetherwing",
-        "warband": "Stormcast Eternals Vanguard Auxiliary Chamber",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 12,
         "toughness": 2,
         "wounds": 6,
@@ -21,6 +18,7 @@
             }
         ],
         "runemarks": [
+            "Stormcast Eternals Vanguard Auxiliary Chamber",
             "fly",
             "scout"
         ],
@@ -29,10 +27,7 @@
     {
         "_id": "871dd186",
         "name": "Gryph-Hound",
-        "warband": "Stormcast Eternals Vanguard Auxiliary Chamber",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 6,
         "toughness": 4,
         "wounds": 12,
@@ -48,6 +43,7 @@
             }
         ],
         "runemarks": [
+            "Stormcast Eternals Vanguard Auxiliary Chamber",
             "beast"
         ],
         "points": 90
@@ -55,10 +51,7 @@
     {
         "_id": "17a5c7c3",
         "name": "Vanguard-Hunter",
-        "warband": "Stormcast Eternals Vanguard Auxiliary Chamber",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 5,
         "toughness": 5,
         "wounds": 20,
@@ -82,16 +75,15 @@
                 "strength": 4
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Stormcast Eternals Vanguard Auxiliary Chamber"
+        ],
         "points": 145
     },
     {
         "_id": "798d79b7",
         "name": "Hunter-Prime",
-        "warband": "Stormcast Eternals Vanguard Auxiliary Chamber",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 5,
         "toughness": 5,
         "wounds": 25,
@@ -116,6 +108,7 @@
             }
         ],
         "runemarks": [
+            "Stormcast Eternals Vanguard Auxiliary Chamber",
             "hero"
         ],
         "points": 185
@@ -123,10 +116,7 @@
     {
         "_id": "2ebb6f4b",
         "name": "Vanguard-Raptor with Longstrike Crossbow",
-        "warband": "Stormcast Eternals Vanguard Auxiliary Chamber",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 4,
         "toughness": 5,
         "wounds": 20,
@@ -151,6 +141,7 @@
             }
         ],
         "runemarks": [
+            "Stormcast Eternals Vanguard Auxiliary Chamber",
             "elite"
         ],
         "points": 195
@@ -158,10 +149,7 @@
     {
         "_id": "05435287",
         "name": "Knight-Zephyros",
-        "warband": "Stormcast Eternals Vanguard Auxiliary Chamber",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 5,
         "toughness": 5,
         "wounds": 28,
@@ -186,6 +174,7 @@
             }
         ],
         "runemarks": [
+            "Stormcast Eternals Vanguard Auxiliary Chamber",
             "hero",
             "frenzied"
         ],
@@ -194,10 +183,7 @@
     {
         "_id": "d914df34",
         "name": "Vanguard-Raptor with Hurricane Crossbow",
-        "warband": "Stormcast Eternals Vanguard Auxiliary Chamber",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 4,
         "toughness": 5,
         "wounds": 20,
@@ -222,6 +208,7 @@
             }
         ],
         "runemarks": [
+            "Stormcast Eternals Vanguard Auxiliary Chamber",
             "bulwark"
         ],
         "points": 210
@@ -229,10 +216,7 @@
     {
         "_id": "adcb1309",
         "name": "Vanguard Pallador with Starstrike Javelin",
-        "warband": "Stormcast Eternals Vanguard Auxiliary Chamber",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 10,
         "toughness": 5,
         "wounds": 28,
@@ -257,6 +241,7 @@
             }
         ],
         "runemarks": [
+            "Stormcast Eternals Vanguard Auxiliary Chamber",
             "mount"
         ],
         "points": 220
@@ -264,10 +249,7 @@
     {
         "_id": "34d64078",
         "name": "Raptor-Prime with Longstrike Bow",
-        "warband": "Stormcast Eternals Vanguard Auxiliary Chamber",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 4,
         "toughness": 5,
         "wounds": 25,
@@ -292,6 +274,7 @@
             }
         ],
         "runemarks": [
+            "Stormcast Eternals Vanguard Auxiliary Chamber",
             "hero",
             "elite",
             "scout"
@@ -301,10 +284,7 @@
     {
         "_id": "4bd11d2b",
         "name": "Vanguard Pallador with Shock Hand-Axe",
-        "warband": "Stormcast Eternals Vanguard Auxiliary Chamber",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 10,
         "toughness": 5,
         "wounds": 28,
@@ -329,6 +309,7 @@
             }
         ],
         "runemarks": [
+            "Stormcast Eternals Vanguard Auxiliary Chamber",
             "mount"
         ],
         "points": 230
@@ -336,10 +317,7 @@
     {
         "_id": "ca6d418d",
         "name": "Raptor-Prime with Hurricane Crossbow",
-        "warband": "Stormcast Eternals Vanguard Auxiliary Chamber",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 4,
         "toughness": 5,
         "wounds": 25,
@@ -364,6 +342,7 @@
             }
         ],
         "runemarks": [
+            "Stormcast Eternals Vanguard Auxiliary Chamber",
             "hero",
             "bulwark"
         ],
@@ -372,10 +351,7 @@
     {
         "_id": "15417f0c",
         "name": "Knight-Azyros",
-        "warband": "Stormcast Eternals Vanguard Auxiliary Chamber",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 10,
         "toughness": 5,
         "wounds": 28,
@@ -391,6 +367,7 @@
             }
         ],
         "runemarks": [
+            "Stormcast Eternals Vanguard Auxiliary Chamber",
             "fly",
             "hero",
             "berserker"
@@ -400,10 +377,7 @@
     {
         "_id": "3b0ff9ab",
         "name": "Pallador-Prime with Starstrike Javelin",
-        "warband": "Stormcast Eternals Vanguard Auxiliary Chamber",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 10,
         "toughness": 5,
         "wounds": 32,
@@ -428,6 +402,7 @@
             }
         ],
         "runemarks": [
+            "Stormcast Eternals Vanguard Auxiliary Chamber",
             "hero",
             "mount"
         ],
@@ -436,10 +411,7 @@
     {
         "_id": "6f53fe73",
         "name": "Pallador-Prime with Shock Hand-axe",
-        "warband": "Stormcast Eternals Vanguard Auxiliary Chamber",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 10,
         "toughness": 5,
         "wounds": 32,
@@ -464,6 +436,7 @@
             }
         ],
         "runemarks": [
+            "Stormcast Eternals Vanguard Auxiliary Chamber",
             "hero",
             "mount"
         ],
@@ -472,10 +445,7 @@
     {
         "_id": "5fc20860",
         "name": "Lord-Aquilor",
-        "warband": "Stormcast Eternals Vanguard Auxiliary Chamber",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 10,
         "toughness": 5,
         "wounds": 38,
@@ -500,6 +470,7 @@
             }
         ],
         "runemarks": [
+            "Stormcast Eternals Vanguard Auxiliary Chamber",
             "hero",
             "mount"
         ],
@@ -508,10 +479,7 @@
     {
         "_id": "91a6fdeb",
         "name": "Knight-Venator",
-        "warband": "Stormcast Eternals Vanguard Auxiliary Chamber",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 10,
         "toughness": 5,
         "wounds": 28,
@@ -536,6 +504,7 @@
             }
         ],
         "runemarks": [
+            "Stormcast Eternals Vanguard Auxiliary Chamber",
             "hero",
             "trapper",
             "fly"
@@ -545,10 +514,7 @@
     {
         "_id": "3e007a24",
         "name": "Almeric Eagle-eye",
-        "warband": "Stormcast Eternals Vanguard Auxiliary Chamber",
-        "subfaction": "The Farstriders",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 4,
         "toughness": 5,
         "wounds": 22,
@@ -572,16 +538,16 @@
                 "strength": 4
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Stormcast Eternals Vanguard Auxiliary Chamber",
+            "The Farstriders"
+        ],
         "points": 135
     },
     {
         "_id": "34d09ed8",
         "name": "Elias Swiftblade",
-        "warband": "Stormcast Eternals Vanguard Auxiliary Chamber",
-        "subfaction": "The Farstriders",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 4,
         "toughness": 5,
         "wounds": 22,
@@ -605,16 +571,16 @@
                 "strength": 4
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Stormcast Eternals Vanguard Auxiliary Chamber",
+            "The Farstriders"
+        ],
         "points": 135
     },
     {
         "_id": "0pnm5n5z",
         "name": "Ardorn Flamerunner",
-        "warband": "Stormcast Eternals Vanguard Auxiliary Chamber",
-        "subfaction": "The Emberwatch",
         "singleton": true,
-        "grand_alliance": "order",
         "movement": 4,
         "toughness": 5,
         "wounds": 25,
@@ -639,6 +605,8 @@
             }
         ],
         "runemarks": [
+            "Stormcast Eternals Vanguard Auxiliary Chamber",
+            "The Emberwatch",
             "hero"
         ],
         "points": 190
@@ -646,10 +614,7 @@
     {
         "_id": "fb8xgmfx",
         "name": "Farasa Twice-Risen",
-        "warband": "Stormcast Eternals Vanguard Auxiliary Chamber",
-        "subfaction": "The Emberwatch",
         "singleton": true,
-        "grand_alliance": "order",
         "movement": 4,
         "toughness": 5,
         "wounds": 22,
@@ -674,6 +639,8 @@
             }
         ],
         "runemarks": [
+            "Stormcast Eternals Vanguard Auxiliary Chamber",
+            "The Emberwatch",
             "champion"
         ],
         "points": 155
@@ -681,10 +648,7 @@
     {
         "_id": "q6lx5d3i",
         "name": "Yurik Velzaine",
-        "warband": "Stormcast Eternals Vanguard Auxiliary Chamber",
-        "subfaction": "The Emberwatch",
         "singleton": true,
-        "grand_alliance": "order",
         "movement": 4,
         "toughness": 5,
         "wounds": 20,
@@ -709,6 +673,8 @@
             }
         ],
         "runemarks": [
+            "Stormcast Eternals Vanguard Auxiliary Chamber",
+            "The Emberwatch",
             "destroyer"
         ],
         "points": 190
@@ -716,10 +682,7 @@
     {
         "_id": "68ddfc6b",
         "name": "Sanson Farstrider",
-        "warband": "Stormcast Eternals Vanguard Auxiliary Chamber",
-        "subfaction": "The Farstriders",
         "singleton": false,
-        "grand_alliance": "order",
         "movement": 4,
         "toughness": 5,
         "wounds": 30,
@@ -744,6 +707,8 @@
             }
         ],
         "runemarks": [
+            "Stormcast Eternals Vanguard Auxiliary Chamber",
+            "The Farstriders",
             "hero",
             "warrior"
         ],

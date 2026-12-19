@@ -1,0 +1,85 @@
+{
+	"$schema": "https://json-schema.org/draft/2019-09/schema",
+	"$id": "https://raw.githubusercontent.com/krisling049/warcry_data/main/schemas/source_ability_schema.json",
+	"type": "object",
+	"title": "Source Ability Schema",
+	"description": "An ability in data/. The export adds 'warband' to make the published ability of ability_schema.json.",
+	"required": [
+		"_id",
+		"name",
+		"cost",
+		"description",
+		"runemarks"
+	],
+	"propertyNames": {
+		"description": "The export derives 'warband' from 'runemarks'",
+		"not": {
+			"enum": [
+				"warband"
+			]
+		}
+	},
+	"properties": {
+		"_id": {
+			"type": "string",
+			"description": "A unique ID for this ability: 8 lowercase letters or digits, e.g. the start of a uuid4.",
+			"pattern": "^[0-9a-z]{8}$",
+			"minLength": 8,
+			"maxLength": 8,
+			"examples": [
+				"c0fadcc5"
+			]
+		},
+		"name": {
+			"type": "string",
+			"description": "Name of the ability",
+			"examples": [
+				"Grisly Trophy"
+			]
+		},
+		"cost": {
+			"type": "string",
+			"description": "battletrait, passive, reaction, double, triple or quad",
+			"enum": [
+				"battletrait",
+				"passive",
+				"reaction",
+				"double",
+				"triple",
+				"quad"
+			],
+			"examples": [
+				"double",
+				"reaction"
+			]
+		},
+		"description": {
+			"type": "string",
+			"description": "The rules text from the body of the ability. Ensure all quote marks are escaped correctly."
+		},
+		"runemarks": {
+			"type": "array",
+			"default": [],
+			"description": "Every runemark that a fighter needs to use the ability, by its name in runemarks.json. Include the faction or subfaction runemark of the ability. An ability without one is universal.",
+			"items": {
+				"type": "string",
+				"examples": [
+					"Corvus Cabal",
+					"hero"
+				]
+			}
+		}
+	},
+	"examples": [
+		{
+			"_id": "c3c5056c",
+			"name": "Grisly Trophy",
+			"cost": "triple",
+			"description": "A fighter can only use this ability if an enemy fighter has been taken down by an attack action made by them this activation. Until the end of the battle round, add 1 to the Attacks characteristic of melee attack actions made by visible friendly fighters while they are within 9\" of this fighter.",
+			"runemarks": [
+				"Corvus Cabal",
+				"hero"
+			]
+		}
+	]
+}

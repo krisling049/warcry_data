@@ -2,10 +2,7 @@
     {
         "_id": "2da6c86a",
         "name": "Plains-runner",
-        "warband": "Untamed Beasts",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 5,
         "toughness": 3,
         "wounds": 8,
@@ -20,16 +17,15 @@
                 "strength": 3
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Untamed Beasts"
+        ],
         "points": 55
     },
     {
         "_id": "9499f51a",
         "name": "Preytaker with Fanged Axe",
-        "warband": "Untamed Beasts",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 4,
         "wounds": 10,
@@ -44,16 +40,15 @@
                 "strength": 5
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Untamed Beasts"
+        ],
         "points": 100
     },
     {
         "_id": "783528f3",
         "name": "Preytaker with Sawtooth Blade",
-        "warband": "Untamed Beasts",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 4,
         "wounds": 10,
@@ -68,16 +63,15 @@
                 "strength": 4
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Untamed Beasts"
+        ],
         "points": 100
     },
     {
         "_id": "f68fb029",
         "name": "Beastspeaker",
-        "warband": "Untamed Beasts",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 5,
         "toughness": 4,
         "wounds": 15,
@@ -102,6 +96,7 @@
             }
         ],
         "runemarks": [
+            "Untamed Beasts",
             "agile"
         ],
         "points": 110
@@ -109,10 +104,7 @@
     {
         "_id": "c358c035",
         "name": "First Fang",
-        "warband": "Untamed Beasts",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 4,
         "wounds": 15,
@@ -137,6 +129,7 @@
             }
         ],
         "runemarks": [
+            "Untamed Beasts",
             "brute"
         ],
         "points": 130
@@ -144,10 +137,7 @@
     {
         "_id": "253f889c",
         "name": "Rocktusk Prowler",
-        "warband": "Untamed Beasts",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 8,
         "toughness": 4,
         "wounds": 20,
@@ -163,6 +153,7 @@
             }
         ],
         "runemarks": [
+            "Untamed Beasts",
             "beast"
         ],
         "points": 175
@@ -170,10 +161,7 @@
     {
         "_id": "583af3f6",
         "name": "Heart-Eater",
-        "warband": "Untamed Beasts",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 5,
         "toughness": 4,
         "wounds": 20,
@@ -189,6 +177,7 @@
             }
         ],
         "runemarks": [
+            "Untamed Beasts",
             "hero"
         ],
         "points": 185

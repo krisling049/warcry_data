@@ -9,14 +9,21 @@ const WEAPON_COLUMNS = [
   {key: 'min_range', label: 'Min range', kind: 'int'},
   {key: 'max_range', label: 'Max range', kind: 'int'},
 ];
+const FACTION_COLUMNS = [
+  {key: 'name', label: 'Name', kind: 'text', size: 32},
+  {key: 'grand_alliance', label: 'Grand alliance', kind: 'text', size: 12},
+  {key: 'bladeborn', label: 'Bladeborn', kind: 'bool'},
+  {key: 'heroes_all', label: 'Heroes all', kind: 'bool'},
+];
 const SUBFACTION_COLUMNS = [
-  {key: 'runemark', label: 'Runemark', kind: 'text', size: 32},
+  {key: 'name', label: 'Name', kind: 'text', size: 32},
+  {key: 'faction', label: 'Faction', kind: 'text', size: 32},
   {key: 'bladeborn', label: 'Bladeborn', kind: 'bool'},
   {key: 'heroes_all', label: 'Heroes all', kind: 'bool'},
 ];
 const STATS = ['movement', 'toughness', 'wounds', 'points'];
-const FLAGS = ['bladeborn', 'heroes_all'];
-const FILE_SUFFIXES = {fighters: '_fighters.json', abilities: '_abilities.json', factions: '_faction.json'};
+const FILE_SUFFIXES = {fighters: '_fighters.json', abilities: '_abilities.json'};
+const RUNEMARKS = 'runemarks';
 
 const $ = (id) => document.getElementById(id);
 const treeEl = $('tree');
@@ -24,9 +31,9 @@ const editorEl = $('editor');
 const statusEl = $('status');
 const filterEl = $('filter');
 
-let meta = {grand_alliances: [], ability_costs: [], data: ''};
-let warbands = new Map();
-let contextWarband = '';
+let meta = {grand_alliances: [], ability_costs: [], data: '', runemarks_file: ''};
+let folders = new Map();
+let contextFolder = '';
 let current = null;
 let uid = 0;
 
@@ -87,15 +94,16 @@ function readRunemarks(input) {
   return input.value.split(',').map((r) => r.trim()).filter(Boolean);
 }
 
-function fileLabel(warband, type) {
-  return `${meta.data}/${warband}/${warband.split('/').pop()}${FILE_SUFFIXES[type]}`;
+function fileLabel(folder, type) {
+  if (type === RUNEMARKS) return `${meta.data}/${meta.runemarks_file}`;
+  return `${meta.data}/${folder}/${folder.split('/').pop()}${FILE_SUFFIXES[type]}`;
 }
 
 // ---- Tree
 
 async function loadTree() {
   const tree = await api('GET', '/api/tree');
-  warbands = new Map(tree.warbands.map((w) => [w.id, w]));
+  folders = new Map(tree.folders.map((f) => [f.id, f]));
   renderTree();
   if (tree.problems.length) showMessage('Cannot read all data', tree.problems.join('\n'));
 }
@@ -107,57 +115,56 @@ function details(key, text, open, cls) {
   return node;
 }
 
-function nodeButton(warband, type, id, name, detail, subfaction) {
+function nodeButton(folder, type, id, name, detail, search) {
   const button = el('button', {class: 'node', type: 'button', title: name}, name,
     el('span', {class: 'detail'}, detail ? ` (${detail})` : ''));
-  Object.assign(button.dataset, {warband, type, id, search: `${name}\n${subfaction}`.toLowerCase()});
-  button.addEventListener('click', () => run(() => select(warband, type, id)));
+  Object.assign(button.dataset, {folder, type, id, search: `${name}\n${search}`.toLowerCase()});
+  button.addEventListener('click', () => run(() => select(folder, type, id)));
   return button;
 }
 
 function renderTree() {
   const open = new Set([...treeEl.querySelectorAll('details[open]')].map((d) => d.dataset.key));
   const groups = new Map();
-  treeEl.replaceChildren();
-  for (const w of warbands.values()) {
+  treeEl.replaceChildren(nodeButton('', RUNEMARKS, '', 'Runemark list', meta.runemarks_file, 'runemarks'));
+  for (const f of folders.values()) {
     let parent = treeEl;
-    if (w.group) {
-      if (!groups.has(w.group)) {
-        groups.set(w.group, details(`g:${w.group}`, w.group, open, 'group'));
-        treeEl.append(groups.get(w.group));
+    if (f.group) {
+      if (!groups.has(f.group)) {
+        groups.set(f.group, details(`g:${f.group}`, f.group, open, 'group'));
+        treeEl.append(groups.get(f.group));
       }
-      parent = groups.get(w.group);
+      parent = groups.get(f.group);
     }
-    const warbandEl = details(`w:${w.id}`, w.name, open, 'warband');
-    warbandEl.dataset.id = w.id;
-    warbandEl.dataset.search = `${w.group}\n${w.name}`.toLowerCase();
-    warbandEl.querySelector('summary').addEventListener('click', () => setContext(w.id));
-    if (w.has_faction) warbandEl.append(nodeButton(w.id, 'factions', '', 'Faction', '', ''));
-    for (const [type, items] of Object.entries(w.lists)) {
-      const listEl = details(`l:${w.id}:${type}`, `${labelOf(type)} (${items.length})`, open, 'list');
+    const folderEl = details(`f:${f.id}`, f.name, open, 'folder');
+    folderEl.dataset.id = f.id;
+    folderEl.dataset.search = `${f.group}\n${f.name}`.toLowerCase();
+    folderEl.querySelector('summary').addEventListener('click', () => setContext(f.id));
+    for (const [type, items] of Object.entries(f.lists)) {
+      const listEl = details(`l:${f.id}:${type}`, `${labelOf(type)} (${items.length})`, open, 'list');
       for (const item of items) {
-        listEl.append(nodeButton(w.id, type, item._id, item.name, item.detail, item.subfaction));
+        listEl.append(nodeButton(f.id, type, item._id, item.name, item.detail, item.runemarks));
       }
-      warbandEl.append(listEl);
+      folderEl.append(listEl);
     }
-    parent.append(warbandEl);
+    parent.append(folderEl);
   }
   markSelection();
   applyFilter();
 }
 
-function setContext(warband) {
-  contextWarband = warband;
+function setContext(folder) {
+  contextFolder = folder;
   markSelection();
 }
 
 function markSelection() {
   for (const summary of treeEl.querySelectorAll('summary')) {
-    summary.classList.toggle('context', summary.parentElement.dataset.id === contextWarband);
+    summary.classList.toggle('context', summary.parentElement.dataset.id === contextFolder);
   }
   let selected = null;
   for (const node of treeEl.querySelectorAll('.node')) {
-    const match = current !== null && !current.isNew && node.dataset.warband === current.warband
+    const match = current !== null && !current.isNew && node.dataset.folder === current.folder
       && node.dataset.type === current.type && node.dataset.id === currentId();
     node.classList.toggle('selected', match);
     if (match) selected = node;
@@ -170,24 +177,24 @@ function markSelection() {
 
 function applyFilter() {
   const text = filterEl.value.trim().toLowerCase();
-  for (const warbandEl of treeEl.querySelectorAll('details.warband')) {
-    const warbandHit = !text || warbandEl.dataset.search.includes(text);
+  for (const folderEl of treeEl.querySelectorAll('details.folder')) {
+    const folderHit = !text || folderEl.dataset.search.includes(text);
     let hits = 0;
-    for (const node of warbandEl.querySelectorAll('.node')) {
-      const visible = warbandHit || node.dataset.search.includes(text);
+    for (const node of folderEl.querySelectorAll('.node')) {
+      const visible = folderHit || node.dataset.search.includes(text);
       node.hidden = !visible;
       if (visible) hits++;
     }
-    if (text && !warbandHit) {
-      for (const listEl of warbandEl.querySelectorAll('details.list')) {
+    if (text && !folderHit) {
+      for (const listEl of folderEl.querySelectorAll('details.list')) {
         listEl.open = listEl.querySelector('.node:not([hidden])') !== null;
       }
-      warbandEl.open = hits > 0;
+      folderEl.open = hits > 0;
     }
-    warbandEl.hidden = !warbandHit && hits === 0;
+    folderEl.hidden = !folderHit && hits === 0;
   }
   for (const groupEl of treeEl.querySelectorAll('details.group')) {
-    groupEl.hidden = !groupEl.querySelector('details.warband:not([hidden])');
+    groupEl.hidden = !groupEl.querySelector('details.folder:not([hidden])');
     if (text && !groupEl.hidden) groupEl.open = true;
   }
 }
@@ -269,22 +276,18 @@ function rowTable(columns, items, defaults) {
   };
 }
 
-function fighterForm(fighter, warband) {
+function fighterForm(fighter) {
   const b = formBuilder();
   b.info('ID', fighter._id);
   b.text('Name', 'name', fighter.name);
-  b.info('Warband', fighter.warband);
-  b.info('Grand alliance', fighter.grand_alliance);
-  b.choice('Subfaction', 'subfaction', fighter.subfaction ?? '', ['', ...warband.subfactions]);
   b.checkbox('Singleton', 'singleton', fighter.singleton);
   for (const stat of STATS) b.int(labelOf(stat), stat, fighter[stat]);
-  b.text('Runemarks (comma separated)', 'runemarks', (fighter.runemarks ?? []).join(', '));
+  b.text('Runemarks (comma separated, with faction and subfaction)', 'runemarks', (fighter.runemarks ?? []).join(', '));
   const weapons = b.rows('Weapons', WEAPON_COLUMNS, fighter.weapons ?? [], {min_range: 0});
   return {
     element: b.element,
     read: () => ({
       name: b.inputs.name.value,
-      subfaction: b.inputs.subfaction.value,
       singleton: b.inputs.singleton.checked,
       ...Object.fromEntries(STATS.map((s) => [s, readInt(b.inputs[s], labelOf(s))])),
       weapons: weapons.read(),
@@ -293,19 +296,17 @@ function fighterForm(fighter, warband) {
   };
 }
 
-function abilityForm(ability, warband) {
+function abilityForm(ability) {
   const b = formBuilder();
   b.info('ID', ability._id);
   b.text('Name', 'name', ability.name);
-  b.choice('Warband', 'warband', ability.warband, warband.ability_warbands);
   b.choice('Cost', 'cost', ability.cost, meta.ability_costs);
-  b.text('Runemarks (comma separated)', 'runemarks', (ability.runemarks ?? []).join(', '));
+  b.text('Runemarks (comma separated, with faction or subfaction)', 'runemarks', (ability.runemarks ?? []).join(', '));
   b.textarea('Description', 'description', ability.description);
   return {
     element: b.element,
     read: () => ({
       name: b.inputs.name.value,
-      warband: b.inputs.warband.value,
       cost: b.inputs.cost.value,
       description: b.inputs.description.value,
       runemarks: readRunemarks(b.inputs.runemarks),
@@ -313,25 +314,31 @@ function abilityForm(ability, warband) {
   };
 }
 
-function factionForm(faction) {
+function runemarkListForm(list) {
   const b = formBuilder();
-  b.info('Warband', faction.warband);
-  b.info('Grand alliance', faction.grand_alliance);
-  for (const flag of FLAGS) b.checkbox(labelOf(flag), flag, faction[flag]);
-  const subfactions = b.rows('Subfactions', SUBFACTION_COLUMNS, faction.subfactions ?? [], {});
+  const factions = b.rows('Faction runemarks', FACTION_COLUMNS, list.factions ?? [],
+    {grand_alliance: meta.grand_alliances[0]});
+  const subfactionRows = (list.factions ?? []).flatMap((f) => (f.subfactions ?? []).map((s) => ({...s, faction: f.name})));
+  const subfactions = b.rows('Subfaction runemarks', SUBFACTION_COLUMNS, subfactionRows, {});
+  b.textarea('Other runemarks (comma separated)', 'other', (list.other ?? []).join(', '));
   return {
     element: b.element,
-    read: () => ({
-      ...Object.fromEntries(FLAGS.map((f) => [f, b.inputs[f].checked])),
-      subfactions: subfactions.read(),
-    }),
+    read: () => {
+      const read = factions.read().map((f) => ({...f, subfactions: []}));
+      const byName = new Map(read.map((f) => [f.name, f]));
+      subfactions.read().forEach(({faction, ...subfaction}, i) => {
+        if (!byName.has(faction)) throw new Error(`Subfaction runemarks row ${i + 1}: no faction runemark ${faction}`);
+        byName.get(faction).subfactions.push(subfaction);
+      });
+      return {factions: read, other: readRunemarks(b.inputs.other)};
+    },
   };
 }
 
 // ---- Editor
 
 function currentId() {
-  return current.type === 'factions' ? '' : current.entity._id;
+  return current.type === RUNEMARKS ? '' : current.entity._id;
 }
 
 function snapshot() {
@@ -347,29 +354,30 @@ function confirmDiscard() {
   return !isDirty() || window.confirm('Discard the unsaved changes?');
 }
 
-function show(warband, type, entity, isNew) {
-  const summary = warbands.get(warband);
-  const form = type === 'fighters' ? fighterForm(entity, summary)
-    : type === 'abilities' ? abilityForm(entity, summary)
-      : factionForm(entity);
+function show(folder, type, entity, isNew) {
+  const form = type === 'fighters' ? fighterForm(entity)
+    : type === 'abilities' ? abilityForm(entity)
+      : runemarkListForm(entity);
   editorEl.replaceChildren(...(isNew ? [el('span', {class: 'badge'}, 'New - not saved')] : []), form.element);
-  current = {warband, type, entity, isNew, read: form.read, baseline: snapshot()};
-  history.replaceState(null, '', isNew ? location.pathname : `#${warband}/${type}/${currentId()}`);
-  statusEl.textContent = `${isNew ? 'NEW - ' : ''}${fileLabel(warband, type)}`;
-  setContext(warband);
+  current = {folder, type, entity, isNew, read: form.read, baseline: snapshot()};
+  const hash = type === RUNEMARKS ? `#${RUNEMARKS}` : `#${folder}/${type}/${currentId()}`;
+  history.replaceState(null, '', isNew ? location.pathname : hash);
+  statusEl.textContent = `${isNew ? 'NEW - ' : ''}${fileLabel(folder, type)}`;
+  if (folder) setContext(folder);
+  else markSelection();
 }
 
 function clearEditor() {
   current = null;
-  editorEl.replaceChildren(el('p', {class: 'hint'}, 'Select a faction, fighter or ability.'));
+  editorEl.replaceChildren(el('p', {class: 'hint'}, 'Select the runemark list, a fighter or an ability.'));
   history.replaceState(null, '', location.pathname);
   markSelection();
 }
 
-async function select(warband, type, id) {
-  if (current && current.warband === warband && current.type === type && currentId() === id) return;
+async function select(folder, type, id) {
+  if (current && current.folder === folder && current.type === type && currentId() === id) return;
   if (!confirmDiscard()) return;
-  show(warband, type, await api('GET', '/api/entity', {warband, type, id}), false);
+  show(folder, type, await api('GET', '/api/entity', {folder, type, id}), false);
 }
 
 // ---- Actions
@@ -383,40 +391,40 @@ async function save() {
     showMessage('Cannot save', error.message);
     return;
   }
-  const {warband, type} = current;
-  const saved = await api('PUT', '/api/entity', {warband, type, id: currentId()}, edited);
-  show(warband, type, saved, false);
+  const {folder, type} = current;
+  const saved = await api('PUT', '/api/entity', {folder, type, id: currentId()}, edited);
+  show(folder, type, saved, false);
   await loadTree();
-  statusEl.textContent = `Saved ${fileLabel(warband, type)}`;
+  statusEl.textContent = `Saved ${fileLabel(folder, type)}`;
 }
 
 async function newEntity(type) {
-  if (!contextWarband) {
-    showMessage(`New ${type}`, 'Select a warband first.');
+  if (!contextFolder) {
+    showMessage(`New ${type}`, 'Select a folder first.');
     return;
   }
   if (!confirmDiscard()) return;
-  show(contextWarband, type, await api('POST', '/api/new', {warband: contextWarband, type}), true);
+  show(contextFolder, type, await api('POST', '/api/new', {folder: contextFolder, type}), true);
 }
 
 async function duplicate() {
-  if (!current || current.type === 'factions' || current.isNew) {
+  if (!current || current.type === RUNEMARKS || current.isNew) {
     showMessage('Duplicate', 'Select a saved fighter or ability.');
     return;
   }
   if (!confirmDiscard()) return;
-  const {warband, type} = current;
-  show(warband, type, await api('POST', '/api/duplicate', {warband, type, id: currentId()}), false);
+  const {folder, type} = current;
+  show(folder, type, await api('POST', '/api/duplicate', {folder, type, id: currentId()}), false);
   await loadTree();
 }
 
 async function deleteEntity() {
-  if (!current || current.type === 'factions') {
+  if (!current || current.type === RUNEMARKS) {
     showMessage('Delete', 'Select a fighter or ability.');
     return;
   }
   if (!window.confirm(`Delete ${current.entity.name || 'this new item'}?`)) return;
-  if (!current.isNew) await api('DELETE', '/api/entity', {warband: current.warband, type: current.type, id: currentId()});
+  if (!current.isNew) await api('DELETE', '/api/entity', {folder: current.folder, type: current.type, id: currentId()});
   clearEditor();
   await loadTree();
 }
@@ -426,7 +434,7 @@ function newWarband() {
   const dialog = $('warband-dialog');
   const fields = dialog.querySelector('form').elements;
   fields.grand_alliance.replaceChildren(...meta.grand_alliances.map((a) => el('option', {value: a}, a)));
-  const group = warbands.get(contextWarband)?.group;
+  const group = folders.get(contextFolder)?.group;
   if (meta.grand_alliances.includes(group)) fields.grand_alliance.value = group;
   fields.warband_name.value = '';
   dialog.showModal();
@@ -438,19 +446,20 @@ async function createWarband() {
     {grand_alliance: fields.grand_alliance.value, name: fields.warband_name.value});
   current = null;
   await loadTree();
-  await select(created.id, 'factions', '');
+  await select('', RUNEMARKS, '');
+  setContext(created.id);
 }
 
-async function deleteWarband() {
-  const warband = warbands.get(contextWarband);
-  if (!warband || !warband.has_faction) {
-    showMessage('Delete warband', 'Select a warband first.');
+async function deleteFolder() {
+  const folder = folders.get(contextFolder);
+  if (!folder) {
+    showMessage('Delete folder', 'Select a folder first.');
     return;
   }
-  if (!window.confirm(`Delete ${warband.name} and every file in ${warband.id}?`)) return;
-  await api('DELETE', '/api/warband', {warband: warband.id});
-  if (current && current.warband === warband.id) clearEditor();
-  contextWarband = '';
+  if (!window.confirm(`Delete the fighters and abilities files in ${folder.id}? The runemark list does not change.`)) return;
+  await api('DELETE', '/api/folder', {folder: folder.id});
+  if (current && current.folder === folder.id) clearEditor();
+  contextFolder = '';
   await loadTree();
 }
 
@@ -465,7 +474,7 @@ async function reload() {
   const previous = current && !current.isNew ? {...current, id: currentId()} : null;
   clearEditor();
   await loadTree();
-  if (previous) await select(previous.warband, previous.type, previous.id).catch(() => clearEditor());
+  if (previous) await select(previous.folder, previous.type, previous.id).catch(() => clearEditor());
 }
 
 // ---- Start
@@ -476,7 +485,7 @@ $('new-ability').addEventListener('click', () => run(() => newEntity('abilities'
 $('duplicate').addEventListener('click', () => run(duplicate));
 $('delete').addEventListener('click', () => run(deleteEntity));
 $('new-warband').addEventListener('click', newWarband);
-$('delete-warband').addEventListener('click', () => run(deleteWarband));
+$('delete-folder').addEventListener('click', () => run(deleteFolder));
 $('validate').addEventListener('click', () => run(validateAll));
 $('reload').addEventListener('click', () => run(reload));
 filterEl.addEventListener('input', applyFilter);
@@ -494,14 +503,17 @@ window.addEventListener('beforeunload', (event) => {
 });
 
 run(async () => {
-  const parts = location.hash.slice(1).split('/');
+  const hash = location.hash.slice(1);
+  const parts = hash.split('/');
   meta = await api('GET', '/api/meta');
   document.title = `Warcry data editor - ${meta.data}`;
   clearEditor();
   await loadTree();
-  if (parts.length >= 3) {
+  if (hash === RUNEMARKS) {
+    await select('', RUNEMARKS, '');
+  } else if (parts.length >= 3) {
     const id = parts.pop();
     const type = parts.pop();
-    if (warbands.has(parts.join('/'))) await select(parts.join('/'), type, id);
+    if (folders.has(parts.join('/'))) await select(parts.join('/'), type, id);
   }
 });

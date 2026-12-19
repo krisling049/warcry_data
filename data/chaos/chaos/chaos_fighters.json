@@ -2,10 +2,7 @@
     {
         "_id": "5c13b735",
         "name": "Chaos Warhound",
-        "warband": "chaos",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 8,
         "toughness": 3,
         "wounds": 10,
@@ -21,6 +18,7 @@
             }
         ],
         "runemarks": [
+            "chaos",
             "thrall",
             "scout",
             "beast"
@@ -30,10 +28,7 @@
     {
         "_id": "42cd09a1",
         "name": "Raptoryx",
-        "warband": "chaos",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 5,
         "toughness": 4,
         "wounds": 12,
@@ -49,6 +44,7 @@
             }
         ],
         "runemarks": [
+            "chaos",
             "thrall",
             "beast",
             "berserker"
@@ -58,10 +54,7 @@
     {
         "_id": "4c982c53",
         "name": "Fury",
-        "warband": "chaos",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 8,
         "toughness": 3,
         "wounds": 8,
@@ -77,6 +70,7 @@
             }
         ],
         "runemarks": [
+            "chaos",
             "fly",
             "thrall",
             "sentience"
@@ -86,10 +80,7 @@
     {
         "_id": "3062e7a9",
         "name": "Chaos Spawn",
-        "warband": "chaos",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 5,
         "toughness": 4,
         "wounds": 30,
@@ -105,6 +96,7 @@
             }
         ],
         "runemarks": [
+            "chaos",
             "thrall",
             "agile",
             "beast"
@@ -114,10 +106,7 @@
     {
         "_id": "ee042882",
         "name": "Razorgor",
-        "warband": "chaos",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 8,
         "toughness": 4,
         "wounds": 25,
@@ -133,6 +122,7 @@
             }
         ],
         "runemarks": [
+            "chaos",
             "thrall",
             "beast",
             "ferocious"
@@ -142,10 +132,7 @@
     {
         "_id": "0014b0b1",
         "name": "Fomoroid Crusher",
-        "warband": "chaos",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 5,
         "toughness": 6,
         "wounds": 35,
@@ -161,6 +148,7 @@
             }
         ],
         "runemarks": [
+            "chaos",
             "ally",
             "destroyer"
         ],
@@ -169,10 +157,7 @@
     {
         "_id": "10fcdb0b",
         "name": "Mindstealer Sphiranx",
-        "warband": "chaos",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 8,
         "toughness": 5,
         "wounds": 30,
@@ -188,6 +173,7 @@
             }
         ],
         "runemarks": [
+            "chaos",
             "ally",
             "mystic"
         ],
@@ -196,10 +182,7 @@
     {
         "_id": "f2e9c403",
         "name": "Ogroid Myrmidon",
-        "warband": "chaos",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 5,
         "toughness": 6,
         "wounds": 30,
@@ -215,6 +198,7 @@
             }
         ],
         "runemarks": [
+            "chaos",
             "ally",
             "champion"
         ],
@@ -223,10 +207,7 @@
     {
         "_id": "2137fdcf",
         "name": "Centaurion Marshal",
-        "warband": "chaos",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 10,
         "toughness": 5,
         "wounds": 35,
@@ -251,6 +232,7 @@
             }
         ],
         "runemarks": [
+            "chaos",
             "ally",
             "icon-bearer",
             "mount"
@@ -260,10 +242,7 @@
     {
         "_id": "d695c03d",
         "name": "Cygor",
-        "warband": "chaos",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 6,
         "toughness": 4,
         "wounds": 50,
@@ -279,6 +258,7 @@
             }
         ],
         "runemarks": [
+            "chaos",
             "monster",
             "terrifying"
         ],
@@ -287,10 +267,7 @@
     {
         "_id": "23768752",
         "name": "Chaos Gargant",
-        "warband": "chaos",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 6,
         "toughness": 4,
         "wounds": 45,
@@ -306,6 +283,7 @@
             }
         ],
         "runemarks": [
+            "chaos",
             "monster",
             "brute"
         ],
@@ -314,10 +292,7 @@
     {
         "_id": "858b966f",
         "name": "Mutalith Vortex Beast",
-        "warband": "chaos",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 8,
         "toughness": 4,
         "wounds": 50,
@@ -333,6 +308,7 @@
             }
         ],
         "runemarks": [
+            "chaos",
             "monster",
             "trapper"
         ],
@@ -341,10 +317,7 @@
     {
         "_id": "6d84da35",
         "name": "Ghorgon",
-        "warband": "chaos",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 6,
         "toughness": 4,
         "wounds": 50,
@@ -360,6 +333,7 @@
             }
         ],
         "runemarks": [
+            "chaos",
             "monster",
             "frenzied"
         ],
@@ -368,10 +342,7 @@
     {
         "_id": "718e4ffe",
         "name": "Hell Pit Abomination",
-        "warband": "chaos",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 6,
         "toughness": 4,
         "wounds": 55,
@@ -387,6 +358,7 @@
             }
         ],
         "runemarks": [
+            "chaos",
             "monster",
             "minion"
         ],
@@ -395,10 +367,7 @@
     {
         "_id": "c01737a3",
         "name": "Slaughterbrute",
-        "warband": "chaos",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 8,
         "toughness": 4,
         "wounds": 50,
@@ -414,6 +383,7 @@
             }
         ],
         "runemarks": [
+            "chaos",
             "monster",
             "elite"
         ],
@@ -422,10 +392,7 @@
     {
         "_id": "4ddf17fb",
         "name": "Chimera",
-        "warband": "chaos",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 12,
         "toughness": 4,
         "wounds": 45,
@@ -441,6 +408,7 @@
             }
         ],
         "runemarks": [
+            "chaos",
             "fly",
             "monster",
             "bulwark"

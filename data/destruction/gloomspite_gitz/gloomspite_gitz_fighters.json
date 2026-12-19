@@ -2,10 +2,7 @@
     {
         "_id": "2ae1f047",
         "name": "Squig Herder",
-        "warband": "Gloomspite Gitz",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 4,
         "toughness": 3,
         "wounds": 6,
@@ -21,6 +18,7 @@
             }
         ],
         "runemarks": [
+            "Gloomspite Gitz",
             "agile"
         ],
         "points": 50
@@ -28,10 +26,7 @@
     {
         "_id": "62a28eb9",
         "name": "Stabba with Barbed Net",
-        "warband": "Gloomspite Gitz",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 4,
         "toughness": 3,
         "wounds": 6,
@@ -47,6 +42,7 @@
             }
         ],
         "runemarks": [
+            "Gloomspite Gitz",
             "trapper"
         ],
         "points": 50
@@ -54,10 +50,7 @@
     {
         "_id": "c6ca17ad",
         "name": "Stabba with Pokin' Spear and Moon Shield",
-        "warband": "Gloomspite Gitz",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 4,
         "toughness": 4,
         "wounds": 6,
@@ -72,16 +65,15 @@
                 "strength": 2
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Gloomspite Gitz"
+        ],
         "points": 50
     },
     {
         "_id": "3e1236e8",
         "name": "Stabba with Stabba and Moon Shield",
-        "warband": "Gloomspite Gitz",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 4,
         "toughness": 4,
         "wounds": 6,
@@ -96,16 +88,15 @@
                 "strength": 2
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Gloomspite Gitz"
+        ],
         "points": 50
     },
     {
         "_id": "0b7a7d3c",
         "name": "Sneaky Snuffler",
-        "warband": "Gloomspite Gitz",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 4,
         "toughness": 3,
         "wounds": 12,
@@ -120,16 +111,15 @@
                 "strength": 2
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Gloomspite Gitz"
+        ],
         "points": 65
     },
     {
         "_id": "deeef752",
         "name": "Boggleye",
-        "warband": "Gloomspite Gitz",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 4,
         "toughness": 3,
         "wounds": 12,
@@ -145,6 +135,7 @@
             }
         ],
         "runemarks": [
+            "Gloomspite Gitz",
             "ally",
             "berserker"
         ],
@@ -153,10 +144,7 @@
     {
         "_id": "90fd9264",
         "name": "Brewgit",
-        "warband": "Gloomspite Gitz",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 4,
         "toughness": 3,
         "wounds": 12,
@@ -172,6 +160,7 @@
             }
         ],
         "runemarks": [
+            "Gloomspite Gitz",
             "ally",
             "bulwark"
         ],
@@ -180,10 +169,7 @@
     {
         "_id": "f8991498",
         "name": "Shoota",
-        "warband": "Gloomspite Gitz",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 4,
         "toughness": 3,
         "wounds": 6,
@@ -207,16 +193,15 @@
                 "strength": 3
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Gloomspite Gitz"
+        ],
         "points": 60
     },
     {
         "_id": "36434f81",
         "name": "Spiker",
-        "warband": "Gloomspite Gitz",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 4,
         "toughness": 3,
         "wounds": 12,
@@ -232,6 +217,7 @@
             }
         ],
         "runemarks": [
+            "Gloomspite Gitz",
             "ally",
             "sentience"
         ],
@@ -240,10 +226,7 @@
     {
         "_id": "9fe09a30",
         "name": "Cave Squig",
-        "warband": "Gloomspite Gitz",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 4,
         "toughness": 4,
         "wounds": 10,
@@ -259,6 +242,7 @@
             }
         ],
         "runemarks": [
+            "Gloomspite Gitz",
             "beast"
         ],
         "points": 75
@@ -266,10 +250,7 @@
     {
         "_id": "f97d9e55",
         "name": "Shroomancer",
-        "warband": "Gloomspite Gitz",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 4,
         "toughness": 3,
         "wounds": 16,
@@ -285,6 +266,7 @@
             }
         ],
         "runemarks": [
+            "Gloomspite Gitz",
             "ally",
             "frenzied"
         ],
@@ -293,10 +275,7 @@
     {
         "_id": "065fb829",
         "name": "Scaremonger",
-        "warband": "Gloomspite Gitz",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 4,
         "toughness": 3,
         "wounds": 16,
@@ -312,6 +291,7 @@
             }
         ],
         "runemarks": [
+            "Gloomspite Gitz",
             "ally",
             "terrifying"
         ],
@@ -320,10 +300,7 @@
     {
         "_id": "6e3049bf",
         "name": "Sporesplatta Fanatic",
-        "warband": "Gloomspite Gitz",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 5,
         "toughness": 4,
         "wounds": 6,
@@ -339,6 +316,7 @@
             }
         ],
         "runemarks": [
+            "Gloomspite Gitz",
             "elite",
             "scout"
         ],
@@ -347,10 +325,7 @@
     {
         "_id": "bc47abdc",
         "name": "Moonclan Boss",
-        "warband": "Gloomspite Gitz",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 4,
         "toughness": 4,
         "wounds": 12,
@@ -366,6 +341,7 @@
             }
         ],
         "runemarks": [
+            "Gloomspite Gitz",
             "hero"
         ],
         "points": 100
@@ -373,10 +349,7 @@
     {
         "_id": "058bed50",
         "name": "Loonsmasha Fanatic",
-        "warband": "Gloomspite Gitz",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 5,
         "toughness": 5,
         "wounds": 6,
@@ -392,6 +365,7 @@
             }
         ],
         "runemarks": [
+            "Gloomspite Gitz",
             "elite"
         ],
         "points": 100
@@ -399,10 +373,7 @@
     {
         "_id": "2bf8f664",
         "name": "Fungoid Cave-Shaman",
-        "warband": "Gloomspite Gitz",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 4,
         "toughness": 3,
         "wounds": 16,
@@ -427,6 +398,7 @@
             }
         ],
         "runemarks": [
+            "Gloomspite Gitz",
             "hero",
             "mystic"
         ],
@@ -435,10 +407,7 @@
     {
         "_id": "5ee7cd6d",
         "name": "Webspinner Shaman",
-        "warband": "Gloomspite Gitz",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 4,
         "toughness": 3,
         "wounds": 16,
@@ -463,6 +432,7 @@
             }
         ],
         "runemarks": [
+            "Gloomspite Gitz",
             "hero",
             "priest"
         ],
@@ -471,10 +441,7 @@
     {
         "_id": "55d50942",
         "name": "Loonboss",
-        "warband": "Gloomspite Gitz",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 4,
         "toughness": 4,
         "wounds": 16,
@@ -490,6 +457,7 @@
             }
         ],
         "runemarks": [
+            "Gloomspite Gitz",
             "hero",
             "champion"
         ],
@@ -498,10 +466,7 @@
     {
         "_id": "4bd7d1ce",
         "name": "Spider Rider",
-        "warband": "Gloomspite Gitz",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 10,
         "toughness": 4,
         "wounds": 15,
@@ -526,6 +491,7 @@
             }
         ],
         "runemarks": [
+            "Gloomspite Gitz",
             "destroyer"
         ],
         "points": 145
@@ -533,10 +499,7 @@
     {
         "_id": "16a08cca",
         "name": "Spider Rider Boss",
-        "warband": "Gloomspite Gitz",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 10,
         "toughness": 4,
         "wounds": 20,
@@ -561,6 +524,7 @@
             }
         ],
         "runemarks": [
+            "Gloomspite Gitz",
             "hero",
             "destroyer"
         ],
@@ -569,10 +533,7 @@
     {
         "_id": "16d85e5e",
         "name": "Boingrot Bounder",
-        "warband": "Gloomspite Gitz",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 8,
         "toughness": 5,
         "wounds": 15,
@@ -588,6 +549,7 @@
             }
         ],
         "runemarks": [
+            "Gloomspite Gitz",
             "elite",
             "fly"
         ],
@@ -596,10 +558,7 @@
     {
         "_id": "f0e68c6e",
         "name": "Squig Hopper",
-        "warband": "Gloomspite Gitz",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 10,
         "toughness": 4,
         "wounds": 15,
@@ -615,6 +574,7 @@
             }
         ],
         "runemarks": [
+            "Gloomspite Gitz",
             "elite",
             "fly"
         ],
@@ -623,10 +583,7 @@
     {
         "_id": "8094293b",
         "name": "Bounder Boss",
-        "warband": "Gloomspite Gitz",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 8,
         "toughness": 5,
         "wounds": 20,
@@ -642,6 +599,7 @@
             }
         ],
         "runemarks": [
+            "Gloomspite Gitz",
             "fly",
             "hero",
             "elite"
@@ -651,10 +609,7 @@
     {
         "_id": "8ab3d86a",
         "name": "Scuttleboss",
-        "warband": "Gloomspite Gitz",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 10,
         "toughness": 4,
         "wounds": 26,
@@ -670,6 +625,7 @@
             }
         ],
         "runemarks": [
+            "Gloomspite Gitz",
             "hero",
             "destroyer"
         ],
@@ -678,10 +634,7 @@
     {
         "_id": "6aff7fa3",
         "name": "Squig Hopper Boss",
-        "warband": "Gloomspite Gitz",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 10,
         "toughness": 4,
         "wounds": 20,
@@ -697,6 +650,7 @@
             }
         ],
         "runemarks": [
+            "Gloomspite Gitz",
             "fly",
             "hero",
             "elite"
@@ -706,10 +660,7 @@
     {
         "_id": "e08454b0",
         "name": "Loonboss on Giant Cave Squig",
-        "warband": "Gloomspite Gitz",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 8,
         "toughness": 5,
         "wounds": 26,
@@ -725,6 +676,7 @@
             }
         ],
         "runemarks": [
+            "Gloomspite Gitz",
             "fly",
             "hero",
             "elite"
@@ -734,10 +686,7 @@
     {
         "_id": "1565a04c",
         "name": "Rabble-Rowza",
-        "warband": "Gloomspite Gitz",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 4,
         "toughness": 4,
         "wounds": 16,
@@ -753,6 +702,7 @@
             }
         ],
         "runemarks": [
+            "Gloomspite Gitz",
             "hero",
             "sentience"
         ],
@@ -761,10 +711,7 @@
     {
         "_id": "9dd13a32",
         "name": "Squigboss with Gnasha-Squig",
-        "warband": "Gloomspite Gitz",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 4,
         "toughness": 3,
         "wounds": 16,
@@ -780,6 +727,7 @@
             }
         ],
         "runemarks": [
+            "Gloomspite Gitz",
             "hero",
             "brute"
         ],
@@ -788,10 +736,7 @@
     {
         "_id": "7cc958a6",
         "name": "Snarlfang Rider Gitboss",
-        "warband": "Gloomspite Gitz",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 10,
         "toughness": 4,
         "wounds": 20,
@@ -816,6 +761,7 @@
             }
         ],
         "runemarks": [
+            "Gloomspite Gitz",
             "hero",
             "scout",
             "mount"
@@ -825,10 +771,7 @@
     {
         "_id": "a12b0b25",
         "name": "Snarlfang Rider",
-        "warband": "Gloomspite Gitz",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 10,
         "toughness": 4,
         "wounds": 15,
@@ -853,6 +796,7 @@
             }
         ],
         "runemarks": [
+            "Gloomspite Gitz",
             "scout",
             "mount"
         ],
@@ -861,10 +805,7 @@
     {
         "_id": "3050f851",
         "name": "Moonface Naggz",
-        "warband": "Gloomspite Gitz",
-        "subfaction": "Grinkrak's Looncourt",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 4,
         "toughness": 4,
         "wounds": 6,
@@ -879,16 +820,16 @@
                 "strength": 2
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Gloomspite Gitz",
+            "Grinkrak's Looncourt"
+        ],
         "points": 60
     },
     {
         "_id": "63a80e3a",
         "name": "Pointy Burk",
-        "warband": "Gloomspite Gitz",
-        "subfaction": "Grinkrak's Looncourt",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 4,
         "toughness": 4,
         "wounds": 6,
@@ -903,16 +844,16 @@
                 "strength": 2
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Gloomspite Gitz",
+            "Grinkrak's Looncourt"
+        ],
         "points": 60
     },
     {
         "_id": "0fb5dce6",
         "name": "Snorbo da Spore",
-        "warband": "Gloomspite Gitz",
-        "subfaction": "Grinkrak's Looncourt",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 4,
         "toughness": 4,
         "wounds": 6,
@@ -937,6 +878,8 @@
             }
         ],
         "runemarks": [
+            "Gloomspite Gitz",
+            "Grinkrak's Looncourt",
             "icon-bearer"
         ],
         "points": 70
@@ -944,10 +887,7 @@
     {
         "_id": "f9b49756",
         "name": "Pokin' Snark",
-        "warband": "Gloomspite Gitz",
-        "subfaction": "Grinkrak's Looncourt",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 4,
         "toughness": 4,
         "wounds": 8,
@@ -962,16 +902,16 @@
                 "strength": 4
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Gloomspite Gitz",
+            "Grinkrak's Looncourt"
+        ],
         "points": 100
     },
     {
         "_id": "c0957f12",
         "name": "Skolko and Pronk",
-        "warband": "Gloomspite Gitz",
-        "subfaction": "Grinkrak's Looncourt",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 3,
         "toughness": 4,
         "wounds": 12,
@@ -995,16 +935,16 @@
                 "strength": 4
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Gloomspite Gitz",
+            "Grinkrak's Looncourt"
+        ],
         "points": 115
     },
     {
         "_id": "3dae13ee",
         "name": "Grinkrak the Great",
-        "warband": "Gloomspite Gitz",
-        "subfaction": "Grinkrak's Looncourt",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 4,
         "toughness": 4,
         "wounds": 16,
@@ -1020,6 +960,8 @@
             }
         ],
         "runemarks": [
+            "Gloomspite Gitz",
+            "Grinkrak's Looncourt",
             "hero",
             "champion"
         ],
@@ -1028,10 +970,7 @@
     {
         "_id": "e775a7b2",
         "name": "Grib Da Wonky Lance",
-        "warband": "Gloomspite Gitz",
-        "subfaction": "Grinkrak's Looncourt",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 8,
         "toughness": 5,
         "wounds": 15,
@@ -1047,6 +986,8 @@
             }
         ],
         "runemarks": [
+            "Gloomspite Gitz",
+            "Grinkrak's Looncourt",
             "fly",
             "elite"
         ],
@@ -1055,10 +996,7 @@
     {
         "_id": "5a30c245",
         "name": "Bat Squig",
-        "warband": "Gloomspite Gitz",
-        "subfaction": "Mollog's Mob",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 6,
         "toughness": 4,
         "wounds": 16,
@@ -1074,6 +1012,8 @@
             }
         ],
         "runemarks": [
+            "Gloomspite Gitz",
+            "Mollog's Mob",
             "beast",
             "fly"
         ],
@@ -1082,10 +1022,7 @@
     {
         "_id": "0944de05",
         "name": "Mollog the Mighty",
-        "warband": "Gloomspite Gitz",
-        "subfaction": "Mollog's Mob",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 4,
         "toughness": 5,
         "wounds": 35,
@@ -1101,6 +1038,8 @@
             }
         ],
         "runemarks": [
+            "Gloomspite Gitz",
+            "Mollog's Mob",
             "hero"
         ],
         "points": 290
@@ -1108,10 +1047,7 @@
     {
         "_id": "8e26ae1f",
         "name": "Stabbit",
-        "warband": "Gloomspite Gitz",
-        "subfaction": "Rippa's Snarlfangs",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 8,
         "toughness": 3,
         "wounds": 18,
@@ -1127,6 +1063,8 @@
             }
         ],
         "runemarks": [
+            "Gloomspite Gitz",
+            "Rippa's Snarlfangs",
             "mount"
         ],
         "points": 115
@@ -1134,10 +1072,7 @@
     {
         "_id": "219f8c18",
         "name": "Mean-eye",
-        "warband": "Gloomspite Gitz",
-        "subfaction": "Rippa's Snarlfangs",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 8,
         "toughness": 3,
         "wounds": 18,
@@ -1162,6 +1097,8 @@
             }
         ],
         "runemarks": [
+            "Gloomspite Gitz",
+            "Rippa's Snarlfangs",
             "mount"
         ],
         "points": 130
@@ -1169,10 +1106,7 @@
     {
         "_id": "2453d9f7",
         "name": "Rippa Narkbad",
-        "warband": "Gloomspite Gitz",
-        "subfaction": "Rippa's Snarlfangs",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 8,
         "toughness": 4,
         "wounds": 22,
@@ -1188,6 +1122,8 @@
             }
         ],
         "runemarks": [
+            "Gloomspite Gitz",
+            "Rippa's Snarlfangs",
             "hero",
             "mount"
         ],
@@ -1196,10 +1132,7 @@
     {
         "_id": "8908bfd2",
         "name": "Prog Da Netter",
-        "warband": "Gloomspite Gitz",
-        "subfaction": "Zarbag's Gitz",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 4,
         "toughness": 3,
         "wounds": 10,
@@ -1215,6 +1148,8 @@
             }
         ],
         "runemarks": [
+            "Gloomspite Gitz",
+            "Zarbag's Gitz",
             "trapper"
         ],
         "points": 65
@@ -1222,10 +1157,7 @@
     {
         "_id": "03760978",
         "name": "Zarbag's Gitz Shoota",
-        "warband": "Gloomspite Gitz",
-        "subfaction": "Zarbag's Gitz",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 4,
         "toughness": 3,
         "wounds": 10,
@@ -1249,16 +1181,16 @@
                 "strength": 3
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Gloomspite Gitz",
+            "Zarbag's Gitz"
+        ],
         "points": 85
     },
     {
         "_id": "d1abc2a9",
         "name": "Drizgit da Squig Herder",
-        "warband": "Gloomspite Gitz",
-        "subfaction": "Zarbag's Gitz",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 4,
         "toughness": 4,
         "wounds": 12,
@@ -1274,6 +1206,8 @@
             }
         ],
         "runemarks": [
+            "Gloomspite Gitz",
+            "Zarbag's Gitz",
             "agile"
         ],
         "points": 90
@@ -1281,10 +1215,7 @@
     {
         "_id": "0dd373c0",
         "name": "Snirk Sourtongue",
-        "warband": "Gloomspite Gitz",
-        "subfaction": "Zarbag's Gitz",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 4,
         "toughness": 3,
         "wounds": 10,
@@ -1300,6 +1231,8 @@
             }
         ],
         "runemarks": [
+            "Gloomspite Gitz",
+            "Zarbag's Gitz",
             "frenzied"
         ],
         "points": 130
@@ -1307,10 +1240,7 @@
     {
         "_id": "a8f379d9",
         "name": "Zarbag",
-        "warband": "Gloomspite Gitz",
-        "subfaction": "Zarbag's Gitz",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 4,
         "toughness": 3,
         "wounds": 16,
@@ -1335,6 +1265,8 @@
             }
         ],
         "runemarks": [
+            "Gloomspite Gitz",
+            "Zarbag's Gitz",
             "hero"
         ],
         "points": 125
@@ -1342,10 +1274,7 @@
     {
         "_id": "0d6a8a6a",
         "name": "Zarbag's Gitz Squig",
-        "warband": "Gloomspite Gitz",
-        "subfaction": "Zarbag's Gitz",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 4,
         "toughness": 4,
         "wounds": 16,
@@ -1361,6 +1290,8 @@
             }
         ],
         "runemarks": [
+            "Gloomspite Gitz",
+            "Zarbag's Gitz",
             "beast"
         ],
         "points": 140
@@ -1368,10 +1299,7 @@
     {
         "_id": "8kk0lics",
         "name": "Borgit Wolf-Killa",
-        "warband": "Gloomspite Gitz",
-        "subfaction": "Borgit's Beastgrabbaz",
         "singleton": true,
-        "grand_alliance": "destruction",
         "movement": 4,
         "toughness": 4,
         "wounds": 18,
@@ -1387,6 +1315,8 @@
             }
         ],
         "runemarks": [
+            "Gloomspite Gitz",
+            "Borgit's Beastgrabbaz",
             "hero"
         ],
         "points": 140
@@ -1394,10 +1324,7 @@
     {
         "_id": "s76ya4vs",
         "name": "Uglug",
-        "warband": "Gloomspite Gitz",
-        "subfaction": "Borgit's Beastgrabbaz",
         "singleton": true,
-        "grand_alliance": "destruction",
         "movement": 4,
         "toughness": 4,
         "wounds": 20,
@@ -1412,16 +1339,16 @@
                 "strength": 4
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Gloomspite Gitz",
+            "Borgit's Beastgrabbaz"
+        ],
         "points": 120
     },
     {
         "_id": "o82q9qpy",
         "name": "Rigg and Shamm",
-        "warband": "Gloomspite Gitz",
-        "subfaction": "Borgit's Beastgrabbaz",
         "singleton": true,
-        "grand_alliance": "destruction",
         "movement": 4,
         "toughness": 3,
         "wounds": 10,
@@ -1436,16 +1363,16 @@
                 "strength": 2
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Gloomspite Gitz",
+            "Borgit's Beastgrabbaz"
+        ],
         "points": 60
     },
     {
         "_id": "c43e6474",
         "name": "Snagz",
-        "warband": "Gloomspite Gitz",
-        "subfaction": "Borgit's Beastgrabbaz",
         "singleton": true,
-        "grand_alliance": "destruction",
         "movement": 4,
         "toughness": 3,
         "wounds": 6,
@@ -1460,16 +1387,16 @@
                 "strength": 2
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Gloomspite Gitz",
+            "Borgit's Beastgrabbaz"
+        ],
         "points": 50
     },
     {
         "_id": "3fn0u2b5",
         "name": "Hobblin' Dreg",
-        "warband": "Gloomspite Gitz",
-        "subfaction": "Borgit's Beastgrabbaz",
         "singleton": true,
-        "grand_alliance": "destruction",
         "movement": 4,
         "toughness": 3,
         "wounds": 6,
@@ -1493,16 +1420,16 @@
                 "strength": 3
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Gloomspite Gitz",
+            "Borgit's Beastgrabbaz"
+        ],
         "points": 75
     },
     {
         "_id": "ff9e7687",
         "name": "Snarlpack Cavalry",
-        "warband": "Gloomspite Gitz",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 8,
         "toughness": 5,
         "wounds": 25,
@@ -1518,6 +1445,7 @@
             }
         ],
         "runemarks": [
+            "Gloomspite Gitz",
             "ferocious",
             "mount"
         ],
@@ -1526,10 +1454,7 @@
     {
         "_id": "11a27c07",
         "name": "Snarlpack Boss",
-        "warband": "Gloomspite Gitz",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "destruction",
         "movement": 8,
         "toughness": 5,
         "wounds": 28,
@@ -1545,6 +1470,7 @@
             }
         ],
         "runemarks": [
+            "Gloomspite Gitz",
             "ferocious",
             "mount",
             "hero"

@@ -2,10 +2,7 @@
     {
         "_id": "bb6c553d",
         "name": "Gloryseeker with Greataxe",
-        "warband": "Darkoath Savagers",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 3,
         "wounds": 10,
@@ -20,16 +17,15 @@
                 "strength": 4
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Darkoath Savagers"
+        ],
         "points": 65
     },
     {
         "_id": "fca5f20c",
         "name": "Gloryseeker with Paired Weapons",
-        "warband": "Darkoath Savagers",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 3,
         "wounds": 10,
@@ -44,16 +40,15 @@
                 "strength": 4
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Darkoath Savagers"
+        ],
         "points": 70
     },
     {
         "_id": "3f9e142c",
         "name": "Gloryseeker with Shield",
-        "warband": "Darkoath Savagers",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 4,
         "wounds": 10,
@@ -68,16 +63,15 @@
                 "strength": 4
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Darkoath Savagers"
+        ],
         "points": 70
     },
     {
         "_id": "142a930a",
         "name": "Gloryseeker with Spear",
-        "warband": "Darkoath Savagers",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 3,
         "wounds": 10,
@@ -92,16 +86,15 @@
                 "strength": 4
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Darkoath Savagers"
+        ],
         "points": 75
     },
     {
         "_id": "bdbaba1c",
         "name": "God-speaker",
-        "warband": "Darkoath Savagers",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 3,
         "wounds": 12,
@@ -126,6 +119,7 @@
             }
         ],
         "runemarks": [
+            "Darkoath Savagers",
             "mystic"
         ],
         "points": 105
@@ -133,10 +127,7 @@
     {
         "_id": "5895088c",
         "name": "Wrathtouched",
-        "warband": "Darkoath Savagers",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 4,
         "wounds": 15,
@@ -152,6 +143,7 @@
             }
         ],
         "runemarks": [
+            "Darkoath Savagers",
             "berserker"
         ],
         "points": 105
@@ -159,10 +151,7 @@
     {
         "_id": "8d9ed7ad",
         "name": "Proven with Greatblade",
-        "warband": "Darkoath Savagers",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 4,
         "wounds": 15,
@@ -177,16 +166,15 @@
                 "strength": 4
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Darkoath Savagers"
+        ],
         "points": 115
     },
     {
         "_id": "26424ec8",
         "name": "Proven with Greatflail",
-        "warband": "Darkoath Savagers",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 4,
         "wounds": 15,
@@ -201,16 +189,15 @@
                 "strength": 4
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Darkoath Savagers"
+        ],
         "points": 115
     },
     {
         "_id": "7cd19807",
         "name": "Proven with Greatspear",
-        "warband": "Darkoath Savagers",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 4,
         "wounds": 15,
@@ -225,16 +212,15 @@
                 "strength": 5
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Darkoath Savagers"
+        ],
         "points": 125
     },
     {
         "_id": "10435bcb",
         "name": "Proven with Greataxe",
-        "warband": "Darkoath Savagers",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 4,
         "wounds": 15,
@@ -249,16 +235,15 @@
                 "strength": 5
             }
         ],
-        "runemarks": [],
+        "runemarks": [
+            "Darkoath Savagers"
+        ],
         "points": 130
     },
     {
         "_id": "925b24db",
         "name": "Slaughterborn with Greataxe",
-        "warband": "Darkoath Savagers",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 4,
         "wounds": 20,
@@ -274,6 +259,7 @@
             }
         ],
         "runemarks": [
+            "Darkoath Savagers",
             "hero"
         ],
         "points": 180
@@ -281,10 +267,7 @@
     {
         "_id": "3740c412",
         "name": "Slaughterborn with Greatblade",
-        "warband": "Darkoath Savagers",
-        "subfaction": "",
         "singleton": false,
-        "grand_alliance": "chaos",
         "movement": 4,
         "toughness": 4,
         "wounds": 20,
@@ -300,6 +283,7 @@
             }
         ],
         "runemarks": [
+            "Darkoath Savagers",
             "hero"
         ],
         "points": 180
