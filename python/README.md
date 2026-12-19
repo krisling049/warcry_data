@@ -73,8 +73,9 @@ are not sent as `application/json`, so other web pages cannot change your data.
 ## Outputs
 
 `abilities.json`, `battletraits.json`, `abilities_battletraits.json`, `fighters.json`, `fighters_tts.json`,
-`fighters.html`, `fighters.csv`, `<language>/abilities.json` for each file in `localisation/`, and `index.html`,
-which links to each of the other files.
+`fighters.html`, `fighters.csv`, `<language>/abilities.json` for each file in `localisation/`, `v2/fighters.json`,
+`v2/abilities.json` and `v2/runemarks.json` (the source formats), and `index.html`, which links to each of the other
+files.
 
 A localisation file maps an ability `_id` to its translated fields. Leave an ability out until it is translated;
 the export then uses the English text.

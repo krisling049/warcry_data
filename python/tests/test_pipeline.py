@@ -360,7 +360,7 @@ def test_export_does_not_depend_on_filesystem_order(tmp_path: Path, monkeypatch:
     WarbandDataPipeline().export_all(tmp_path / 'b')
 
     files = sorted(p.relative_to(tmp_path / 'a') for p in (tmp_path / 'a').rglob('*') if p.is_file())
-    assert len(files) == 9
+    assert len(files) == 12
     for file in files:
         assert (tmp_path / 'a' / file).read_bytes() == (tmp_path / 'b' / file).read_bytes(), file
 
@@ -385,7 +385,9 @@ def published(tmp_path_factory: pytest.TempPathFactory) -> Path:
 
 @pytest.mark.parametrize('file, schema', [('fighters.json', 'fighter_schema.json'),
                                           ('fighters_tts.json', 'fighter_schema.json'),
-                                          ('abilities_battletraits.json', 'ability_schema.json')])
+                                          ('abilities_battletraits.json', 'ability_schema.json'),
+                                          ('v2/fighters.json', 'source_fighter_schema.json'),
+                                          ('v2/abilities.json', 'source_ability_schema.json')])
 def test_published_records_match_the_published_schemas(published: Path, file: str, schema: str) -> None:
     validator = Draft201909Validator(read_dict(SCHEMAS / schema))
 
@@ -412,6 +414,34 @@ def test_published_ability_fields(published: Path) -> None:
     assert (abilities['e40d6c52']['warband'], abilities['e40d6c52']['runemarks']) == ("Kamandora's Blades", ['hero'])
     assert (abilities[universal['_id']]['warband'], abilities[universal['_id']]['runemarks']) == (
         'universal', universal['runemarks'])
+
+
+@pytest.mark.parametrize('v1_file, v2_file', [('fighters.json', 'v2/fighters.json'),
+                                               ('abilities_battletraits.json', 'v2/abilities.json')])
+def test_v2_has_the_records_of_v1_in_the_same_order(published: Path, v1_file: str, v2_file: str) -> None:
+    assert [r['_id'] for r in read_list(published / v2_file)] == [r['_id'] for r in read_list(published / v1_file)]
+
+
+def test_v2_records_are_the_source_records(published: Path) -> None:
+    data = load_all_data(PROJECT_DATA)
+    fighters = {f['_id']: f for f in read_list(published / 'v2' / 'fighters.json')}
+    abilities = {a['_id']: a for a in read_list(published / 'v2' / 'abilities.json')}
+
+    assert fighters == {f['_id']: f for f in data.fighters}
+    assert abilities == {a['_id']: a for a in data.abilities}
+    assert fighters['b1186552']['runemarks'] == ['Stormcast Eternals Thunderstrike Stormcast', 'hero', 'ferocious',
+                                                 'Stormcast Eternals Questor Soulsworn']
+    assert {tuple(f) for f in fighters.values()} == {('_id', 'name', 'singleton', 'movement', 'toughness', 'wounds',
+                                                      'weapons', 'runemarks', 'points')}
+    assert {tuple(a) for a in abilities.values()} == {('_id', 'name', 'cost', 'description', 'runemarks'),
+                                                      ('_id', 'name', 'cost', 'description', 'runemarks', 'monster')}
+
+
+def test_v2_runemark_list_is_the_source_list(published: Path) -> None:
+    runemark_list = read_dict(published / 'v2' / 'runemarks.json')
+
+    assert runemark_list == read_dict(PROJECT_DATA / 'runemarks.json')
+    assert list(Draft201909Validator(read_dict(SCHEMAS / 'runemarks_schema.json')).iter_errors(runemark_list)) == []
 
 
 def test_additional_faction_runemark_gives_abilities(data_dir: Path, monkeypatch: pytest.MonkeyPatch) -> None:

@@ -55,6 +55,13 @@ curl https://krisling049.github.io/warcry_data/fighters_tts.json
 | `/fighters_tts.json` | Tabletop Simulator format | JSON |
 | `/fighters.html` | Human-readable fighter table | HTML |
 | `/fighters.csv` | Fighter data for spreadsheets | CSV |
+| `/v2/fighters.json` | All fighters, with all runemarks in `runemarks` | JSON |
+| `/v2/abilities.json` | All abilities including battletraits, with all runemarks in `runemarks` | JSON |
+| `/v2/runemarks.json` | The runemark list: faction runemarks with their Grand Alliance and subfaction runemarks, and all other runemarks | JSON |
+
+The v2 files use the formats of the source data. A v2 fighter or ability has no `warband`, `subfaction` or
+`grand_alliance`: a runemark is a faction or subfaction runemark when `v2/runemarks.json` lists it as one. An ability
+applies to a fighter that has all its runemarks; an ability with no faction or subfaction runemark is universal.
 
 ## Development
 

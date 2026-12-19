@@ -3,7 +3,7 @@
 	"$id": "https://raw.githubusercontent.com/krisling049/warcry_data/main/schemas/runemarks_schema.json",
 	"type": "object",
 	"title": "Runemark list",
-	"description": "Every runemark that a fighter or ability can have. A runemark is a faction runemark when it is in 'factions'.",
+	"description": "Every runemark that a fighter or ability can have. A runemark is a faction runemark when it is in 'factions'. data/runemarks.json and the published v2/runemarks.json use this schema.",
 	"required": [
 		"factions",
 		"other"

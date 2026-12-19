@@ -43,6 +43,9 @@ class WarbandDataPipeline:
         tts_exporter.export_fighters(self.fighters, out('fighters_tts.json'))
         html_exporter.export_fighters_html(fighters, out('fighters.html'))
         html_exporter.export_fighters_csv(fighters, out('fighters.csv'))
+        json_exporter.export_v2_fighters(self.fighters, out('v2', 'fighters.json'))
+        json_exporter.export_v2_abilities(self.abilities, out('v2', 'abilities.json'))
+        json_exporter.export_runemark_list(self.data.runemark_list, out('v2', 'runemarks.json'))
         for loc_file in sorted(localisation.glob('*.json')):
             translations = load_json_file(loc_file, dict)
             json_exporter.export_localized_abilities(abilities, translations, out(loc_file.stem, 'abilities.json'))

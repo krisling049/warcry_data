@@ -10,6 +10,13 @@ PUBLISHED_SUBFACTION: dict[str, str] = {}
 
 FIGHTER_KEYS = ('_id', 'name', 'warband', 'subfaction', 'singleton', 'grand_alliance', 'movement', 'toughness',
                 'wounds', 'weapons', 'runemarks', 'points')
+V2_FIGHTER_KEYS = ('_id', 'name', 'singleton', 'movement', 'toughness', 'wounds', 'weapons', 'runemarks', 'points')
+V2_ABILITY_KEYS = ('_id', 'name', 'cost', 'description', 'runemarks')
+
+
+def ordered(record: dict, keys: tuple[str, ...]) -> dict:
+    """The record with these keys first, in this order, then its other keys in their order."""
+    return {key: record[key] for key in keys} | {key: value for key, value in record.items() if key not in keys}
 
 
 def shown(record_id: str, candidates: list[str], table: dict[str, str]) -> str:
@@ -30,8 +37,7 @@ def publish_fighter(fighter: dict, runemark_list: RunemarkList) -> dict:
         'grand_alliance': runemark_list.grand_alliances[warband],
         'runemarks': [r for r in runemarks if r not in (warband, subfaction)],
     }
-    published = {key: derived[key] if key in derived else fighter[key] for key in FIGHTER_KEYS}
-    return published | {key: value for key, value in fighter.items() if key not in published}
+    return ordered(fighter | derived, FIGHTER_KEYS)
 
 
 def publish_ability(ability: dict, runemark_list: RunemarkList) -> dict:

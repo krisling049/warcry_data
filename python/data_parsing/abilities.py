@@ -1,4 +1,4 @@
-from .published import publish_ability
+from .published import V2_ABILITY_KEYS, ordered, publish_ability
 from .runemarks import FACTION, SUBFACTION, RunemarkList
 
 
@@ -10,6 +10,7 @@ class Ability:
         self.runemarks: set[str] = set(source['runemarks'])
         self.universal: bool = not runemark_list.of_kind(source['runemarks'], FACTION, SUBFACTION)
         self.published: dict = publish_ability(source, runemark_list)
+        self.v2: dict = ordered(source, V2_ABILITY_KEYS)
 
     def __repr__(self) -> str:
         return self.name

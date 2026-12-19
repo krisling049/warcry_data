@@ -3,7 +3,7 @@
 	"$id": "https://raw.githubusercontent.com/krisling049/warcry_data/main/schemas/source_ability_schema.json",
 	"type": "object",
 	"title": "Source Ability Schema",
-	"description": "An ability in data/. The export adds 'warband' to make the published ability of ability_schema.json.",
+	"description": "An ability in data/ and in the published v2/abilities.json. The export adds 'warband' to make the published ability of ability_schema.json.",
 	"required": [
 		"_id",
 		"name",

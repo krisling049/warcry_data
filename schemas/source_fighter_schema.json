@@ -3,7 +3,7 @@
 	"$id": "https://raw.githubusercontent.com/krisling049/warcry_data/main/schemas/source_fighter_schema.json",
 	"type": "object",
 	"title": "Source Fighter Schema",
-	"description": "A fighter in data/. The export adds 'warband', 'subfaction' and 'grand_alliance' to make the published fighter of fighter_schema.json.",
+	"description": "A fighter in data/ and in the published v2/fighters.json. The export adds 'warband', 'subfaction' and 'grand_alliance' to make the published fighter of fighter_schema.json.",
 	"required": [
 		"_id",
 		"singleton",

@@ -66,7 +66,13 @@ or `PUBLISHED_SUBFACTION` in `python/data_parsing/published.py` names the one to
 - `fighters_tts.json` - Tabletop Simulator format
 - `fighters.html`, `fighters.csv` - Fighter tables
 - `{language}/abilities.json` - Localised abilities
+- `v2/fighters.json`, `v2/abilities.json` - All fighters, and all abilities including battletraits, in the source
+  formats (`schemas/source_{fighter|ability}_schema.json`): all runemarks in `runemarks`, no `warband`, `subfaction` or
+  `grand_alliance`. Same record order as `fighters.json` and `abilities_battletraits.json`
+- `v2/runemarks.json` - The runemark list, `data/runemarks.json`
 - `index.html` - Site root, with a link to each file above
+
+A change to a source schema or to the runemark list format is also a change to the published v2 files.
 
 ### CI
 `.github/workflows/pages.yml` runs the tests and the export on every PR. On `main` it also deploys `docs/` to GitHub Pages.
